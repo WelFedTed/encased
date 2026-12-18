@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Encased mockup</title>
-<meta name="claude:search" content="A mockup of encased.info, a phone case fit finder in a label-tape style with black bars, bench-paper background and a cyan accent. Type a phone, tablet, watch or handheld and see which case fit group it belongs to and which other models take the same case. A sister site to a screen protector fit guide.">
+<meta name="claude:search" content="A mockup of encased.info, a phone case fit finder in a label-tape style with black bars, bench-paper background and a cyan accent. Type a phone, tablet, watch, handheld, earbuds or laptop and see which case fit group it belongs to and which other models take the same case. A sister site to a screen protector fit guide.">
 <meta name="color-scheme" content="light dark">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -178,7 +178,7 @@ table.ranges .code{font-size:15px}
 <div class="mocknote">Mockup with sample data. Codes, groups and counts are illustrative, not researched yet.</div>
 <div class="top"><div class="inner">
 <a class="brand" href="#"><svg aria-hidden="true" viewBox="0 0 40 52"><use href="#mark"/></svg>Encased</a>
-<nav aria-label="Main"><a href="#" aria-current="page">Fit finder</a><a href="#">Label maker</a><a href="#">Storage system</a><a href="#">Changes</a></nav>
+<nav aria-label="Main"><a href="#" aria-current="page">Fit finder</a><a href="#">Label maker</a><a href="#">Changes</a></nav>
 </div></div>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <g id="mark"><path d="M10 2H30A8 8 0 0 1 38 10V42A8 8 0 0 1 30 50H10A8 8 0 0 1 2 42V10A8 8 0 0 1 10 2Z" fill="currentColor"/><rect x="7" y="7" width="15" height="17" rx="4.5" fill="#2bf7fb"/></g>
@@ -188,10 +188,10 @@ table.ranges .code{font-size:15px}
 <div class="hero">
 <p class="eyebrow">Case fit finder</p>
 <h1>Which case<br>fits this one?</h1>
-<p class="lede">Type a phone, tablet, watch or handheld, or its model number (e.g. A3090 or SM-S921B). Get its case fit group code and every other model that takes the same case.</p>
+<p class="lede">Type a phone, tablet, watch, handheld, earbuds or laptop, or its model number (e.g. A3090 or SM-S921B). Get its case fit group code and every other model that takes the same case.</p>
 <form class="searchbar" role="search" id="f">
-<input type="search" id="q" value="iPhone" placeholder="e.g. iPhone 15, Galaxy A15, A3090, SM-S921B" aria-label="Search models, model numbers or codes" autocomplete="off" spellcheck="false">
-<select id="brand" aria-label="Brand"><option value="">All brands</option><option>Apple</option><option>Samsung</option><option>Google</option><option>Nintendo</option></select>
+<input type="search" id="q" value="" placeholder="e.g. iPhone 15, Galaxy A15, A3090, SM-S921B" aria-label="Search models, model numbers or codes" autocomplete="off" spellcheck="false">
+<select id="brand" aria-label="Brand"><option value="">All brands</option><option>Apple</option><option>Samsung</option><option>Google</option><option>Nintendo</option><option>Nokia</option></select>
 </form>
 <div class="devs" role="group" aria-label="Device type" id="devs">
 <label><input type="radio" name="dev" value="" checked><span>All</span></label>
@@ -199,6 +199,8 @@ table.ranges .code{font-size:15px}
 <label><input type="radio" name="dev" value="Tablet"><span>Tablets &amp; e-readers</span></label>
 <label><input type="radio" name="dev" value="Wearable"><span>Wearables</span></label>
 <label><input type="radio" name="dev" value="Handheld"><span>Handhelds</span></label>
+<label><input type="radio" name="dev" value="Earbuds"><span>Earbuds</span></label>
+<label><input type="radio" name="dev" value="Laptop"><span>Laptops</span></label>
 </div>
 </div>
 <aside class="panel anatomy" aria-label="How codes work">
@@ -208,7 +210,7 @@ table.ranges .code{font-size:15px}
 </aside>
 </div></header>
 
-<div class="tape"><div class="inner"><div><b>10,900</b><span>case groups</span></div><div><b>13,100</b><span>models</span></div><div><b>165</b><span>brands</span></div><div><b>1,050</b><span>confirmed by sellers</span></div></div></div>
+<div class="tape"><div class="inner"><div><b>12,000</b><span>case groups</span></div><div><b>14,500</b><span>models</span></div><div><b>180</b><span>brands</span></div><div><b>1,400</b><span>shared by sellers</span></div></div></div>
 
 <main class="band"><div class="inner">
 <div class="resbar">
@@ -221,16 +223,18 @@ table.ranges .code{font-size:15px}
 <div class="card"><h2>Cases are stricter than glass</h2>
 <p>Two phones can share a screen protector and still need different cases. The iPhone 14 Pro, 15 and 16 take the same glass, but their cameras and buttons sit in different places, so each gets its own case group here.</p>
 <p>Every card shows the matching glass group on tempered.info, so you can sell the pair together.</p></div>
-<div class="card"><h2>Confirmed, same model or unverified</h2>
-<p><span class="badge ok">✓ Confirmed</span> a case maker or seller lists these models together.</p>
-<p><span class="badge var">Same model</span> one device sold in region, carrier or SIM versions with the same body.</p>
-<p><span class="badge warn">Unverified</span> bodies match within 0.3 mm and the camera block matches. Test the fit before you swap.</p></div>
+<div class="card"><h2>Shared or single</h2>
+<p><span class="badge ok">✓ Shared</span> a case maker or seller lists these models together, so one case fits them all. Sources are linked on the result.</p>
+<p><span class="badge var">Single model</span> no seller lists this model with any other yet, so it has its own case group, even if a near twin looks the same.</p>
+<p>Know a case that fits two models? Use <b>Report a fit</b> on the result.</p></div>
 <div class="card"><h2>Number ranges</h2>
 <table class="ranges"><tbody>
-<tr><td class="code">1001+</td><td>Phones</td></tr>
+<tr><td class="code">1001+</td><td>Phones, including flip and feature phones</td></tr>
 <tr><td class="code">2001+</td><td>Tablets and e-readers</td></tr>
 <tr><td class="code">3001+</td><td>Wearables (bumpers by case size)</td></tr>
 <tr><td class="code">4001+</td><td>Handheld consoles</td></tr>
+<tr><td class="code">5001+</td><td>Laptops and Chromebooks</td></tr>
+<tr><td class="code">6001+</td><td>Earbud charging cases</td></tr>
 </tbody></table></div>
 </section>
 
@@ -257,33 +261,38 @@ const TAGS = {magsafe:'MagSafe magnets', camctl:'Camera Control cut-out', action
 const TICK = '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>';
 // Sample groups: [code, brand, dev, check, tags, glass group, note, models [name, release, size, body]]
 const G = [
- ['APP-1016','Apple','Phone','Confirmed',['magsafe'],'APP-1014','Most case makers list both. The iPhone 14 camera bump is a little taller, so very tight clear cases can rub.',[['iPhone 13','Sep 2021','6.1in','146.7 × 71.5 × 7.65 mm'],['iPhone 14','Sep 2022','6.1in','146.7 × 71.5 × 7.8 mm']]],
- ['APP-1017','Apple','Phone','Confirmed',['magsafe'],'APP-1016','Shares glass with the iPhone 15 and 16, but the larger camera block needs its own case.',[['iPhone 14 Pro','Sep 2022','6.1in','147.5 × 71.5 × 7.85 mm']]],
- ['APP-1018','Apple','Phone','Confirmed',['magsafe','action'],'APP-1016','Takes the same glass as the iPhone 14 Pro and 16. The cases do not swap: the 16 has a vertical camera and the Camera Control button.',[['iPhone 15','Sep 2023','6.1in','147.6 × 71.6 × 7.8 mm']]],
- ['APP-1020','Apple','Phone','Confirmed',['magsafe','action','camctl'],'APP-1016','',[['iPhone 16','Sep 2024','6.1in','147.6 × 71.6 × 7.8 mm']]],
- ['APP-1022','Apple','Phone','Unverified',['magsafe','camctl','measure'],'APP-1020','Same height and width as the iPhone 16 Pro, but 0.3 mm thinner. Check the camera plateau before you swap.',[['iPhone 17','Sep 2025','6.3in','149.6 × 71.5 × 8 mm']]],
- ['GOO-1040','Google','Phone','Confirmed',[],'GOO-1033','Same body and camera bar. Case makers sell one case for both.',[['Pixel 9','Aug 2024','6.3in','152.8 × 72 × 8.5 mm'],['Pixel 9 Pro','Aug 2024','6.3in','152.8 × 72 × 8.5 mm']]],
- ['SAM-1450','Samsung','Phone','Same model',[],'SAM-1432','',[['Galaxy A15','Dec 2023','6.5in','160.1 × 76.8 × 8.4 mm'],['Galaxy A15 5G','Dec 2023','6.5in','160.1 × 76.8 × 8.4 mm']]],
- ['SAM-1462','Samsung','Phone','Confirmed',[],'SAM-1433','Shares glass with the S25. The S25 is 0.4 mm thinner with a new camera ring, so cases are sold separately.',[['Galaxy S24','Jan 2024','6.2in','147 × 70.6 × 7.6 mm']]],
- ['SAM-2070','Samsung','Tablet','Confirmed',['spen'],'SAM-2052','Folio cases for the Tab S8 fit too, but the S9 camera ring is lower, so check the cut-out.',[['Galaxy Tab S9','Jul 2023','11.0in','254.3 × 165.8 × 5.9 mm']]],
- ['NIN-4030','Nintendo','Handheld','Confirmed',['joycon'],'NIN-4024','',[['Nintendo Switch 2','Jun 2025','7.9in','272 × 116 × 13.9 mm']]],
- ['APP-3014','Apple','Wearable','Unverified',[],'APP-3020','Bumper cases go by case size. Series 10 and 11 at 46 mm share one body.',[['Apple Watch Series 10 46mm','Sep 2024','1.96in','46 × 39 × 9.7 mm'],['Apple Watch Series 11 46mm','Sep 2025','1.96in','46 × 39 × 9.7 mm']]]
+ ['APP-1016','Apple','Phone','Shared',['magsafe'],'APP-1014','Most case makers list both. The iPhone 14 camera bump is a little taller, so very tight clear cases can rub.',[['iPhone 13','Sep 2021','6.1in','146.7 × 71.5 × 7.65 mm'],['iPhone 14','Sep 2022','6.1in','146.7 × 71.5 × 7.8 mm']]],
+ ['APP-1017','Apple','Phone','Single',['magsafe'],'APP-1016','Shares glass with the iPhone 15 and 16, but the larger camera block needs its own case.',[['iPhone 14 Pro','Sep 2022','6.1in','147.5 × 71.5 × 7.85 mm']]],
+ ['APP-1018','Apple','Phone','Single',['magsafe','action'],'APP-1016','Takes the same glass as the iPhone 14 Pro and 16. The cases do not swap: the 16 has a vertical camera and the Camera Control button.',[['iPhone 15','Sep 2023','6.1in','147.6 × 71.6 × 7.8 mm']]],
+ ['APP-1020','Apple','Phone','Single',['magsafe','action','camctl'],'APP-1016','',[['iPhone 16','Sep 2024','6.1in','147.6 × 71.6 × 7.8 mm']]],
+ ['APP-1022','Apple','Phone','Single',['magsafe','camctl','measure'],'APP-1020','Same height and width as the iPhone 16 Pro, but no seller lists them together yet.',[['iPhone 17','Sep 2025','6.3in','149.6 × 71.5 × 8 mm']]],
+ ['GOO-1040','Google','Phone','Shared',[],'GOO-1033','Same body and camera bar. Case makers sell one case for both.',[['Pixel 9','Aug 2024','6.3in','152.8 × 72 × 8.5 mm'],['Pixel 9 Pro','Aug 2024','6.3in','152.8 × 72 × 8.5 mm']]],
+ ['SAM-1450','Samsung','Phone','Shared',[],'SAM-1432','',[['Galaxy A15','Dec 2023','6.5in','160.1 × 76.8 × 8.4 mm'],['Galaxy A15 5G','Dec 2023','6.5in','160.1 × 76.8 × 8.4 mm']]],
+ ['SAM-1462','Samsung','Phone','Single',[],'SAM-1433','Shares glass with the S25. The S25 is 0.4 mm thinner with a new camera ring, so cases are sold separately.',[['Galaxy S24','Jan 2024','6.2in','147 × 70.6 × 7.6 mm']]],
+ ['NOK-1210','Nokia','Phone','Single',['measure'],'NOK-1180','Flip phone: wallet and pouch cases only.',[['Nokia 2660 Flip','Aug 2022','2.8in','108 × 55 × 18.9 mm']]],
+ ['SAM-2070','Samsung','Tablet','Single',['spen'],'SAM-2052','',[['Galaxy Tab S9','Jul 2023','11.0in','254.3 × 165.8 × 5.9 mm']]],
+ ['NIN-4030','Nintendo','Handheld','Single',['joycon'],'NIN-4024','',[['Nintendo Switch 2','Jun 2025','7.9in','272 × 116 × 13.9 mm']]],
+ ['APP-3014','Apple','Wearable','Shared',[],'APP-3020','Bumper cases go by case size.',[['Apple Watch Series 10 46mm','Sep 2024','1.96in','46 × 39 × 9.7 mm'],['Apple Watch Series 11 46mm','Sep 2025','1.96in','46 × 39 × 9.7 mm']]],
+ ['APP-5004','Apple','Laptop','Shared',[],'','Snap-on shells list both. Check the model number on the base: A2681 and A3113.',[['MacBook Air 13 (M2)','Jul 2022','13.6in','304.1 × 215 × 11.3 mm'],['MacBook Air 13 (M3)','Mar 2024','13.6in','304.1 × 215 × 11.3 mm']]],
+ ['APP-6003','Apple','Earbuds','Shared',[],'','Charging case covers. The USB-C case has a lanyard loop and speaker holes that some covers leave open.',[['AirPods Pro (2nd gen, Lightning)','Sep 2022','','45.2 × 60.6 × 21.7 mm'],['AirPods Pro (2nd gen, USB-C)','Sep 2023','','45.2 × 60.6 × 21.7 mm']]],
+ ['SAM-6005','Samsung','Earbuds','Shared',[],'','',[['Galaxy Buds2','Aug 2021','','50 × 50.2 × 27.8 mm'],['Galaxy Buds2 Pro','Aug 2022','','50 × 50.2 × 27.8 mm'],['Galaxy Buds FE','Oct 2023','','50 × 50.2 × 27.8 mm']]]
 ];
 $('tag').insertAdjacentHTML('beforeend', Object.entries(TAGS).map(([k,l]) => `<option value="${k}">${esc(l)}</option>`).join(''));
 const norm = s => s.toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
 const mark = (t, ts) => ts.length ? esc(t).replace(new RegExp('(' + ts.map(x => x.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|') + ')','gi'), '<mark>$1</mark>') : esc(t);
 function card([id, brand, dev, check, tags, glass, note, ms], ts) {
-  const badge = check === 'Confirmed' ? `<span class="badge ok">${TICK}Confirmed</span>` : check === 'Same model' ? '<span class="badge var">Same model</span>' : '<span class="badge warn">Unverified</span>';
+  const badge = check === 'Shared' ? `<span class="badge ok">${TICK}Shared</span>` : '<span class="badge var">Single model</span>';
   return `<article class="card"><header><h3 class="code">${id}</h3>${badge}</header>
 <p class="meta">${brand} · ${dev}</p>${tags.length ? `<p class="tags">${tags.map(t => `<span class="badge warn">${esc(TAGS[t])}</span>`).join('')}</p>` : ''}
-<ul class="models">${ms.map(([n, r, s, b]) => `<li><span>${mark(n, ts)}<small class="size">${s} · ${b}</small></span><small>${r}</small></li>`).join('')}</ul>
-${note ? `<p class="cnote">${esc(note)}</p>` : ''}<p class="glass">Screen protector: <b>${glass}</b> on tempered.info</p>
+<ul class="models">${ms.map(([n, r, s, b]) => `<li><span>${mark(n, ts)}<small class="size">${[s, b].filter(Boolean).join(' · ')}</small></span><small>${r}</small></li>`).join('')}</ul>
+${note ? `<p class="cnote">${esc(note)}</p>` : ''}${glass ? `<p class="glass">Screen protector: <a href="https://tempered.info/?q=${glass}"><b>${glass}</b> on tempered.info</a></p>` : ''}
+<p class="cnote"><a href="https://github.com/WelFedTed/encased/issues/new?template=fit-report.yml">Report a fit or a mistake</a></p>
 <div class="acts"><a href="#">Print labels</a><button type="button" data-copy="${id}">Copy code</button></div></article>`;
 }
 function run() {
   const q = $('q').value, ts = norm(q).split(' ').filter(Boolean), dev = document.querySelector('input[name=dev]:checked').value, br = $('brand').value, tag = $('tag').value;
   const r = G.filter(g => (!dev || g[2] === dev) && (!br || g[1] === br) && (!tag || g[4].includes(tag)) && ts.every(t => norm(g[0] + ' ' + g[1] + ' ' + g[7].map(m => m[0]).join(' ')).includes(t)));
-  $('summary').textContent = r.length ? `${r.length} case group${r.length > 1 ? 's' : ''}${q.trim() ? ` for “${q.trim()}”` : ''}` : 'No match in the sample. Try iPhone, Galaxy, Pixel or Switch.';
+  $('summary').textContent = r.length ? `${r.length} case group${r.length > 1 ? 's' : ''}${q.trim() ? ` for “${q.trim()}”` : ''}` : 'No match in the sample. Try iPhone, Galaxy, Pixel, AirPods, MacBook or Switch.';
   $('results').innerHTML = r.map(g => card(g, ts)).join('');
 }
 $('f').addEventListener('submit', e => e.preventDefault());
