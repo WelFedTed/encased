@@ -513,55 +513,55 @@ iPhone 3GS,APP-1003,Apple,Phone,2009-06,"A1325, A1303, iPhone2,1",3.5in,115.5 x 
 iPhone 4,APP-1004,Apple,Phone,2010-06,"A1349, A1332, iPhone 3,1",3.5in,115.2 x 58.6 x 9.3,APP-1003
 iPhone 4S,APP-1005,Apple,Phone,2011-10,"A1431, A1387",3.5in,115.2 x 58.6 x 9.3,APP-1003
 iPhone 5,APP-1006,Apple,Phone,2012-09,"A1428, A1429, A1442, iPhone5,1, iPhone5,2",4.0in,123.8 x 58.6 x 7.6,APP-1004
+iPhone 5s,APP-1006,Apple,Phone,2013-09,"A1453, A1457, A1518, A1528, A1530, A1533, iPhone6,1, iPhone6,2",4.0in,123.8 x 58.6 x 7.6,APP-1004
+iPhone SE (1st gen),APP-1006,Apple,Phone,2016-03,"A1723, A1662, A1724",4in,123.8 x 58.6 x 7.6,APP-1004
 iPhone 5c,APP-1007,Apple,Phone,2013-09,"A1456, A1507, A1516, A1529, A1532, iPhone5,3, iPhone5,4",4.0in,124.4 x 59.2 x 9,APP-1004
-iPhone 5s,APP-1008,Apple,Phone,2013-09,"A1453, A1457, A1518, A1528, A1530, A1533, iPhone6,1, iPhone6,2",4.0in,123.8 x 58.6 x 7.6,APP-1004
-iPhone 6,APP-1009,Apple,Phone,2014-09,"A1549, A1586, A1589, A1522, A1524, A1593, iPhone7,2",4.7in,138.1 x 67 x 6.9,APP-1005
-iPhone 6 Plus,APP-1010,Apple,Phone,2014-09,"A1522, A1524, iPhone7,1, A1593",5.5in,158.1 x 77.8 x 7.1,APP-1006
-iPhone 6s,APP-1011,Apple,Phone,2015-09,"A1633, A1688, A1691, A1700, iPhone8,1",4.7in,138.3 x 67.1 x 7.1,APP-1005
-iPhone 6s Plus,APP-1012,Apple,Phone,2015-09,"A1634, A1687, A1690, A1699, iPhone8,2",5.5in,158.2 x 77.9 x 7.3,APP-1006
-iPhone SE (1st gen),APP-1013,Apple,Phone,2016-03,"A1723, A1662, A1724",4in,123.8 x 58.6 x 7.6,APP-1004
-iPhone 7,APP-1014,Apple,Phone,2016-09,"A1660, A1778, A1779, A1780, A1853, A1866, iPhone9,1, iPhone9,3",4.7in,138.3 x 67.1 x 7.1,APP-1005
-iPhone 7 Plus,APP-1015,Apple,Phone,2016-09,"A1661, A1784, A1785, A1786, iPhone9,4, iPhone9,2",5.5in,158.2 x 77.9 x 7.3,APP-1006
-iPhone 8,APP-1016,Apple,Phone,2017-09,"A1863, A1905, A1906, A1907, iPhone10,1, iPhone10,4",4.7in,138.4 x 67.3 x 7.3,APP-1005
-iPhone 8 Plus,APP-1017,Apple,Phone,2017-09,"A1864, A1897, A1898, A1899, iPhone10,2, iPhone10,5",5.5in,158.4 x 78.1 x 7.5,APP-1006
-iPhone X,APP-1018,Apple,Phone,2017-11,"A1865, A1901, A1902, A1903, iPhone10,3, iPhone10,6",5.8in,143.6 x 70.9 x 7.7,APP-1007
-iPhone XS,APP-1019,Apple,Phone,2018-09,"A2097, A1920, A2100, A2098, iPhone11,2, A2099",5.8in,143.6 x 70.9 x 7.7,APP-1007
-iPhone XS Max,APP-1020,Apple,Phone,2018-09,"A1921, A2101, A2102, A2104, iPhone11,6, A2103",6.5in,157.5 x 77.4 x 7.7,APP-1008
-iPhone XR,APP-1021,Apple,Phone,2018-10,"A2105, A1984, A2107, A2108, A2106, iPhone11,8",6.1in,150.9 x 75.7 x 8.3,APP-1009
-iPhone 11,APP-1022,Apple,Phone,2019-09,"A2221, A2111, A2223, iPhone12,1",6.1in,150.9 x 75.7 x 8.3,APP-1009
-iPhone 11 Pro,APP-1023,Apple,Phone,2019-09,"A2215, A2160, A2217, iPhone12,3",5.8in,144 x 71.4 x 8.1,APP-1007
-iPhone 11 Pro Max,APP-1024,Apple,Phone,2019-09,"A2218, A2161, A2220, iPhone12,5",6.5in,158 x 77.8 x 8.1,APP-1008
-iPhone SE (2nd gen),APP-1025,Apple,Phone,2020-04,"A2275, A2298, A2296",4.7in,138.4 x 67.3 x 7.3,APP-1005
-iPhone 12,APP-1026,Apple,Phone,2020-10,"A2403, A2172, A2402, A2404, iPhone13,2",6.1in,146.7 x 71.5 x 7.4,APP-1011
-iPhone 12 Pro,APP-1027,Apple,Phone,2020-10,"A2407, A2341, A2406, A2408, iPhone13,3",6.1in,146.7 x 71.5 x 7.4,APP-1011
-iPhone 12 Pro Max,APP-1028,Apple,Phone,2020-10,"A2411, A2342, A2410, A2412, iPhone13,4",6.7in,160.8 x 78.1 x 7.4,APP-1012
-iPhone 12 mini,APP-1029,Apple,Phone,2020-10,"A2399, A2176, A2398, A2400, iPhone13,1",5.4in,131.5 x 64.2 x 7.4,APP-1010
-iPhone 13,APP-1030,Apple,Phone,2021-09,"A2633, A2482, A2631, A2634, A2635, iPhone14,5",6.1in,146.7 x 71.5 x 7.7,APP-1014
-iPhone 14,APP-1030,Apple,Phone,2022-09,"A2882, A2649, A2881, A2884, A2883, iPhone14,7",6.1in,146.7 x 71.5 x 7.8,APP-1014
-iPhone 13 Pro,APP-1031,Apple,Phone,2021-09,"A2638, A2483, A2636, A2639, A2640, iPhone14,2",6.1in,146.7 x 71.5 x 7.7,APP-1014
-iPhone 13 Pro Max,APP-1032,Apple,Phone,2021-09,"A2643, A2484, A2641, A2644, A2645, iPhone14,3",6.7in,160.8 x 78.1 x 7.7,APP-1015
-iPhone 13 mini,APP-1033,Apple,Phone,2021-09,"A2628, A2481, A2626, A2629, A2630, iPhone14,4",5.4in,131.5 x 64.2 x 7.7,APP-1013
-iPhone SE (3rd gen),APP-1034,Apple,Phone,2022-03,"A2595, A2782, A2784, A2785, A2783",4.7in,138.4 x 67.3 x 7.3,APP-1005
-iPhone 14 Plus,APP-1035,Apple,Phone,2022-09,"A2886, A2632, A2885, A2888, A2887, iPhone14,8",6.7in,160.8 x 78.1 x 7.8,APP-1015
-iPhone 14 Pro,APP-1036,Apple,Phone,2022-09,"A2890, A2650, A2889, A2892, iPhone15,2, A2891",6.1in,147.5 x 71.5 x 7.9,APP-1016
-iPhone 14 Pro Max,APP-1037,Apple,Phone,2022-09,"A2894, A2651, A2893, A2895, A2896, iPhone15,3",6.7in,160.7 x 77.6 x 7.9,APP-1017
-iPhone 15,APP-1038,Apple,Phone,2023-09,"A3090, A2846, A3089, A3092, iPhone15,4",6.1in,147.6 x 71.6 x 7.8,APP-1016
-iPhone 15 Plus,APP-1039,Apple,Phone,2023-09,"A3094, A2847, A3093, A3096, iPhone15,5",6.7in,160.9 x 77.8 x 7.8,APP-1017
-iPhone 15 Pro,APP-1040,Apple,Phone,2023-09,"A2848, A3101, A3102, A3104, iPhone16,1",6.1in,146.6 x 70.6 x 8.3,APP-1018
-iPhone 15 Pro Max,APP-1041,Apple,Phone,2023-09,"A2849, A3105, A3106, A3108, iPhone16,2",6.7in,159.9 x 76.7 x 8.3,APP-1019
-iPhone 16,APP-1042,Apple,Phone,2024-09,"A3287, A3081, A3286, A3288, iPhone17,3",6.1in,147.6 x 71.6 x 7.8,APP-1016
-iPhone 16 Plus,APP-1043,Apple,Phone,2024-09,"A3290, A3082, A3289, A3291, iPhone17,4",6.7in,160.9 x 77.8 x 7.8,APP-1017
-iPhone 16 Pro,APP-1044,Apple,Phone,2024-09,"A3293, A3083, A3292, A3294, iPhone17,1",6.3in,149.6 x 71.5 x 8.3,APP-1020
-iPhone 16 Pro Max,APP-1045,Apple,Phone,2024-09,"A3296, A3084, A3295, A3297, iPhone17,2",6.9in,163 x 77.6 x 8.3,APP-1021
-iPhone 16e,APP-1046,Apple,Phone,2025-02,"A3212, A3409, A3410, A3408, iPhone17,5",6.1in,146.7 x 71.5 x 7.8,APP-1014
-iPhone 17,APP-1047,Apple,Phone,2025-09,"iPhone18,3, A3520, A3258, A3519, A3521",6.3in,149.6 x 71.5 x 8,APP-1020
-iPhone 17 Pro,APP-1048,Apple,Phone,2025-09,"iPhone18,1, A3256, A3523, A3522, A3524",6.3in,150 x 71.9 x 8.8,APP-1023
-iPhone 17 Pro Max,APP-1049,Apple,Phone,2025-09,"iPhone18,2, A3526, A3257, A3527, A3525",6.9in,163.4 x 78 x 8.8,APP-1024
-iPhone Air,APP-1050,Apple,Phone,2025-09,"iPhone18,4, A3517, A3260, A3518, A3516",6.5in,156.2 x 74.7 x 5.6,APP-1022
-iPhone 17e,APP-1051,Apple,Phone,2026-02,"A3634, A3575, A3635, iPhone18,5",6.1in,146.7 x 71.5 x 7.8,APP-1014
-iPhone 18 Pro,APP-1052,Apple,Phone,2026-09,"A3472, A3713, A3715, A3714",,,APP-1023
-iPhone 18 Pro Max,APP-1053,Apple,Phone,2026-09,"A3473, A3716, A3718, A3717",,,APP-1024
-iPhone Duo,APP-1054,Apple,Phone,2026-10,"A3447, A3719, A3721, A3720",,,APP-1025
+iPhone 6,APP-1008,Apple,Phone,2014-09,"A1549, A1586, A1589, A1522, A1524, A1593, iPhone7,2",4.7in,138.1 x 67 x 6.9,APP-1005
+iPhone 6s,APP-1008,Apple,Phone,2015-09,"A1633, A1688, A1691, A1700, iPhone8,1",4.7in,138.3 x 67.1 x 7.1,APP-1005
+iPhone 6 Plus,APP-1009,Apple,Phone,2014-09,"A1522, A1524, iPhone7,1, A1593",5.5in,158.1 x 77.8 x 7.1,APP-1006
+iPhone 6s Plus,APP-1009,Apple,Phone,2015-09,"A1634, A1687, A1690, A1699, iPhone8,2",5.5in,158.2 x 77.9 x 7.3,APP-1006
+iPhone 7,APP-1010,Apple,Phone,2016-09,"A1660, A1778, A1779, A1780, A1853, A1866, iPhone9,1, iPhone9,3",4.7in,138.3 x 67.1 x 7.1,APP-1005
+iPhone 8,APP-1010,Apple,Phone,2017-09,"A1863, A1905, A1906, A1907, iPhone10,1, iPhone10,4",4.7in,138.4 x 67.3 x 7.3,APP-1005
+iPhone SE (2nd gen),APP-1010,Apple,Phone,2020-04,"A2275, A2298, A2296",4.7in,138.4 x 67.3 x 7.3,APP-1005
+iPhone SE (3rd gen),APP-1010,Apple,Phone,2022-03,"A2595, A2782, A2784, A2785, A2783",4.7in,138.4 x 67.3 x 7.3,APP-1005
+iPhone 7 Plus,APP-1011,Apple,Phone,2016-09,"A1661, A1784, A1785, A1786, iPhone9,4, iPhone9,2",5.5in,158.2 x 77.9 x 7.3,APP-1006
+iPhone 8 Plus,APP-1011,Apple,Phone,2017-09,"A1864, A1897, A1898, A1899, iPhone10,2, iPhone10,5",5.5in,158.4 x 78.1 x 7.5,APP-1006
+iPhone X,APP-1012,Apple,Phone,2017-11,"A1865, A1901, A1902, A1903, iPhone10,3, iPhone10,6",5.8in,143.6 x 70.9 x 7.7,APP-1007
+iPhone XS,APP-1012,Apple,Phone,2018-09,"A2097, A1920, A2100, A2098, iPhone11,2, A2099",5.8in,143.6 x 70.9 x 7.7,APP-1007
+iPhone XS Max,APP-1013,Apple,Phone,2018-09,"A1921, A2101, A2102, A2104, iPhone11,6, A2103",6.5in,157.5 x 77.4 x 7.7,APP-1008
+iPhone XR,APP-1014,Apple,Phone,2018-10,"A2105, A1984, A2107, A2108, A2106, iPhone11,8",6.1in,150.9 x 75.7 x 8.3,APP-1009
+iPhone 11,APP-1015,Apple,Phone,2019-09,"A2221, A2111, A2223, iPhone12,1",6.1in,150.9 x 75.7 x 8.3,APP-1009
+iPhone 11 Pro,APP-1016,Apple,Phone,2019-09,"A2215, A2160, A2217, iPhone12,3",5.8in,144 x 71.4 x 8.1,APP-1007
+iPhone 11 Pro Max,APP-1017,Apple,Phone,2019-09,"A2218, A2161, A2220, iPhone12,5",6.5in,158 x 77.8 x 8.1,APP-1008
+iPhone 12,APP-1018,Apple,Phone,2020-10,"A2403, A2172, A2402, A2404, iPhone13,2",6.1in,146.7 x 71.5 x 7.4,APP-1011
+iPhone 12 Pro,APP-1018,Apple,Phone,2020-10,"A2407, A2341, A2406, A2408, iPhone13,3",6.1in,146.7 x 71.5 x 7.4,APP-1011
+iPhone 12 Pro Max,APP-1019,Apple,Phone,2020-10,"A2411, A2342, A2410, A2412, iPhone13,4",6.7in,160.8 x 78.1 x 7.4,APP-1012
+iPhone 12 mini,APP-1020,Apple,Phone,2020-10,"A2399, A2176, A2398, A2400, iPhone13,1",5.4in,131.5 x 64.2 x 7.4,APP-1010
+iPhone 13,APP-1021,Apple,Phone,2021-09,"A2633, A2482, A2631, A2634, A2635, iPhone14,5",6.1in,146.7 x 71.5 x 7.7,APP-1014
+iPhone 14,APP-1021,Apple,Phone,2022-09,"A2882, A2649, A2881, A2884, A2883, iPhone14,7",6.1in,146.7 x 71.5 x 7.8,APP-1014
+iPhone 13 Pro,APP-1022,Apple,Phone,2021-09,"A2638, A2483, A2636, A2639, A2640, iPhone14,2",6.1in,146.7 x 71.5 x 7.7,APP-1014
+iPhone 13 Pro Max,APP-1023,Apple,Phone,2021-09,"A2643, A2484, A2641, A2644, A2645, iPhone14,3",6.7in,160.8 x 78.1 x 7.7,APP-1015
+iPhone 13 mini,APP-1024,Apple,Phone,2021-09,"A2628, A2481, A2626, A2629, A2630, iPhone14,4",5.4in,131.5 x 64.2 x 7.7,APP-1013
+iPhone 14 Plus,APP-1025,Apple,Phone,2022-09,"A2886, A2632, A2885, A2888, A2887, iPhone14,8",6.7in,160.8 x 78.1 x 7.8,APP-1015
+iPhone 14 Pro,APP-1026,Apple,Phone,2022-09,"A2890, A2650, A2889, A2892, iPhone15,2, A2891",6.1in,147.5 x 71.5 x 7.9,APP-1016
+iPhone 14 Pro Max,APP-1027,Apple,Phone,2022-09,"A2894, A2651, A2893, A2895, A2896, iPhone15,3",6.7in,160.7 x 77.6 x 7.9,APP-1017
+iPhone 15,APP-1028,Apple,Phone,2023-09,"A3090, A2846, A3089, A3092, iPhone15,4",6.1in,147.6 x 71.6 x 7.8,APP-1016
+iPhone 15 Plus,APP-1029,Apple,Phone,2023-09,"A3094, A2847, A3093, A3096, iPhone15,5",6.7in,160.9 x 77.8 x 7.8,APP-1017
+iPhone 15 Pro,APP-1030,Apple,Phone,2023-09,"A2848, A3101, A3102, A3104, iPhone16,1",6.1in,146.6 x 70.6 x 8.3,APP-1018
+iPhone 15 Pro Max,APP-1031,Apple,Phone,2023-09,"A2849, A3105, A3106, A3108, iPhone16,2",6.7in,159.9 x 76.7 x 8.3,APP-1019
+iPhone 16,APP-1032,Apple,Phone,2024-09,"A3287, A3081, A3286, A3288, iPhone17,3",6.1in,147.6 x 71.6 x 7.8,APP-1016
+iPhone 16 Plus,APP-1033,Apple,Phone,2024-09,"A3290, A3082, A3289, A3291, iPhone17,4",6.7in,160.9 x 77.8 x 7.8,APP-1017
+iPhone 16 Pro,APP-1034,Apple,Phone,2024-09,"A3293, A3083, A3292, A3294, iPhone17,1",6.3in,149.6 x 71.5 x 8.3,APP-1020
+iPhone 16 Pro Max,APP-1035,Apple,Phone,2024-09,"A3296, A3084, A3295, A3297, iPhone17,2",6.9in,163 x 77.6 x 8.3,APP-1021
+iPhone 16e,APP-1036,Apple,Phone,2025-02,"A3212, A3409, A3410, A3408, iPhone17,5",6.1in,146.7 x 71.5 x 7.8,APP-1014
+iPhone 17e,APP-1036,Apple,Phone,2026-02,"A3634, A3575, A3635, iPhone18,5",6.1in,146.7 x 71.5 x 7.8,APP-1014
+iPhone 17,APP-1037,Apple,Phone,2025-09,"iPhone18,3, A3520, A3258, A3519, A3521",6.3in,149.6 x 71.5 x 8,APP-1020
+iPhone 17 Pro,APP-1038,Apple,Phone,2025-09,"iPhone18,1, A3256, A3523, A3522, A3524",6.3in,150 x 71.9 x 8.8,APP-1023
+iPhone 17 Pro Max,APP-1039,Apple,Phone,2025-09,"iPhone18,2, A3526, A3257, A3527, A3525",6.9in,163.4 x 78 x 8.8,APP-1024
+iPhone Air,APP-1040,Apple,Phone,2025-09,"iPhone18,4, A3517, A3260, A3518, A3516",6.5in,156.2 x 74.7 x 5.6,APP-1022
+iPhone 18 Pro,APP-1041,Apple,Phone,2026-09,"A3472, A3713, A3715, A3714",,,APP-1023
+iPhone 18 Pro Max,APP-1042,Apple,Phone,2026-09,"A3473, A3716, A3718, A3717",,,APP-1024
+iPhone Duo,APP-1043,Apple,Phone,2026-10,"A3447, A3719, A3721, A3720",,,APP-1025
 iPad (1st gen),APP-2001,Apple,Tablet,2010-04,"A1219, A1337",9.7in,243 x 190 x 13,APP-2001
 iPad 2,APP-2002,Apple,Tablet,2011-03,"A1395, A1396, A1397",9.7in,241 x 186 x 8.8,APP-2002
 iPad (3rd gen),APP-2003,Apple,Tablet,2012-03,"A1416, A1430, A1403",9.7in,241.3 x 185.7 x 9.4,APP-2002
@@ -579,35 +579,35 @@ iPad Pro 10.5,APP-2014,Apple,Tablet,2017-06,"A1701, A1709, A1852",10.5in,250.6 x
 iPad Pro 12.9 (2nd gen),APP-2015,Apple,Tablet,2017-06,"A1670, A1671, A1821",12.9in,305.7 x 220.6 x 6.9,APP-2006
 iPad (6th gen),APP-2016,Apple,Tablet,2018-03,"A1893, A1954",9.7in,240 x 169.5 x 7.5,APP-2004
 iPad Pro 11 (1st gen),APP-2017,Apple,Tablet,2018-10,"A1980, A2013, A1934, A1979",11in,247.6 x 178.5 x 5.9,APP-2008
+iPad Pro 11 (2nd gen),APP-2017,Apple,Tablet,2020-03,"A2228, A2068, A2230, A2231",11in,247.6 x 178.5 x 5.9,APP-2008
+iPad Pro 11 (3rd gen),APP-2017,Apple,Tablet,2021-04,"A2377, A2459, A2301, A2460",11in,247.6 x 178.5 x 5.9,APP-2008
+iPad Pro 11 (4th gen),APP-2017,Apple,Tablet,2022-10,"A2759, A2761, A2435, A2762",11in,247.6 x 178.5 x 5.9,APP-2008
 iPad Pro 12.9 (3rd gen),APP-2018,Apple,Tablet,2018-10,"A1876, A2014, A1895, A1983",12.9in,280.6 x 214.9 x 5.9,APP-2009
+iPad Pro 12.9 (4th gen),APP-2018,Apple,Tablet,2020-03,"A2229, A2069, A2232, A2233",12.9in,280.6 x 214.9 x 5.9,APP-2009
+iPad Pro 12.9 (5th gen),APP-2018,Apple,Tablet,2021-04,"A2378, A2461, A2379, A2462",12.9in,280.6 x 214.9 x 6.4,APP-2009
+iPad Pro 12.9 (6th gen),APP-2018,Apple,Tablet,2022-10,"A2436, A2437, A2764, A2766",12.9in,280.6 x 214.9 x 6.4,APP-2009
 iPad Air (3rd gen),APP-2019,Apple,Tablet,2019-03,"A2152, A2123, A2153, A2154",10.5in,250.6 x 174.1 x 6.1,APP-2007
 iPad mini (5th gen),APP-2020,Apple,Tablet,2019-03,"A2133, A2124, A2126, A2125",7.9in,203.2 x 134.8 x 6.1,APP-2005
 iPad (7th gen),APP-2021,Apple,Tablet,2019-09,"A2197, A2200, A2198",10.2in,250.6 x 174.1 x 7.5,APP-2007
 iPad (8th gen),APP-2021,Apple,Tablet,2020-09,"A2270, A2428, A2429, A2430",10.2in,250.6 x 174.1 x 7.5,APP-2007
 iPad (9th gen),APP-2021,Apple,Tablet,2021-09,"A2602, A2604, A2603, A2605",10.2in,250.6 x 174.1 x 7.5,APP-2007
-iPad Pro 11 (2nd gen),APP-2022,Apple,Tablet,2020-03,"A2228, A2068, A2230, A2231",11in,247.6 x 178.5 x 5.9,APP-2008
-iPad Pro 12.9 (4th gen),APP-2023,Apple,Tablet,2020-03,"A2229, A2069, A2232, A2233",12.9in,280.6 x 214.9 x 5.9,APP-2009
-iPad Air (4th gen),APP-2024,Apple,Tablet,2020-10,"A2316, A2324, A2325, A2072",10.9in,247.6 x 178.5 x 6.1,APP-2008
-iPad Air (5th gen),APP-2024,Apple,Tablet,2022-03,"A2588, A2589, A2591",10.9in,247.6 x 178.5 x 6.1,APP-2008
-iPad Air 11 (M2),APP-2024,Apple,Tablet,2024-05,"A2902, A2903, A2904",11in,247.6 x 178.5 x 6.1,APP-2012
-iPad Air 11 (M3),APP-2024,Apple,Tablet,2025-03,"A3266, A3267, A3270",11in,247.6 x 178.5 x 6.1,APP-2012
-iPad Air 11 (M4),APP-2024,Apple,Tablet,2026-03,"A3459, A3460, A3463",11in,247.6 x 178.5 x 6.1,APP-2012
-iPad Pro 11 (3rd gen),APP-2025,Apple,Tablet,2021-04,"A2377, A2459, A2301, A2460",11in,247.6 x 178.5 x 5.9,APP-2008
-iPad Pro 12.9 (5th gen),APP-2026,Apple,Tablet,2021-04,"A2378, A2461, A2379, A2462",12.9in,280.6 x 214.9 x 6.4,APP-2009
-iPad mini (6th gen),APP-2027,Apple,Tablet,2021-09,"A2567, A2568, A2569",8.3in,195.4 x 134.8 x 6.3,APP-2010
-iPad (10th gen),APP-2028,Apple,Tablet,2022-10,"A2696, A2757, A2777, A3162",10.9in,248.6 x 179.5 x 7,APP-2011
-iPad Pro 11 (4th gen),APP-2029,Apple,Tablet,2022-10,"A2759, A2761, A2435, A2762",11in,247.6 x 178.5 x 5.9,APP-2008
-iPad Pro 12.9 (6th gen),APP-2030,Apple,Tablet,2022-10,"A2436, A2437, A2764, A2766",12.9in,280.6 x 214.9 x 6.4,APP-2009
-iPad Air 13 (M2),APP-2031,Apple,Tablet,2024-05,"A2898, A2899, A2900",13in,280.6 x 214.9 x 6.1,APP-2013
-iPad Pro 11 (M4),APP-2032,Apple,Tablet,2024-05,"A2836, A2837, A3006",11in,249.7 x 177.5 x 5.3,APP-2014
-iPad Pro 13 (M4),APP-2033,Apple,Tablet,2024-05,"A2925, A2926, A3007",13in,281.6 x 215.5 x 5.1,APP-2015
-iPad mini (A17 Pro),APP-2034,Apple,Tablet,2024-10,"A2993, A2995, A2996",8.3in,195.4 x 134.8 x 6.3,APP-2010
-iPad (A16),APP-2035,Apple,Tablet,2025-03,"A3354, A3355, A3356",11in,248.6 x 179.5 x 7,APP-2011
-iPad Air 13 (M3),APP-2036,Apple,Tablet,2025-03,"A3268, A3269, A3271",13in,280.6 x 214.9 x 6.1,APP-2013
-iPad Pro 11 (M5),APP-2037,Apple,Tablet,2025-10,"A3357, A3358, A3359",11in,249.7 x 177.5 x 5.3,APP-2014
-iPad Pro 13 (M5),APP-2038,Apple,Tablet,2025-10,"A3360, A3361, A3362",13in,281.6 x 215.5 x 5.1,APP-2015
-iPad Air 13 (M4),APP-2039,Apple,Tablet,2026-03,"A3461, A3462, A3464",13in,280.6 x 214.9 x 6.1,APP-2013
-iPad mini (A20 Pro),APP-2040,Apple,Tablet,2026-10,"A3595, A3596, A3597",8.5in,195.3 x 132.6 x 5.4,APP-2016
+iPad Air (4th gen),APP-2022,Apple,Tablet,2020-10,"A2316, A2324, A2325, A2072",10.9in,247.6 x 178.5 x 6.1,APP-2008
+iPad Air (5th gen),APP-2022,Apple,Tablet,2022-03,"A2588, A2589, A2591",10.9in,247.6 x 178.5 x 6.1,APP-2008
+iPad Air 11 (M2),APP-2022,Apple,Tablet,2024-05,"A2902, A2903, A2904",11in,247.6 x 178.5 x 6.1,APP-2012
+iPad Air 11 (M3),APP-2022,Apple,Tablet,2025-03,"A3266, A3267, A3270",11in,247.6 x 178.5 x 6.1,APP-2012
+iPad Air 11 (M4),APP-2022,Apple,Tablet,2026-03,"A3459, A3460, A3463",11in,247.6 x 178.5 x 6.1,APP-2012
+iPad mini (6th gen),APP-2023,Apple,Tablet,2021-09,"A2567, A2568, A2569",8.3in,195.4 x 134.8 x 6.3,APP-2010
+iPad mini (A17 Pro),APP-2023,Apple,Tablet,2024-10,"A2993, A2995, A2996",8.3in,195.4 x 134.8 x 6.3,APP-2010
+iPad (10th gen),APP-2024,Apple,Tablet,2022-10,"A2696, A2757, A2777, A3162",10.9in,248.6 x 179.5 x 7,APP-2011
+iPad (A16),APP-2024,Apple,Tablet,2025-03,"A3354, A3355, A3356",11in,248.6 x 179.5 x 7,APP-2011
+iPad Air 13 (M2),APP-2025,Apple,Tablet,2024-05,"A2898, A2899, A2900",13in,280.6 x 214.9 x 6.1,APP-2013
+iPad Air 13 (M3),APP-2025,Apple,Tablet,2025-03,"A3268, A3269, A3271",13in,280.6 x 214.9 x 6.1,APP-2013
+iPad Air 13 (M4),APP-2025,Apple,Tablet,2026-03,"A3461, A3462, A3464",13in,280.6 x 214.9 x 6.1,APP-2013
+iPad Pro 11 (M4),APP-2026,Apple,Tablet,2024-05,"A2836, A2837, A3006",11in,249.7 x 177.5 x 5.3,APP-2014
+iPad Pro 11 (M5),APP-2026,Apple,Tablet,2025-10,"A3357, A3358, A3359",11in,249.7 x 177.5 x 5.3,APP-2014
+iPad Pro 13 (M4),APP-2027,Apple,Tablet,2024-05,"A2925, A2926, A3007",13in,281.6 x 215.5 x 5.1,APP-2015
+iPad Pro 13 (M5),APP-2027,Apple,Tablet,2025-10,"A3360, A3361, A3362",13in,281.6 x 215.5 x 5.1,APP-2015
+iPad mini (A20 Pro),APP-2028,Apple,Tablet,2026-10,"A3595, A3596, A3597",8.5in,195.3 x 132.6 x 5.4,APP-2016
 Apple Watch (1st gen) 38mm,APP-3001,Apple,Wearable,2015-04,A1553,,,APP-3001
 Apple Watch (1st gen) 42mm,APP-3002,Apple,Wearable,2015-04,A1554,,,APP-3002
 Apple Watch Series 1 38mm,APP-3003,Apple,Wearable,2016-09,A1802,,38 x 33.3 x 10.5,APP-3001
@@ -617,88 +617,88 @@ Apple Watch Series 2 42mm,APP-3006,Apple,Wearable,2016-09,"A1758, A1817",1.65in,
 Apple Watch Series 3 38mm,APP-3007,Apple,Wearable,2017-09,"A1858, A1860, A1889, A1890",,38 x 33.3 x 11.4,APP-3001
 Apple Watch Series 3 42mm,APP-3008,Apple,Wearable,2017-09,"A1859, A1861, A1891, A1892",1.65in,42.5 x 36.4 x 11.4,APP-3002
 Apple Watch Series 4 40mm,APP-3009,Apple,Wearable,2018-09,"A1977, A1975, A2007",,40 x 34 x 10.7,APP-3003
+Apple Watch Series 5 40mm,APP-3009,Apple,Wearable,2019-09,"A2092, A2094, A2156",,40 x 34 x 10.74,APP-3003
+Apple Watch SE (1st gen) 40mm,APP-3009,Apple,Wearable,2020-09,"A2351, A2353, A2355",,40 x 34 x 10.7,APP-3003
+Apple Watch Series 6 40mm,APP-3009,Apple,Wearable,2020-09,"A2291, A2293, A2375",,40 x 34 x 10.7,APP-3003
+Apple Watch SE (2nd gen) 40mm,APP-3009,Apple,Wearable,2022-09,"A2722, A2726, A2725, A2855",,40 x 34 x 10.7,APP-3003
+Apple Watch SE 3 40mm,APP-3009,Apple,Wearable,2025-09,"A3324, A3391, A3326, A3327",,40 x 34 x 10.7,APP-3003
 Apple Watch Series 4 44mm,APP-3010,Apple,Wearable,2018-09,"A1978, A1976, A2008",1.78in,44 x 38 x 10.7,APP-3004
 Apple Watch Series 5 44mm,APP-3010,Apple,Wearable,2019-09,"A2093, A2095, A2157",1.78in,44 x 38 x 10.7,APP-3004
 Apple Watch SE (1st gen) 44mm,APP-3010,Apple,Wearable,2020-09,"A2352, A2354, A2356",,44 x 38 x 10.7,APP-3004
 Apple Watch Series 6 44mm,APP-3010,Apple,Wearable,2020-09,"A2292, A2294, A2376",1.78in,44 x 38 x 10.7,APP-3004
 Apple Watch SE (2nd gen) 44mm,APP-3010,Apple,Wearable,2022-09,"A2723, A2727, A2724, A2856",,44 x 38 x 10.7,APP-3004
 Apple Watch SE 3 44mm,APP-3010,Apple,Wearable,2025-09,"A3325, A3392, A3328, A3329",1.78in,44 x 38 x 10.7,APP-3004
-Apple Watch Series 5 40mm,APP-3011,Apple,Wearable,2019-09,"A2092, A2094, A2156",,40 x 34 x 10.74,APP-3003
-Apple Watch SE (1st gen) 40mm,APP-3012,Apple,Wearable,2020-09,"A2351, A2353, A2355",,40 x 34 x 10.7,APP-3003
-Apple Watch Series 6 40mm,APP-3013,Apple,Wearable,2020-09,"A2291, A2293, A2375",,40 x 34 x 10.7,APP-3003
-Apple Watch Series 7 41mm,APP-3014,Apple,Wearable,2021-10,"A2473, A2475, A2476",,41 x 35 x 10.7,APP-3005
-Apple Watch Series 7 45mm,APP-3015,Apple,Wearable,2021-10,"A2474, A2477, A2478",1.9in,45 x 38 x 10.7,APP-3006
-Apple Watch SE (2nd gen) 40mm,APP-3016,Apple,Wearable,2022-09,"A2722, A2726, A2725, A2855",,40 x 34 x 10.7,APP-3003
-Apple Watch Series 8 41mm,APP-3017,Apple,Wearable,2022-09,"A2770, A2772, A2773, A2857",,41 x 35 x 10.7,APP-3005
-Apple Watch Series 8 45mm,APP-3018,Apple,Wearable,2022-09,"A2771, A2774, A2775, A2858",1.9in,45 x 38 x 10.7,APP-3006
-Apple Watch Ultra 49mm,APP-3019,Apple,Wearable,2022-09,"A2622, A2684, A2859",1.92in,49 x 44 x 14.4,APP-3007
-Apple Watch Series 9 41mm,APP-3020,Apple,Wearable,2023-09,"A2978, A2982, A2983",,41 x 35 x 10.7,APP-3005
-Apple Watch Series 9 45mm,APP-3021,Apple,Wearable,2023-09,"A2980, A2984, A2985",1.9in,45 x 38 x 10.7,APP-3006
-Apple Watch Ultra 2 49mm,APP-3022,Apple,Wearable,2023-09,"A2986, A2987",1.92in,49 x 44 x 14.4,APP-3007
-Apple Watch Series 10 42mm,APP-3023,Apple,Wearable,2024-09,"A2997, A2998, A3001, A3002",,42 x 36 x 9.7,APP-3008
-Apple Watch Series 10 46mm,APP-3024,Apple,Wearable,2024-09,"A2999, A3000, A3003, A3206",1.96in,46 x 39 x 9.7,APP-3009
-Apple Watch SE 3 40mm,APP-3025,Apple,Wearable,2025-09,"A3324, A3391, A3326, A3327",,40 x 34 x 10.7,APP-3003
-Apple Watch Series 11 42mm,APP-3026,Apple,Wearable,2025-09,"A3331, A3450, A3335, A3452",,42 x 36 x 9.7,APP-3008
-Apple Watch Series 11 46mm,APP-3027,Apple,Wearable,2025-09,"A3333, A3451, A3337, A3453",1.96in,46 x 39 x 9.7,APP-3009
-Apple Watch Ultra 3 49mm,APP-3028,Apple,Wearable,2025-09,"A3281, A3282",1.98in,49 x 44 x 12,APP-3007
-Apple Watch Series 12 42mm,APP-3029,Apple,Wearable,2026-09,"A3581, A3583, A3582, A3586",,42 x 37 x 9.7,APP-3010
-Apple Watch Series 12 46mm,APP-3030,Apple,Wearable,2026-09,"A3584, A3585, A3587, A3588",,46 x 40 x 9.7,APP-3011
-Apple Watch Ultra 4 49mm,APP-3031,Apple,Wearable,2026-09,"A3579, A3580",,49 x 44 x 12,APP-3007
+Apple Watch Series 7 41mm,APP-3011,Apple,Wearable,2021-10,"A2473, A2475, A2476",,41 x 35 x 10.7,APP-3005
+Apple Watch Series 7 45mm,APP-3012,Apple,Wearable,2021-10,"A2474, A2477, A2478",1.9in,45 x 38 x 10.7,APP-3006
+Apple Watch Series 8 45mm,APP-3012,Apple,Wearable,2022-09,"A2771, A2774, A2775, A2858",1.9in,45 x 38 x 10.7,APP-3006
+Apple Watch Series 9 45mm,APP-3012,Apple,Wearable,2023-09,"A2980, A2984, A2985",1.9in,45 x 38 x 10.7,APP-3006
+Apple Watch Series 8 41mm,APP-3013,Apple,Wearable,2022-09,"A2770, A2772, A2773, A2857",,41 x 35 x 10.7,APP-3005
+Apple Watch Ultra 49mm,APP-3014,Apple,Wearable,2022-09,"A2622, A2684, A2859",1.92in,49 x 44 x 14.4,APP-3007
+Apple Watch Ultra 2 49mm,APP-3014,Apple,Wearable,2023-09,"A2986, A2987",1.92in,49 x 44 x 14.4,APP-3007
+Apple Watch Ultra 3 49mm,APP-3014,Apple,Wearable,2025-09,"A3281, A3282",1.98in,49 x 44 x 12,APP-3007
+Apple Watch Ultra 4 49mm,APP-3014,Apple,Wearable,2026-09,"A3579, A3580",,49 x 44 x 12,APP-3007
+Apple Watch Series 9 41mm,APP-3015,Apple,Wearable,2023-09,"A2978, A2982, A2983",,41 x 35 x 10.7,APP-3005
+Apple Watch Series 10 42mm,APP-3016,Apple,Wearable,2024-09,"A2997, A2998, A3001, A3002",,42 x 36 x 9.7,APP-3008
+Apple Watch Series 11 42mm,APP-3016,Apple,Wearable,2025-09,"A3331, A3450, A3335, A3452",,42 x 36 x 9.7,APP-3008
+Apple Watch Series 10 46mm,APP-3017,Apple,Wearable,2024-09,"A2999, A3000, A3003, A3206",1.96in,46 x 39 x 9.7,APP-3009
+Apple Watch Series 11 46mm,APP-3017,Apple,Wearable,2025-09,"A3333, A3451, A3337, A3453",1.96in,46 x 39 x 9.7,APP-3009
+Apple Watch Series 12 42mm,APP-3018,Apple,Wearable,2026-09,"A3581, A3583, A3582, A3586",,42 x 37 x 9.7,APP-3010
+Apple Watch Series 12 46mm,APP-3019,Apple,Wearable,2026-09,"A3584, A3585, A3587, A3588",,46 x 40 x 9.7,APP-3011
 "MacBook Pro (13-inch, 2016, Four Thunderbolt 3 ports)",APP-5001,Apple,Laptop,2016-11,A1706,13.3in,304.1 x 212.4 x 14.9,
-"MacBook Pro (13-inch, 2016, Two Thunderbolt 3 ports)",APP-5002,Apple,Laptop,2016-11,A1708,13.3in,304.1 x 212.4 x 14.9,
-"MacBook Pro (15-inch, 2016)",APP-5003,Apple,Laptop,2016-11,A1707,15.4in,349.3 x 240.7 x 15.5,
-"MacBook Air (13-inch, 2017)",APP-5004,Apple,Laptop,2017-06,A1466,13.3in,325 x 227 x 17,
-"MacBook Pro (13-inch, 2017, Four Thunderbolt 3 ports)",APP-5005,Apple,Laptop,2017-06,A1706,13.3in,304.1 x 212.4 x 14.9,
-"MacBook Pro (13-inch, 2017, Two Thunderbolt 3 ports)",APP-5006,Apple,Laptop,2017-06,A1708,13.3in,304.1 x 212.4 x 14.9,
-"MacBook Pro (15-inch, 2017)",APP-5007,Apple,Laptop,2017-06,A1707,15.4in,349.3 x 240.7 x 15.5,
-"MacBook Pro (13-inch, 2018, Four Thunderbolt 3 ports)",APP-5008,Apple,Laptop,2018-07,A1989,13.3in,304.1 x 212.4 x 14.9,
-"MacBook Pro (15-inch, 2018)",APP-5009,Apple,Laptop,2018-07,A1990,15.4in,349.3 x 240.7 x 15.5,
-"MacBook Air (Retina, 13-inch, 2018)",APP-5010,Apple,Laptop,2018-11,A1932,13.3in,304.1 x 212.4 x 15.6,
-"MacBook Pro (13-inch, 2019, Four Thunderbolt 3 ports)",APP-5011,Apple,Laptop,2019-05,A1989,13.3in,304.1 x 212.4 x 14.9,
-"MacBook Pro (15-inch, 2019)",APP-5012,Apple,Laptop,2019-05,A1990,15.4in,349.3 x 240.7 x 15.5,
-"MacBook Air (Retina, 13-inch, 2019)",APP-5013,Apple,Laptop,2019-07,A1932,13.3in,304.1 x 212.4 x 15.6,
-"MacBook Pro (13-inch, 2019, Two Thunderbolt 3 ports)",APP-5014,Apple,Laptop,2019-07,A2159,13.3in,304.1 x 212.4 x 14.9,
-"MacBook Pro (16-inch, 2019)",APP-5015,Apple,Laptop,2019-11,A2141,16in,357.9 x 245.9 x 16.2,
-"MacBook Air (Retina, 13-inch, 2020)",APP-5016,Apple,Laptop,2020-03,A2179,13.3in,304.1 x 212.4 x 16.1,
-"MacBook Pro (13-inch, 2020, Four Thunderbolt 3 ports)",APP-5017,Apple,Laptop,2020-05,A2251,13.3in,304.1 x 212.4 x 15.6,
-"MacBook Pro (13-inch, 2020, Two Thunderbolt 3 ports)",APP-5018,Apple,Laptop,2020-05,A2289,13.3in,304.1 x 212.4 x 15.6,
-"MacBook Air (M1, 2020)",APP-5019,Apple,Laptop,2020-11,A2337,13.3in,304.1 x 212.4 x 16.1,
-"MacBook Pro (13-inch, M1, 2020)",APP-5020,Apple,Laptop,2020-11,A2338,13.3in,304.1 x 212.4 x 15.6,
-"MacBook Pro (14-inch, 2021)",APP-5021,Apple,Laptop,2021-10,A2442,14.2in,312.6 x 221.2 x 15.5,
-"MacBook Pro (16-inch, 2021)",APP-5022,Apple,Laptop,2021-10,A2485,16.2in,355.7 x 248.1 x 16.8,
-"MacBook Pro (13-inch, M2, 2022)",APP-5023,Apple,Laptop,2022-06,A2338,13.3in,304.1 x 212.4 x 15.6,
-"MacBook Air (M2, 2022)",APP-5024,Apple,Laptop,2022-07,A2681,13.6in,304.1 x 215 x 11.3,
-"MacBook Air (13-inch, M3, 2024)",APP-5024,Apple,Laptop,2024-03,A3113,13.6in,304.1 x 215 x 11.3,
-"MacBook Air (13-inch, M4, 2025)",APP-5024,Apple,Laptop,2025-03,A3240,13.6in,304.1 x 215 x 11.3,
-"MacBook Air (13-inch, M5)",APP-5024,Apple,Laptop,2026-03,A3449,13.6in,,
-"MacBook Pro (14-inch, 2023)",APP-5025,Apple,Laptop,2023-01,A2779,14.2in,312.6 x 221.2 x 15.5,
-"MacBook Pro (16-inch, 2023)",APP-5026,Apple,Laptop,2023-01,A2780,16.2in,355.7 x 248.1 x 16.8,
-"MacBook Air (15-inch, M2, 2023)",APP-5027,Apple,Laptop,2023-06,A2941,15.3in,340.4 x 237.6 x 11.5,
-"MacBook Pro (14-inch, Nov 2023, M3 Pro or M3 Max)",APP-5028,Apple,Laptop,2023-11,A2992,14.2in,312.6 x 221.2 x 15.5,
-"MacBook Pro (14-inch, Nov 2023, M3)",APP-5029,Apple,Laptop,2023-11,A2918,14.2in,312.6 x 221.2 x 15.5,
-"MacBook Pro (16-inch, Nov 2023)",APP-5030,Apple,Laptop,2023-11,A2991,16.2in,355.7 x 248.1 x 16.8,
-"MacBook Air (15-inch, M3, 2024)",APP-5031,Apple,Laptop,2024-03,A3114,15.3in,340.4 x 237.6 x 11.5,
-"MacBook Pro (14-inch, 2024, M4 Pro or M4 Max)",APP-5032,Apple,Laptop,2024-11,"A3401, A3185",14.2in,312.6 x 221.2 x 15.5,
-"MacBook Pro (14-inch, 2024, M4)",APP-5033,Apple,Laptop,2024-11,A3112,14.2in,312.6 x 221.2 x 15.5,
-"MacBook Pro (16-inch, 2024)",APP-5034,Apple,Laptop,2024-11,"A3403, A3186",16.2in,355.7 x 248.1 x 16.8,
-"MacBook Air (15-inch, M4, 2025)",APP-5035,Apple,Laptop,2025-03,A3241,15.3in,340.4 x 237.6 x 11.5,
-"MacBook Pro (14-inch, M5)",APP-5036,Apple,Laptop,2025-10,A3434,14.2in,312.6 x 221.2 x 15.5,
-"MacBook Air (15-inch, M5)",APP-5037,Apple,Laptop,2026-03,A3448,15.3in,,
-"MacBook Pro (14-inch, M5 Pro or M5 Max)",APP-5038,Apple,Laptop,2026-03,"A3426, A3427",14.2in,,
-"MacBook Pro (16-inch, M5 Pro or M5 Max)",APP-5039,Apple,Laptop,2026-03,"A3428, A3429",16.2in,,
-"MacBook Pro (14-inch PROLED XDR, M5 Pro or M5 Max)",APP-5040,Apple,Laptop,2026-10,"A3468, A3375",14.2in,,
-"MacBook Pro (14-inch, M6)",APP-5041,Apple,Laptop,2026-10,A3536,14.2in,,
-"MacBook Pro (16-inch PROLED XDR, M5 Pro or M5 Max)",APP-5042,Apple,Laptop,2026-10,"A3469, A3376",16.2in,,
+"MacBook Pro (13-inch, 2016, Two Thunderbolt 3 ports)",APP-5001,Apple,Laptop,2016-11,A1708,13.3in,304.1 x 212.4 x 14.9,
+"MacBook Pro (13-inch, 2017, Four Thunderbolt 3 ports)",APP-5001,Apple,Laptop,2017-06,A1706,13.3in,304.1 x 212.4 x 14.9,
+"MacBook Pro (13-inch, 2017, Two Thunderbolt 3 ports)",APP-5001,Apple,Laptop,2017-06,A1708,13.3in,304.1 x 212.4 x 14.9,
+"MacBook Pro (13-inch, 2018, Four Thunderbolt 3 ports)",APP-5001,Apple,Laptop,2018-07,A1989,13.3in,304.1 x 212.4 x 14.9,
+"MacBook Pro (13-inch, 2019, Four Thunderbolt 3 ports)",APP-5001,Apple,Laptop,2019-05,A1989,13.3in,304.1 x 212.4 x 14.9,
+"MacBook Pro (13-inch, 2019, Two Thunderbolt 3 ports)",APP-5001,Apple,Laptop,2019-07,A2159,13.3in,304.1 x 212.4 x 14.9,
+"MacBook Pro (13-inch, 2020, Four Thunderbolt 3 ports)",APP-5001,Apple,Laptop,2020-05,A2251,13.3in,304.1 x 212.4 x 15.6,
+"MacBook Pro (13-inch, 2020, Two Thunderbolt 3 ports)",APP-5001,Apple,Laptop,2020-05,A2289,13.3in,304.1 x 212.4 x 15.6,
+"MacBook Pro (13-inch, M1, 2020)",APP-5001,Apple,Laptop,2020-11,A2338,13.3in,304.1 x 212.4 x 15.6,
+"MacBook Pro (13-inch, M2, 2022)",APP-5001,Apple,Laptop,2022-06,A2338,13.3in,304.1 x 212.4 x 15.6,
+"MacBook Pro (15-inch, 2016)",APP-5002,Apple,Laptop,2016-11,A1707,15.4in,349.3 x 240.7 x 15.5,
+"MacBook Pro (15-inch, 2017)",APP-5002,Apple,Laptop,2017-06,A1707,15.4in,349.3 x 240.7 x 15.5,
+"MacBook Pro (15-inch, 2018)",APP-5002,Apple,Laptop,2018-07,A1990,15.4in,349.3 x 240.7 x 15.5,
+"MacBook Pro (15-inch, 2019)",APP-5002,Apple,Laptop,2019-05,A1990,15.4in,349.3 x 240.7 x 15.5,
+"MacBook Air (13-inch, 2017)",APP-5003,Apple,Laptop,2017-06,A1466,13.3in,325 x 227 x 17,
+"MacBook Air (Retina, 13-inch, 2018)",APP-5004,Apple,Laptop,2018-11,A1932,13.3in,304.1 x 212.4 x 15.6,
+"MacBook Air (Retina, 13-inch, 2019)",APP-5004,Apple,Laptop,2019-07,A1932,13.3in,304.1 x 212.4 x 15.6,
+"MacBook Air (Retina, 13-inch, 2020)",APP-5004,Apple,Laptop,2020-03,A2179,13.3in,304.1 x 212.4 x 16.1,
+"MacBook Air (M1, 2020)",APP-5004,Apple,Laptop,2020-11,A2337,13.3in,304.1 x 212.4 x 16.1,
+"MacBook Pro (16-inch, 2019)",APP-5005,Apple,Laptop,2019-11,A2141,16in,357.9 x 245.9 x 16.2,
+"MacBook Pro (14-inch, 2021)",APP-5006,Apple,Laptop,2021-10,A2442,14.2in,312.6 x 221.2 x 15.5,
+"MacBook Pro (14-inch, 2023)",APP-5006,Apple,Laptop,2023-01,A2779,14.2in,312.6 x 221.2 x 15.5,
+"MacBook Pro (14-inch, Nov 2023, M3 Pro or M3 Max)",APP-5006,Apple,Laptop,2023-11,A2992,14.2in,312.6 x 221.2 x 15.5,
+"MacBook Pro (14-inch, Nov 2023, M3)",APP-5006,Apple,Laptop,2023-11,A2918,14.2in,312.6 x 221.2 x 15.5,
+"MacBook Pro (14-inch, 2024, M4 Pro or M4 Max)",APP-5006,Apple,Laptop,2024-11,"A3401, A3185",14.2in,312.6 x 221.2 x 15.5,
+"MacBook Pro (14-inch, 2024, M4)",APP-5006,Apple,Laptop,2024-11,A3112,14.2in,312.6 x 221.2 x 15.5,
+"MacBook Pro (14-inch, M5)",APP-5006,Apple,Laptop,2025-10,A3434,14.2in,312.6 x 221.2 x 15.5,
+"MacBook Pro (14-inch, M5 Pro or M5 Max)",APP-5006,Apple,Laptop,2026-03,"A3426, A3427",14.2in,,
+"MacBook Pro (16-inch, 2021)",APP-5007,Apple,Laptop,2021-10,A2485,16.2in,355.7 x 248.1 x 16.8,
+"MacBook Pro (16-inch, 2023)",APP-5007,Apple,Laptop,2023-01,A2780,16.2in,355.7 x 248.1 x 16.8,
+"MacBook Pro (16-inch, Nov 2023)",APP-5007,Apple,Laptop,2023-11,A2991,16.2in,355.7 x 248.1 x 16.8,
+"MacBook Pro (16-inch, 2024)",APP-5007,Apple,Laptop,2024-11,"A3403, A3186",16.2in,355.7 x 248.1 x 16.8,
+"MacBook Pro (16-inch, M5 Pro or M5 Max)",APP-5007,Apple,Laptop,2026-03,"A3428, A3429",16.2in,,
+"MacBook Air (M2, 2022)",APP-5008,Apple,Laptop,2022-07,A2681,13.6in,304.1 x 215 x 11.3,
+"MacBook Air (13-inch, M3, 2024)",APP-5008,Apple,Laptop,2024-03,A3113,13.6in,304.1 x 215 x 11.3,
+"MacBook Air (13-inch, M4, 2025)",APP-5008,Apple,Laptop,2025-03,A3240,13.6in,304.1 x 215 x 11.3,
+"MacBook Air (13-inch, M5)",APP-5008,Apple,Laptop,2026-03,A3449,13.6in,,
+"MacBook Air (15-inch, M2, 2023)",APP-5009,Apple,Laptop,2023-06,A2941,15.3in,340.4 x 237.6 x 11.5,
+"MacBook Air (15-inch, M3, 2024)",APP-5009,Apple,Laptop,2024-03,A3114,15.3in,340.4 x 237.6 x 11.5,
+"MacBook Air (15-inch, M4, 2025)",APP-5009,Apple,Laptop,2025-03,A3241,15.3in,340.4 x 237.6 x 11.5,
+"MacBook Air (15-inch, M5)",APP-5009,Apple,Laptop,2026-03,A3448,15.3in,,
+"MacBook Pro (14-inch PROLED XDR, M5 Pro or M5 Max)",APP-5010,Apple,Laptop,2026-10,"A3468, A3375",14.2in,,
+"MacBook Pro (14-inch, M6)",APP-5011,Apple,Laptop,2026-10,A3536,14.2in,,
+"MacBook Pro (16-inch PROLED XDR, M5 Pro or M5 Max)",APP-5012,Apple,Laptop,2026-10,"A3469, A3376",16.2in,,
 AirPods (1st gen),APP-6001,Apple,Earbuds,2016-12,A1602,,,
 AirPods (2nd gen),APP-6001,Apple,Earbuds,2019-03,"A1602, A1938",,,
 AirPods Pro (1st gen),APP-6002,Apple,Earbuds,2019-10,A2190,,,
 AirPods (3rd gen),APP-6003,Apple,Earbuds,2021-10,"A2566, A2897",,,
 "AirPods Pro (2nd gen, Lightning)",APP-6004,Apple,Earbuds,2022-09,A2700,,,
-"AirPods Pro (2nd gen, USB-C)",APP-6005,Apple,Earbuds,2023-09,A2968,,,
-AirPods 4,APP-6006,Apple,Earbuds,2024-09,A3058,,,
-AirPods 4 with Active Noise Cancellation,APP-6007,Apple,Earbuds,2024-09,A3059,,,
-AirPods Pro 3,APP-6008,Apple,Earbuds,2025-09,A3122,,,
-AirPods 5,APP-6009,Apple,Earbuds,2026-09,"A3530, A3529",,,
+"AirPods Pro (2nd gen, USB-C)",APP-6004,Apple,Earbuds,2023-09,A2968,,,
+AirPods 4,APP-6005,Apple,Earbuds,2024-09,A3058,,,
+AirPods 4 with Active Noise Cancellation,APP-6005,Apple,Earbuds,2024-09,A3059,,,
+AirPods 5,APP-6005,Apple,Earbuds,2026-09,"A3530, A3529",,,
+AirPods Pro 3,APP-6006,Apple,Earbuds,2025-09,A3122,,,
 Archos 40 Titanium,ARC-1001,Archos,Phone,2013-06,,4.0in,125 x 65 x 8.5,ARC-1001
 Archos 45 Platinum,ARC-1002,Archos,Phone,2013-06,,4.5in,142.5 x 71.8 x 9.2,ARC-1002
 Archos 45 Titanium,ARC-1003,Archos,Phone,2013-06,,4.5in,133.8 x 68.2 x 10,ARC-1003
@@ -2932,15 +2932,15 @@ Fitbit Inspire 3,GOO-3029,Google,Wearable,2022-08,,1.4in,39.32 x 18.6 x 11.75,GO
 Fitbit Sense 2,GOO-3030,Google,Wearable,2022-08,,1.58in,40.5 x 40.5 x 11.2,GOO-3019
 Fitbit Versa 4,GOO-3031,Google,Wearable,2022-08,,1.58in,40.5 x 40.5 x 11.2,GOO-3019
 Pixel Watch 41mm,GOO-3032,Google,Wearable,2022-10,,1.2in,41 x 41 x 12.3,GOO-3025
-Pixel Watch 2 41mm,GOO-3033,Google,Wearable,2023-10,,1.2in,41 x 41 x 12.3,GOO-3026
-Fitbit Ace LTE,GOO-3034,Google,Wearable,2024-05,,,41.04 x 44.89 x 13.35,GOO-3027
-Pixel Watch 3 41mm,GOO-3035,Google,Wearable,2024-08,,1.2in,41 x 41 x 12.3,GOO-3028
-Pixel Watch 3 45mm,GOO-3036,Google,Wearable,2024-08,,1.4in,45 x 45 x 12.3,GOO-3029
-Pixel Watch 4 41mm,GOO-3037,Google,Wearable,2025-08,,1.2in,41 x 41 x 12.3,GOO-3030
-Pixel Watch 4 45mm,GOO-3038,Google,Wearable,2025-08,,1.4in,45 x 45 x 12.3,GOO-3031
-Pixel Watch 5 41mm,GOO-3039,Google,Wearable,2026-08,,1.2in,41 x 41 x 12.3,GOO-3032
-Pixel Watch 5 45mm,GOO-3040,Google,Wearable,2026-08,,1.4in,45 x 45 x 12.3,GOO-3033
-Google Fitbit Edge,GOO-3041,Google,Wearable,2026-10,,,,GOO-3034
+Pixel Watch 2 41mm,GOO-3032,Google,Wearable,2023-10,,1.2in,41 x 41 x 12.3,GOO-3026
+Pixel Watch 3 41mm,GOO-3032,Google,Wearable,2024-08,,1.2in,41 x 41 x 12.3,GOO-3028
+Fitbit Ace LTE,GOO-3033,Google,Wearable,2024-05,,,41.04 x 44.89 x 13.35,GOO-3027
+Pixel Watch 3 45mm,GOO-3034,Google,Wearable,2024-08,,1.4in,45 x 45 x 12.3,GOO-3029
+Pixel Watch 4 41mm,GOO-3035,Google,Wearable,2025-08,,1.2in,41 x 41 x 12.3,GOO-3030
+Pixel Watch 5 41mm,GOO-3035,Google,Wearable,2026-08,,1.2in,41 x 41 x 12.3,GOO-3032
+Pixel Watch 4 45mm,GOO-3036,Google,Wearable,2025-08,,1.4in,45 x 45 x 12.3,GOO-3031
+Pixel Watch 5 45mm,GOO-3036,Google,Wearable,2026-08,,1.4in,45 x 45 x 12.3,GOO-3033
+Google Fitbit Edge,GOO-3037,Google,Wearable,2026-10,,,,GOO-3034
 Pixel Buds (2nd gen),GOO-6001,Google,Earbuds,2020-04,,,,
 Pixel Buds A-Series,GOO-6002,Google,Earbuds,2021-06,,,,
 Pixel Buds Pro,GOO-6003,Google,Earbuds,2022-07,,,,
@@ -9548,158 +9548,158 @@ Galaxy M02,SAM-1662,Samsung,Phone,2021-02,"SM-M022F, SM-M022F/DS, SM-M022G, SM-M
 Galaxy M12 (India),SAM-1663,Samsung,Phone,2021-02,"SM-M127F, SM-M127F/DS, SM-F127G, SM-F127G/DS, SM-M127G, SM-M127G/DS",6.5in,164 x 75.9 x 9.7,SAM-1400
 Galaxy M62,SAM-1664,Samsung,Phone,2021-02,"SM-M625F, SM-M625F/DS",6.7in,163.9 x 76.3 x 9.5,SAM-1378
 Galaxy A52,SAM-1665,Samsung,Phone,2021-03,"SM-A525F, SM-A525F/DS, SM-A525M, SM-A525M/DS",6.5in,159.9 x 75.1 x 8.4,SAM-1405
-Galaxy A52 5G,SAM-1666,Samsung,Phone,2021-03,"SM-A526B, SM-A526B/DS, SM-A5260, SM-A526W, SM-A526U, SM-A526U1",6.5in,159.9 x 75.1 x 8.4,SAM-1405
-Galaxy A72,SAM-1667,Samsung,Phone,2021-03,"SM-A725F, SM-A725F/DS, SM-A725M, SM-A725M/DS",6.7in,165 x 77.4 x 8.4,SAM-1406
-Galaxy XCover 5,SAM-1668,Samsung,Phone,2021-03,"SM-G525F, SM-G525F/DS, SM-G525N",5.3in,147.1 x 71.6 x 9.2,SAM-1404
-Galaxy F02s,SAM-1669,Samsung,Phone,2021-04,"SM-E025F, SM-E025F/DS",6.5in,164.2 x 75.9 x 9.1,SAM-1400
-Galaxy F12,SAM-1670,Samsung,Phone,2021-04,"SM-F127G, SM-F127G/DS, SM-F127F, SM-F127F/DS",6.5in,164 x 75.9 x 9.7,SAM-1400
-Galaxy M12,SAM-1671,Samsung,Phone,2021-04,"SM-M127F, SM-M127F/DSN, SM-M127N",6.5in,164 x 75.9 x 9.7,SAM-1400
-Galaxy M42 5G,SAM-1672,Samsung,Phone,2021-04,"SM-M426B, SM-M426B/DS",6.6in,164.4 x 75.9 x 8.6,SAM-1399
-Galaxy Quantum 2,SAM-1673,Samsung,Phone,2021-04,SM-A826S,6.7in,161.9 x 73.8 x 8.1,SAM-1407
-Galaxy F52 5G,SAM-1674,Samsung,Phone,2021-05,SM-E5260,6.6in,164.6 x 76.3 x 8.7,SAM-1408
-Galaxy A22,SAM-1675,Samsung,Phone,2021-06,"SM-A225F, SM-A225F/DS, SM-A225M, SM-A225M/DS",6.4in,159.3 x 73.6 x 8.4,SAM-1388
-Galaxy A22 5G,SAM-1676,Samsung,Phone,2021-06,"SM-A226B, SM-A226B/DS, SM-A226B/DSN, SM-A226BR, SM-A226BR/N, SM-A226L, SC-56B",6.6in,167.2 x 76.4 x 9,SAM-1409
-Galaxy M32,SAM-1677,Samsung,Phone,2021-06,"SM-M325FV, SM-M325FV/DS, SM-M325F/DS, SM-M325F",6.4in,159.3 x 74 x 8.4,SAM-1410
-Galaxy F22,SAM-1678,Samsung,Phone,2021-07,"SM-E225F, SM-E225F/DS",6.4in,160 x 74 x 9.4,SAM-1411
-Galaxy M21 2021,SAM-1679,Samsung,Phone,2021-07,"SM-M215G, SM-M215G/DS",6.4in,159 x 75.1 x 9,SAM-1412
-Galaxy A03s,SAM-1680,Samsung,Phone,2021-08,"SM-A037F, SM-A037F/DS, SM-A037M, SM-A037G, SM-A037U, SM-S134DL, SM-A037W, SM-A037U1, SM-S135DL",6.5in,164.2 x 75.9 x 9.1,SAM-1400
-Galaxy A12 (India),SAM-1681,Samsung,Phone,2021-08,"SM-A127F, SM-A127F/DS",6.5in,164 x 75.8 x 8.9,SAM-1400
-Galaxy A12 Nacho,SAM-1682,Samsung,Phone,2021-08,"SM-A127F/DSN, SM-A127F/DS, SM-A127F, SM-A127M, SM-A127U",6.5in,164 x 75.8 x 8.9,SAM-1400
-Galaxy A52s 5G,SAM-1683,Samsung,Phone,2021-08,"SM-A528B, SM-A528B/DS, SM-A528N",6.5in,159.9 x 75.1 x 8.4,SAM-1405
-Galaxy M32 5G,SAM-1684,Samsung,Phone,2021-08,"SM-M326B, SM-M326B/DS",6.5in,164.2 x 76.1 x 9.1,SAM-1400
-Galaxy Z Flip3 5G,SAM-1685,Samsung,Phone,2021-08,"SM-F711B, SM-F711N, SM-F711U, SM-F711U1, SM-F711W, SM-F7110",1.9in,86.4 x 72.2 x 15.9,SAM-1413
-Galaxy Z Fold3 5G,SAM-1686,Samsung,Phone,2021-08,"SM-F926B, SM-F926B/DS, SM-F926U, SM-F926U1, SM-F926W, SM-F9260, SM-F926N",6.2in,158.2 x 67.1 x 14.4,SAM-1414
-Galaxy F42 5G,SAM-1687,Samsung,Phone,2021-09,"SM-E426B, SM-E426B/DS",6.6in,167.2 x 76.4 x 9,SAM-1409
-Galaxy M22,SAM-1688,Samsung,Phone,2021-09,"SM-M225FV, SM-M225FV/DS",6.4in,159.9 x 74 x 8.4,SAM-1388
-Galaxy M52 5G,SAM-1689,Samsung,Phone,2021-09,"SM-M526BR, SM-M526BR/DS, SM-M526B, SM-M526B/DS",6.7in,164.2 x 76.4 x 7.4,SAM-1378
-Galaxy A03,SAM-1690,Samsung,Phone,2021-11,"SM-A035F, SM-A035F/DS, SM-A035M, SM-A035G",6.5in,164.2 x 75.9 x 9.1,SAM-1400
-Galaxy A03 Core,SAM-1691,Samsung,Phone,2021-11,"SM-A032F, SM-A032F/DS, SM-A032M",6.5in,164.2 x 75.9 x 9.1,SAM-1400
-Galaxy A13 5G,SAM-1692,Samsung,Phone,2021-12,"SM-A136U, SM-A136U1, SM-A136W, SM-A136B, SM-S136DL",6.5in,164.5 x 76.5 x 8.8,SAM-1400
-Galaxy S21 FE 5G,SAM-1693,Samsung,Phone,2022-01,"SM-G990B, SM-G990B/DS, SM-G990U, SM-G990U1, SM-G990W, SM-G990E, SM-G9900, SM-G990B2, SM-G990U2, SM-G990W2, SM-G990U3",6.4in,155.7 x 74.5 x 7.9,SAM-1415
-Galaxy S22 5G,SAM-1694,Samsung,Phone,2022-02,"SM-S901B, SM-S901B/DS, SM-S901U, SM-S901U1, SM-S901W, SM-S901N, SM-S9010, SM-S901E, SM-S901E/DS",6.1in,146 x 70.6 x 7.6,SAM-1416
-Galaxy S22 Ultra 5G,SAM-1695,Samsung,Phone,2022-02,"SM-S908B, SM-S908B/DS, SM-S908U, SM-S908U1, SM-S908W, SM-S908N, SM-S9080, SM-S908E, SM-S908E/DS",6.8in,163.3 x 77.9 x 8.9,SAM-1418
-Galaxy S22+ 5G,SAM-1696,Samsung,Phone,2022-02,"SM-S906B, SM-S906B/DS, SM-S906U, SM-S906U1, SM-S906W, SM-S906N, SM-S9060, SM-S906E, SM-S906E/DS, SM-S906L",6.6in,157.4 x 75.8 x 7.6,SAM-1417
-Galaxy A13,SAM-1697,Samsung,Phone,2022-03,"SM-A135F, SM-A135F/DS, SM-A135M, SM-A135U, SM-A135U1, SM-A135N",6.6in,165.1 x 76.4 x 8.8,SAM-1419
-Galaxy A23,SAM-1698,Samsung,Phone,2022-03,"SM-A235F, SM-A235F/DS, SM-A235F/DSN, SM-A235M, SM-A235M/DS, SM-A235N",6.6in,165.4 x 76.9 x 8.4,SAM-1419
-Galaxy A33 5G,SAM-1699,Samsung,Phone,2022-03,"SM-A336E, SM-A336B, SM-A336B/DS, SM-A336B/DSN, SM-A336E/DS, SM-A336M, SM-A3360",6.4in,159.7 x 74 x 8.1,SAM-1420
-Galaxy A53 5G,SAM-1700,Samsung,Phone,2022-03,"SM-A536B, SM-A536B/DS, SM-A536U, SM-A536U1, SM-A5360, SM-A536E, SM-A536E/DS, SM-A536V, SM-A536W, SM-A536N, SM-S536DL",6.5in,159.6 x 74.8 x 8.1,SAM-1405
-Galaxy A73 5G,SAM-1701,Samsung,Phone,2022-03,"SM-A736B, SM-A736B/DS",6.7in,163.7 x 76.1 x 7.6,SAM-1378
-Galaxy F23,SAM-1702,Samsung,Phone,2022-03,"SM-E236B, SM-E236B/DS",6.6in,165.5 x 77 x 8.4,SAM-1419
-Galaxy M23,SAM-1703,Samsung,Phone,2022-03,"SM-M236B, SM-M236B/DS, SM-M236L",6.6in,165.5 x 77 x 8.4,SAM-1419
-Galaxy M33,SAM-1704,Samsung,Phone,2022-03,"SM-M336B, SM-M336B/DS, SM-M336BU, SM-M336BU/DS, SM-M336K",6.6in,165.4 x 76.9 x 9.4,SAM-1419
-Galaxy M53,SAM-1705,Samsung,Phone,2022-04,"SM-M536B, SM-M536B/DS, SM-M536B/DSN",6.7in,164.7 x 77 x 7.4,SAM-1378
-Galaxy S20 FE 2022,SAM-1706,Samsung,Phone,2022-04,"SM-G781NK, SM-G781NK22",6.5in,159.8 x 74.5 x 8.4,SAM-1394
-Galaxy M13,SAM-1707,Samsung,Phone,2022-05,"SM-M135F, SM-M135F/DSN",6.6in,165.4 x 76.9 x 8.4,SAM-1419
-Galaxy A13 (SM-A137),SAM-1708,Samsung,Phone,2022-06,"SM-A137F, SM-A137F/DSN, SM-A137F/DS",6.6in,165.1 x 76.4 x 8.8,SAM-1419
-Galaxy F13,SAM-1709,Samsung,Phone,2022-06,"SM-E135F, SM-E135F/DS",6.6in,165.4 x 76.9 x 9.3,SAM-1419
-Galaxy XCover6 Pro,SAM-1710,Samsung,Phone,2022-06,"SM-G736U, SM-G736U1, SM-G736B, SM-G736B/DS",6.6in,168.8 x 79.9 x 9.9,SAM-1421
-Galaxy M13 (India),SAM-1711,Samsung,Phone,2022-07,"SM-M135FU, SM-M135FU/DS",6.6in,165.4 x 76.9 x 9.3,SAM-1419
-Galaxy M13 5G,SAM-1712,Samsung,Phone,2022-07,"SM-M136B, SM-M136B/DS",6.5in,164.5 x 76.5 x 8.8,SAM-1400
-Galaxy A04,SAM-1713,Samsung,Phone,2022-08,"SM-A045F, SM-A045F/DS, SM-A045M",6.5in,164.4 x 76.3 x 9.1,SAM-1400
-Galaxy A04s,SAM-1714,Samsung,Phone,2022-08,"SM-A047F, SM-A047F/DS, SM-A047F/DSN, SM-A047M",6.5in,164.7 x 76.7 x 9.1,SAM-1400
-Galaxy A23 5G,SAM-1715,Samsung,Phone,2022-08,"SM-A236U, SM-A236U1, SM-A236B, SM-A236B/DS, SM-A236B/DSN, SM-A236E, SM-S236DL",6.6in,165.4 x 76.9 x 8.4,SAM-1419
-Galaxy Z Flip4,SAM-1716,Samsung,Phone,2022-08,"SM-F721B, SM-F721B/DS, SM-F721N, SM-F721U, SM-F721U1, SM-F721W, SM-F7210",1.9in,84.9 x 71.9 x 15.9,SAM-1422
-Galaxy Z Fold4,SAM-1717,Samsung,Phone,2022-08,"SM-F936B, SM-F936B/DS, SM-F936U, SM-F936U1, SM-F936N, SM-F936W, SM-F9360",6.2in,155.1 x 67.1 x 14.2,SAM-1423
-Galaxy A04e,SAM-1718,Samsung,Phone,2022-10,"SM-A042F, SM-A042F/DS, SM-A042M, SM-A042M/DS",6.5in,164.2 x 75.9 x 9.1,SAM-1400
-Galaxy M04,SAM-1719,Samsung,Phone,2022-12,"SM-M045F, SM-M045F/DS",6.5in,164.2 x 75.9 x 9.1,SAM-1400
-Galaxy A14 5G,SAM-1720,Samsung,Phone,2023-01,"SM-A146B, SM-A146B/DS, SM-A146P, SM-A146P/DS, SM-A146U, SM-A146U1, SM-A146U1/DS, SM-A146W, SM-A146P/N, SM-A146P/DSN, SM-S146VL, SM-A146M",6.6in,167.7 x 78 x 9.1,SAM-1424
-Galaxy F04,SAM-1721,Samsung,Phone,2023-01,"SM-E045F, SM-E045F/DS",6.5in,164.2 x 75.9 x 9.1,SAM-1400
-Galaxy A14,SAM-1722,Samsung,Phone,2023-02,"SM-A145F, SM-A145F/DSN, SM-A145M, SM-A145M/DS, SM-A145P, SM-A145R",6.6in,167.7 x 78 x 9.1,SAM-1424
-Galaxy S23,SAM-1723,Samsung,Phone,2023-02,"SM-S911B, SM-S911B/DS, SM-S911U, SM-S911U1, SM-S911W, SM-S911N, SM-S9110, SM-S911E, SM-S911E/DS",6.1in,146.3 x 70.9 x 7.6,SAM-1416
-Galaxy S23 Ultra,SAM-1724,Samsung,Phone,2023-02,"SM-S918B, SM-S918B/DS, SM-S918U, SM-S918U1, SM-S918W, SM-S918N, SM-S9180, SM-S918E, SM-S918E/DS",6.8in,163.4 x 78.1 x 8.9,SAM-1425
-Galaxy S23+,SAM-1725,Samsung,Phone,2023-02,"SM-S916B, SM-S916B/DS, SM-S916U, SM-S916U1, SM-S916W, SM-S916N, SM-S9160, SM-S916E, SM-S916E/DS",6.6in,157.8 x 76.2 x 7.6,SAM-1417
-Galaxy A34,SAM-1726,Samsung,Phone,2023-03,"SM-A346E, SM-A346B, SM-A346B/DS, SM-A346B/DSN, SM-A346E/DS, SM-A346E/DSN, SM-A346M, SM-A346M/N, SM-A346M/DSN, SM-A3460",6.6in,161.3 x 78.1 x 8.2,SAM-1426
-Galaxy A54,SAM-1727,Samsung,Phone,2023-03,"SM-A546V, SM-A546U, SM-A546U1, SM-A546B, SM-A546B/DS, SM-A546E, SM-A546E/DS, SM-A5460, SM-A546M, SM-A546M/DS, SM-A546W",6.4in,158.2 x 76.7 x 8.2,SAM-1427
-Galaxy F14,SAM-1728,Samsung,Phone,2023-03,"SM-E146B, SM-E146B/DS",6.6in,166.8 x 77.2 x 9.4,SAM-1424
-Galaxy M14,SAM-1729,Samsung,Phone,2023-03,"SM-M146B, SM-M146B/DS, SM-M146B/DSN",6.6in,166.8 x 77.2 x 9.4,SAM-1424
-Galaxy M54,SAM-1730,Samsung,Phone,2023-03,"SM-M546B, SM-M546B/DS",6.7in,164.9 x 77.3 x 8.4,SAM-1428
-Galaxy A24 4G,SAM-1731,Samsung,Phone,2023-04,"SM-A245F, SM-A245F/DS, SM-A245F/DSN, SM-A245M, SM-A245M/DS, SM-A245N",6.5in,162.1 x 77.6 x 8.3,SAM-1429
-Galaxy F54,SAM-1732,Samsung,Phone,2023-06,"SM-E546B, SM-E546B/DS",6.7in,164.9 x 77.3 x 8.4,SAM-1428
-Galaxy M34 5G,SAM-1733,Samsung,Phone,2023-07,"SM-M346B, SM-M346B/DS, SM-M346B1, SM-M346B1/DS",6.5in,161.7 x 77.2 x 8.8,SAM-1429
-Galaxy Z Flip5,SAM-1734,Samsung,Phone,2023-07,"SM-F731B, SM-F731B/DS, SM-F731U, SM-F731U1, SM-F731W, SM-F731N",3.4in,85.1 x 71.9 x 15.1,SAM-1430
-Galaxy Z Fold5,SAM-1735,Samsung,Phone,2023-07,"SM-F946B, SM-F946B/DS, SM-F946U, SM-F946U1, SM-F946N, SM-F946W, SM-F9460",6.2in,154.9 x 67.1 x 13.4,SAM-1423
-Galaxy F34,SAM-1736,Samsung,Phone,2023-08,"SM-E346B, SM-E346B/DS",6.5in,161.7 x 77.2 x 8.8,SAM-1429
-Galaxy A05,SAM-1737,Samsung,Phone,2023-09,"SM-A055F, SM-A055F/DS, SM-A055M, SM-A055M/DS",6.7in,168.8 x 78.2 x 8.8,SAM-1431
-Galaxy A05s,SAM-1738,Samsung,Phone,2023-09,"SM-A057F, SM-A057F/DS, SM-A057M, SM-A057M/DS, SM-A057G/DSN, SM-A057G",6.7in,168 x 77.8 x 8.8,SAM-1431
-Galaxy S23 FE,SAM-1739,Samsung,Phone,2023-10,"SM-S711B, SM-S711B/DS, SM-S711U1, SM-S711U, SM-S711W, SM-S7110, SM-S711N",6.4in,158 x 76.5 x 8.2,SAM-1427
-Galaxy A15,SAM-1740,Samsung,Phone,2023-12,"SM-A155F, SM-A155F/DSN, SM-A155M, SM-A155M/DS, SM-A155P, SM-A155R",6.5in,160.1 x 76.8 x 8.4,SAM-1432
-Galaxy A15 5G,SAM-1740,Samsung,Phone,2023-12,"SM-A156B, SM-A156B/DS, SM-A156P, SM-A156P/DS, SM-A156U, SM-A156U1, SM-A156U1/DS, SM-A156W, SM-A156P/N, SM-A156P/DSN, SM-S156VL, SM-A156M, SM-A156E, SM-A156E/DSN",6.5in,160.1 x 76.8 x 8.4,SAM-1432
-Galaxy A25,SAM-1741,Samsung,Phone,2023-12,"SM-A256E, SM-A256E/DS, SM-A256E/DSN, SM-A256B, SM-A256B/DS, SM-A256B/DSN, SM-A256U, SM-A256U1",6.5in,161 x 76.5 x 8.3,SAM-1432
-Galaxy S24,SAM-1742,Samsung,Phone,2024-01,"SM-S921B, SM-S921B/DS, SM-S921U, SM-S921U1, SM-S921W, SM-S921N, SM-S9210, SM-S921E, SM-S921E/DS",6.2in,147 x 70.6 x 7.6,SAM-1433
-Galaxy S24 Ultra,SAM-1743,Samsung,Phone,2024-01,"SM-S928B, SM-S928B/DS, SM-S928U, SM-S928U1, SM-S928W, SM-S928N, SM-S9280, SM-S928E, SM-S928E/DS",6.8in,162.3 x 79 x 8.6,SAM-1435
-Galaxy S24+,SAM-1744,Samsung,Phone,2024-01,"SM-S926B, SM-S926B/DS, SM-S926U, SM-S926U1, SM-S926W, SM-S926N, SM-S9260, SM-S926E, SM-S926E/DS",6.7in,158.5 x 75.9 x 7.7,SAM-1434
-Galaxy XCover7,SAM-1745,Samsung,Phone,2024-01,"SM-G556B, SM-G556BU1, SM-G556B/DS",6.6in,169 x 80.1 x 10.2,SAM-1421
-Galaxy A35,SAM-1746,Samsung,Phone,2024-03,"SM-A356E, SM-A356E/DS, SM-A356B, SM-A356B/DS, SM-A356U, SM-A356U1",6.6in,161.7 x 78 x 8.2,SAM-1436
-Galaxy A55,SAM-1747,Samsung,Phone,2024-03,"SM-A556V, SM-A556B, SM-A556B/DS, SM-A556E, SM-A556E/DS, SM-A5560",6.6in,161.1 x 77.4 x 8.2,SAM-1436
-Galaxy F15,SAM-1748,Samsung,Phone,2024-03,"SM-E156B, SM-E156B/DS",6.6in,160.1 x 76.8 x 9.3,SAM-1432
-Galaxy M14 4G,SAM-1749,Samsung,Phone,2024-03,"SM-M145F, SM-M145F/DS",6.7in,168 x 77.8 x 8.8,SAM-1431
-Galaxy M15,SAM-1750,Samsung,Phone,2024-03,"SM-M156B, SM-M156B/DS, SM-M156B/DSN",6.5in,160.1 x 76.8 x 9.3,SAM-1432
-Galaxy M55,SAM-1751,Samsung,Phone,2024-03,"SM-M556B, SM-M556B/DS",6.7in,163.9 x 76.5 x 7.8,SAM-1378
-Galaxy C55,SAM-1752,Samsung,Phone,2024-04,SM-C5560,6.7in,163.9 x 76.5 x 7.8,SAM-1378
-Galaxy F55,SAM-1753,Samsung,Phone,2024-05,"SM-E556B/DS, SM-E556B",6.7in,163.9 x 76.5 x 7.8,SAM-1378
-Galaxy M35,SAM-1754,Samsung,Phone,2024-05,"SM-M356B, SM-M356B/DS",6.6in,162.3 x 78.6 x 9.1,SAM-1436
-Galaxy Z Flip6,SAM-1755,Samsung,Phone,2024-07,"SM-F741B, SM-F741B/DS, SM-F741U, SM-F741U1, SM-F741W, SM-F741N",3.4in,85.1 x 71.9 x 14.9,SAM-1430
-Galaxy Z Fold6,SAM-1756,Samsung,Phone,2024-07,"SM-F956B, SM-F956B/DS, SM-F956U, SM-F956U1, SM-F956N, SM-F956W, SM-F9560",6.3in,153.5 x 68.1 x 12.1,SAM-1437
-Galaxy A06,SAM-1757,Samsung,Phone,2024-08,"SM-A065F, SM-A065F/DS, SM-A065M, SM-A065M/DS",6.7in,167.3 x 77.3 x 8,SAM-1431
-Galaxy F14 4G,SAM-1758,Samsung,Phone,2024-08,"SM-E145F, SM-E145F/DS",6.7in,168 x 77.8 x 8.8,SAM-1431
-Galaxy F05,SAM-1759,Samsung,Phone,2024-09,"SM-E055F, SM-E055F/DS",6.7in,168.8 x 78.2 x 8.8,SAM-1431
-Galaxy M05,SAM-1760,Samsung,Phone,2024-09,"SM-M055F, SM-M055F/DS",6.7in,168.8 x 78.2 x 8.8,SAM-1431
-Galaxy M55s,SAM-1761,Samsung,Phone,2024-09,"SM-M558B, SM-M558B/DS",6.7in,163.9 x 76.5 x 7.8,SAM-1378
-Galaxy S24 FE,SAM-1762,Samsung,Phone,2024-09,"SM-S721B, SM-S721B/DS, SM-S721U1, SM-S721U, SM-S721W, SM-S7210, SM-S721N",6.7in,162 x 77.3 x 8,SAM-1438
-Galaxy A16 5G,SAM-1763,Samsung,Phone,2024-10,"SM-A166B, SM-A166B/DS, SM-A166P, SM-A166P/DS, SM-A166E, SM-A166E/DS, SM-A166W, SM-A166U, SM-A166U1",6.7in,164.4 x 77.9 x 7.9,SAM-1439
-Galaxy Z Fold Special,SAM-1764,Samsung,Phone,2024-10,SM-F958N,6.5in,157.9 x 72.8 x 10.6,SAM-1440
-Galaxy A16,SAM-1765,Samsung,Phone,2024-12,"SM-A165F, SM-A165F/DS, SM-A165M, SM-A165M/DS, SM-A165F/DSB",6.7in,164.4 x 77.9 x 7.9,SAM-1439
-Galaxy S25,SAM-1766,Samsung,Phone,2025-01,"SM-S931B, SM-S931B/DS, SM-S931U, SM-S931U1, SM-S931W, SM-S931N, SM-S9310, SM-S931E, SM-S931E/DS",6.2in,146.9 x 70.5 x 7.2,SAM-1433
-Galaxy S25 Ultra,SAM-1767,Samsung,Phone,2025-01,"SM-S938B, SM-S938B/DS, SM-S938U, SM-S938U1, SM-S938W, SM-S938N, SM-S9380, SM-S938E, SM-S938E/DS",6.9in,162.8 x 77.6 x 8.2,SAM-1441
-Galaxy S25+,SAM-1768,Samsung,Phone,2025-01,"SM-S936B, SM-S936B/DS, SM-S936U, SM-S936U1, SM-S936W, SM-S936N, SM-S9360, SM-S936E, SM-S936E/DS",6.7in,158.4 x 75.8 x 7.3,SAM-1434
-Galaxy A06 5G,SAM-1769,Samsung,Phone,2025-02,"SM-A066B, SM-A066B/DS",6.7in,167.3 x 77.3 x 8,SAM-1431
-Galaxy F06 5G,SAM-1770,Samsung,Phone,2025-02,"SM-E066B, SM-E066B/DS",6.7in,167.4 x 77.4 x 8,SAM-1431
-Galaxy M06,SAM-1771,Samsung,Phone,2025-02,"SM-M066B, SM-M066B/DS",6.74in,167.4 x 77.4 x 8,SAM-1431
-Galaxy M16,SAM-1772,Samsung,Phone,2025-02,"SM-M166P, SM-M166P/DS",6.7in,164.4 x 77.9 x 7.9,SAM-1439
-Galaxy A26,SAM-1773,Samsung,Phone,2025-03,"SM-A266E, SM-A266E/DS, SM-A266E/DSN, SM-A266B, SM-A266B/DS, SM-A266B/DSN, SM-A266U, SM-A266U1, SM-A266W",6.7in,164 x 77.5 x 7.7,SAM-1439
-Galaxy A36,SAM-1774,Samsung,Phone,2025-03,"SM-A366E, SM-A366E/DS, SM-A366B, SM-A366B/DS, SM-A366U, SM-A366U1, SM-A366W",6.7in,162.9 x 78.2 x 7.4,SAM-1438
-Galaxy A56,SAM-1775,Samsung,Phone,2025-03,"SM-A566V, SM-A566B, SM-A566B/DS, SM-A566E, SM-A566E/DS, SM-A5660, SM-A566U, SM-A566U1, SM-A566W, SM-A566S",6.7in,162.2 x 77.5 x 7.4,SAM-1438
-Galaxy F16,SAM-1776,Samsung,Phone,2025-03,"SM-E166P, SM-E166P/DS",6.7in,164.4 x 77.9 x 7.9,SAM-1439
-Galaxy M56,SAM-1777,Samsung,Phone,2025-04,"SM-M566B, SM-M566B/DS",6.74in,162 x 77.3 x 7.2,SAM-1438
-Galaxy XCover7 Pro,SAM-1778,Samsung,Phone,2025-04,"SM-G766B, SM-G766BU1, SM-G766B/DS",6.6in,168.6 x 79.9 x 10.2,SAM-1421
-Galaxy F56,SAM-1779,Samsung,Phone,2025-05,"SM-E566B, SM-E566B/DS",6.74in,162 x 77.3 x 7.2,SAM-1438
-Galaxy S25 Edge,SAM-1780,Samsung,Phone,2025-05,"SM-S937U, SM-S937U1, SM-S937B, SM-S937B/DS, SM-S9370",6.7in,158.2 x 75.6 x 5.8,SAM-1442
-Galaxy M36,SAM-1781,Samsung,Phone,2025-06,"SM-M366B, SM-M366B/DS",6.7in,164.4 x 77.9 x 7.7,SAM-1439
-Galaxy F36,SAM-1782,Samsung,Phone,2025-07,"SM-E366B, SM-E366B/DS",6.7in,164.4 x 77.9 x 7.7,SAM-1439
-Galaxy Z Flip7,SAM-1783,Samsung,Phone,2025-07,"SM-F766B, SM-F766B/DS, SM-F766U, SM-F766U1",4.1in,85.5 x 75.2 x 13.7,SAM-1444
-Galaxy Z Flip7 FE,SAM-1784,Samsung,Phone,2025-07,"SM-F761B, SM-F761B/DS, SM-F761U1, SM-F761U",3.4in,85.1 x 71.9 x 14.9,SAM-1430
-Galaxy Z Fold7,SAM-1785,Samsung,Phone,2025-07,"SM-F966B, SM-F966B/DS, SM-F966U, SM-F966U1",6.5in,158.4 x 72.8 x 8.9,SAM-1443
-Galaxy A07 4G,SAM-1786,Samsung,Phone,2025-08,"SM-A075B, SM-A075B/DS, SM-A075F, SM-A075F/DS, SM-A075M, SM-A075M/DS",6.7in,167.4 x 77.4 x 7.6,SAM-1431
-Galaxy A17,SAM-1787,Samsung,Phone,2025-08,"SM-A176B, SM-A176B/DS",6.7in,164.4 x 77.9 x 7.5,SAM-1439
-Galaxy F17,SAM-1788,Samsung,Phone,2025-09,SM-E176B/DS,6.7in,164.4 x 77.9 x 7.5,SAM-1439
-Galaxy S25 FE,SAM-1789,Samsung,Phone,2025-09,"SM-S731B, SM-S731B/DS",6.7in,161.3 x 76.6 x 7.4,SAM-1438
-Galaxy A17 4G,SAM-1790,Samsung,Phone,2025-10,"SM-A175F, SM-A175F/DS, SM-A175M, SM-A175M/DS, SM-A175F/DSB",6.7in,164.4 x 77.9 x 7.5,SAM-1439
-Galaxy F07,SAM-1791,Samsung,Phone,2025-10,"SM-E075F/DS, SM-E075F",6.7in,167.4 x 77.4 x 7.6,SAM-1431
-Galaxy M07,SAM-1792,Samsung,Phone,2025-10,"SM-M075F/DS, SM-M075F",6.7in,167.4 x 77.4 x 7.6,SAM-1431
-Galaxy M17,SAM-1793,Samsung,Phone,2025-10,"M-M176B, M-M176B/DS",6.7in,164.4 x 77.9 x 7.5,SAM-1439
-Galaxy A07,SAM-1794,Samsung,Phone,2025-12,"SM-A076B, SM-A076B/DS",6.7in,167.4 x 77.4 x 8.2,SAM-1431
-Galaxy Z TriFold,SAM-1795,Samsung,Phone,2025-12,"SM-F968B, SM-F968B/DS, SM-D639B, SM-D639B/DS, SM-D639U, SM-D639U1, SM-D639N, SM-D6390",6.5in,159.2 x 75 x 12.9,SAM-1445
-Galaxy F70e,SAM-1796,Samsung,Phone,2026-01,"SM-E076B, SM-E076B/DS",6.7in,167.4 x 77.4 x 8.2,SAM-1431
-Galaxy S26,SAM-1797,Samsung,Phone,2026-02,"SM-S942B, SM-S942B/DS, SM-S942U, SM-S942U1, SM-S942W, SM-S942N, SM-S9420, SM-S942E, SM-S942E/DS",6.3in,149.6 x 71.7 x 7.2,SAM-1446
-Galaxy S26 Ultra,SAM-1798,Samsung,Phone,2026-02,"SM-S948B, SM-S948B/DS, SM-S948U, SM-S948U1, SM-S948W, SM-S948N, SM-S9480, SM-S948E, SM-S948E/DS",6.9in,163.6 x 78.1 x 7.9,SAM-1447
-Galaxy S26+,SAM-1799,Samsung,Phone,2026-02,"SM-S947B, SM-S947B/DS, SM-S947U, SM-S947U1, SM-S947W, SM-S947N, SM-S9470, SM-S947E, SM-S947E/DS",6.7in,158.4 x 75.8 x 7.3,SAM-1442
-Galaxy A37,SAM-1800,Samsung,Phone,2026-03,"SM-A376E, SM-A376E/DS, SM-A376B, SM-A376B/DS, SM-A376U, SM-A376U1, SM-A376W, SM-A3760",6.7in,162.9 x 78.2 x 7.4,SAM-1438
-Galaxy A57,SAM-1801,Samsung,Phone,2026-03,"SM-A576B, SM-A576B/DS, SM-A576Q, SM-A576U1, SM-A576W, SM-A576Z, SM-A5760",6.7in,161.5 x 76.8 x 6.9,SAM-1438
-Galaxy M17e,SAM-1802,Samsung,Phone,2026-03,"SM-M076B, SM-M076B/DS",6.7in,167.4 x 77.4 x 8.2,SAM-1431
-Galaxy A27,SAM-1803,Samsung,Phone,2026-04,"SM-A276E, SM-A276E/DS, SM-A276E/DSN, SM-A276B, SM-A276B/DS, SM-A276B/DSN, SM-A276U, SM-A276U1, SM-A276W",6.7in,162.4 x 78.2 x 7.8,SAM-1448
-Galaxy M47,SAM-1804,Samsung,Phone,2026-06,"SM-M476B/DS, SM-M476B",6.7in,162.4 x 78.2 x 8.1,SAM-1449
-Galaxy Z Flip8,SAM-1805,Samsung,Phone,2026-07,"SM-F776B, SM-F776B/DS, SM-F776U, SM-F776U1",4.1in,85.7 x 75.4 x 13.1,SAM-1444
-Galaxy Z Fold8,SAM-1806,Samsung,Phone,2026-07,"SM-F971B, SM-F971B/DS, SM-F971U, SM-F971U1",,123.9 x 81.9 x 9.7,SAM-1450
-Galaxy Z Fold8 Ultra,SAM-1807,Samsung,Phone,2026-07,"SM-F976B, SM-F976B/DS, SM-F976U, SM-F976U1",6.5in,158.4 x 72.8 x 8.9,SAM-1443
-Galaxy F70 Pro,SAM-1808,Samsung,Phone,2026-08,,6.7in,162.4 x 78.2 x 8.1,SAM-1451
-Galaxy A07s,SAM-1809,Samsung,Phone,2026-09,,6.7in,167.4 x 77.4 x 7.6,SAM-1452
-Galaxy A08,SAM-1810,Samsung,Phone,2026-09,,6.7in,167.4 x 77.4 x 8,SAM-1431
-Galaxy A18,SAM-1811,Samsung,Phone,2026-09,,6.7in,164.4 x 77.9 x 7.7,SAM-1439
-Galaxy S26 FE,SAM-1812,Samsung,Phone,2026-09,,6.7in,161.6 x 76.9 x 7.4,SAM-1438
-Galaxy F08,SAM-1813,Samsung,Phone,2026-10,,6.7in,167.4 x 77.4 x 8,SAM-1453
-Galaxy F70,SAM-1814,Samsung,Phone,2026-10,,,,SAM-1454
-Galaxy M08,SAM-1815,Samsung,Phone,2026-10,,,,SAM-1455
-Samsung W27,SAM-1816,Samsung,Phone,2026-11,,,,SAM-1443
+Galaxy A52 5G,SAM-1665,Samsung,Phone,2021-03,"SM-A526B, SM-A526B/DS, SM-A5260, SM-A526W, SM-A526U, SM-A526U1",6.5in,159.9 x 75.1 x 8.4,SAM-1405
+Galaxy A52s 5G,SAM-1665,Samsung,Phone,2021-08,"SM-A528B, SM-A528B/DS, SM-A528N",6.5in,159.9 x 75.1 x 8.4,SAM-1405
+Galaxy A72,SAM-1666,Samsung,Phone,2021-03,"SM-A725F, SM-A725F/DS, SM-A725M, SM-A725M/DS",6.7in,165 x 77.4 x 8.4,SAM-1406
+Galaxy XCover 5,SAM-1667,Samsung,Phone,2021-03,"SM-G525F, SM-G525F/DS, SM-G525N",5.3in,147.1 x 71.6 x 9.2,SAM-1404
+Galaxy F02s,SAM-1668,Samsung,Phone,2021-04,"SM-E025F, SM-E025F/DS",6.5in,164.2 x 75.9 x 9.1,SAM-1400
+Galaxy F12,SAM-1669,Samsung,Phone,2021-04,"SM-F127G, SM-F127G/DS, SM-F127F, SM-F127F/DS",6.5in,164 x 75.9 x 9.7,SAM-1400
+Galaxy M12,SAM-1670,Samsung,Phone,2021-04,"SM-M127F, SM-M127F/DSN, SM-M127N",6.5in,164 x 75.9 x 9.7,SAM-1400
+Galaxy M42 5G,SAM-1671,Samsung,Phone,2021-04,"SM-M426B, SM-M426B/DS",6.6in,164.4 x 75.9 x 8.6,SAM-1399
+Galaxy Quantum 2,SAM-1672,Samsung,Phone,2021-04,SM-A826S,6.7in,161.9 x 73.8 x 8.1,SAM-1407
+Galaxy F52 5G,SAM-1673,Samsung,Phone,2021-05,SM-E5260,6.6in,164.6 x 76.3 x 8.7,SAM-1408
+Galaxy A22,SAM-1674,Samsung,Phone,2021-06,"SM-A225F, SM-A225F/DS, SM-A225M, SM-A225M/DS",6.4in,159.3 x 73.6 x 8.4,SAM-1388
+Galaxy A22 5G,SAM-1675,Samsung,Phone,2021-06,"SM-A226B, SM-A226B/DS, SM-A226B/DSN, SM-A226BR, SM-A226BR/N, SM-A226L, SC-56B",6.6in,167.2 x 76.4 x 9,SAM-1409
+Galaxy M32,SAM-1676,Samsung,Phone,2021-06,"SM-M325FV, SM-M325FV/DS, SM-M325F/DS, SM-M325F",6.4in,159.3 x 74 x 8.4,SAM-1410
+Galaxy F22,SAM-1677,Samsung,Phone,2021-07,"SM-E225F, SM-E225F/DS",6.4in,160 x 74 x 9.4,SAM-1411
+Galaxy M21 2021,SAM-1678,Samsung,Phone,2021-07,"SM-M215G, SM-M215G/DS",6.4in,159 x 75.1 x 9,SAM-1412
+Galaxy A03s,SAM-1679,Samsung,Phone,2021-08,"SM-A037F, SM-A037F/DS, SM-A037M, SM-A037G, SM-A037U, SM-S134DL, SM-A037W, SM-A037U1, SM-S135DL",6.5in,164.2 x 75.9 x 9.1,SAM-1400
+Galaxy A12 (India),SAM-1680,Samsung,Phone,2021-08,"SM-A127F, SM-A127F/DS",6.5in,164 x 75.8 x 8.9,SAM-1400
+Galaxy A12 Nacho,SAM-1681,Samsung,Phone,2021-08,"SM-A127F/DSN, SM-A127F/DS, SM-A127F, SM-A127M, SM-A127U",6.5in,164 x 75.8 x 8.9,SAM-1400
+Galaxy M32 5G,SAM-1682,Samsung,Phone,2021-08,"SM-M326B, SM-M326B/DS",6.5in,164.2 x 76.1 x 9.1,SAM-1400
+Galaxy Z Flip3 5G,SAM-1683,Samsung,Phone,2021-08,"SM-F711B, SM-F711N, SM-F711U, SM-F711U1, SM-F711W, SM-F7110",1.9in,86.4 x 72.2 x 15.9,SAM-1413
+Galaxy Z Fold3 5G,SAM-1684,Samsung,Phone,2021-08,"SM-F926B, SM-F926B/DS, SM-F926U, SM-F926U1, SM-F926W, SM-F9260, SM-F926N",6.2in,158.2 x 67.1 x 14.4,SAM-1414
+Galaxy F42 5G,SAM-1685,Samsung,Phone,2021-09,"SM-E426B, SM-E426B/DS",6.6in,167.2 x 76.4 x 9,SAM-1409
+Galaxy M22,SAM-1686,Samsung,Phone,2021-09,"SM-M225FV, SM-M225FV/DS",6.4in,159.9 x 74 x 8.4,SAM-1388
+Galaxy M52 5G,SAM-1687,Samsung,Phone,2021-09,"SM-M526BR, SM-M526BR/DS, SM-M526B, SM-M526B/DS",6.7in,164.2 x 76.4 x 7.4,SAM-1378
+Galaxy A03,SAM-1688,Samsung,Phone,2021-11,"SM-A035F, SM-A035F/DS, SM-A035M, SM-A035G",6.5in,164.2 x 75.9 x 9.1,SAM-1400
+Galaxy A03 Core,SAM-1689,Samsung,Phone,2021-11,"SM-A032F, SM-A032F/DS, SM-A032M",6.5in,164.2 x 75.9 x 9.1,SAM-1400
+Galaxy A13 5G,SAM-1690,Samsung,Phone,2021-12,"SM-A136U, SM-A136U1, SM-A136W, SM-A136B, SM-S136DL",6.5in,164.5 x 76.5 x 8.8,SAM-1400
+Galaxy S21 FE 5G,SAM-1691,Samsung,Phone,2022-01,"SM-G990B, SM-G990B/DS, SM-G990U, SM-G990U1, SM-G990W, SM-G990E, SM-G9900, SM-G990B2, SM-G990U2, SM-G990W2, SM-G990U3",6.4in,155.7 x 74.5 x 7.9,SAM-1415
+Galaxy S22 5G,SAM-1692,Samsung,Phone,2022-02,"SM-S901B, SM-S901B/DS, SM-S901U, SM-S901U1, SM-S901W, SM-S901N, SM-S9010, SM-S901E, SM-S901E/DS",6.1in,146 x 70.6 x 7.6,SAM-1416
+Galaxy S22 Ultra 5G,SAM-1693,Samsung,Phone,2022-02,"SM-S908B, SM-S908B/DS, SM-S908U, SM-S908U1, SM-S908W, SM-S908N, SM-S9080, SM-S908E, SM-S908E/DS",6.8in,163.3 x 77.9 x 8.9,SAM-1418
+Galaxy S22+ 5G,SAM-1694,Samsung,Phone,2022-02,"SM-S906B, SM-S906B/DS, SM-S906U, SM-S906U1, SM-S906W, SM-S906N, SM-S9060, SM-S906E, SM-S906E/DS, SM-S906L",6.6in,157.4 x 75.8 x 7.6,SAM-1417
+Galaxy A13,SAM-1695,Samsung,Phone,2022-03,"SM-A135F, SM-A135F/DS, SM-A135M, SM-A135U, SM-A135U1, SM-A135N",6.6in,165.1 x 76.4 x 8.8,SAM-1419
+Galaxy A23,SAM-1696,Samsung,Phone,2022-03,"SM-A235F, SM-A235F/DS, SM-A235F/DSN, SM-A235M, SM-A235M/DS, SM-A235N",6.6in,165.4 x 76.9 x 8.4,SAM-1419
+Galaxy A33 5G,SAM-1697,Samsung,Phone,2022-03,"SM-A336E, SM-A336B, SM-A336B/DS, SM-A336B/DSN, SM-A336E/DS, SM-A336M, SM-A3360",6.4in,159.7 x 74 x 8.1,SAM-1420
+Galaxy A53 5G,SAM-1698,Samsung,Phone,2022-03,"SM-A536B, SM-A536B/DS, SM-A536U, SM-A536U1, SM-A5360, SM-A536E, SM-A536E/DS, SM-A536V, SM-A536W, SM-A536N, SM-S536DL",6.5in,159.6 x 74.8 x 8.1,SAM-1405
+Galaxy A73 5G,SAM-1699,Samsung,Phone,2022-03,"SM-A736B, SM-A736B/DS",6.7in,163.7 x 76.1 x 7.6,SAM-1378
+Galaxy F23,SAM-1700,Samsung,Phone,2022-03,"SM-E236B, SM-E236B/DS",6.6in,165.5 x 77 x 8.4,SAM-1419
+Galaxy M23,SAM-1701,Samsung,Phone,2022-03,"SM-M236B, SM-M236B/DS, SM-M236L",6.6in,165.5 x 77 x 8.4,SAM-1419
+Galaxy M33,SAM-1702,Samsung,Phone,2022-03,"SM-M336B, SM-M336B/DS, SM-M336BU, SM-M336BU/DS, SM-M336K",6.6in,165.4 x 76.9 x 9.4,SAM-1419
+Galaxy M53,SAM-1703,Samsung,Phone,2022-04,"SM-M536B, SM-M536B/DS, SM-M536B/DSN",6.7in,164.7 x 77 x 7.4,SAM-1378
+Galaxy S20 FE 2022,SAM-1704,Samsung,Phone,2022-04,"SM-G781NK, SM-G781NK22",6.5in,159.8 x 74.5 x 8.4,SAM-1394
+Galaxy M13,SAM-1705,Samsung,Phone,2022-05,"SM-M135F, SM-M135F/DSN",6.6in,165.4 x 76.9 x 8.4,SAM-1419
+Galaxy A13 (SM-A137),SAM-1706,Samsung,Phone,2022-06,"SM-A137F, SM-A137F/DSN, SM-A137F/DS",6.6in,165.1 x 76.4 x 8.8,SAM-1419
+Galaxy F13,SAM-1707,Samsung,Phone,2022-06,"SM-E135F, SM-E135F/DS",6.6in,165.4 x 76.9 x 9.3,SAM-1419
+Galaxy XCover6 Pro,SAM-1708,Samsung,Phone,2022-06,"SM-G736U, SM-G736U1, SM-G736B, SM-G736B/DS",6.6in,168.8 x 79.9 x 9.9,SAM-1421
+Galaxy M13 (India),SAM-1709,Samsung,Phone,2022-07,"SM-M135FU, SM-M135FU/DS",6.6in,165.4 x 76.9 x 9.3,SAM-1419
+Galaxy M13 5G,SAM-1710,Samsung,Phone,2022-07,"SM-M136B, SM-M136B/DS",6.5in,164.5 x 76.5 x 8.8,SAM-1400
+Galaxy A04,SAM-1711,Samsung,Phone,2022-08,"SM-A045F, SM-A045F/DS, SM-A045M",6.5in,164.4 x 76.3 x 9.1,SAM-1400
+Galaxy A04s,SAM-1712,Samsung,Phone,2022-08,"SM-A047F, SM-A047F/DS, SM-A047F/DSN, SM-A047M",6.5in,164.7 x 76.7 x 9.1,SAM-1400
+Galaxy A23 5G,SAM-1713,Samsung,Phone,2022-08,"SM-A236U, SM-A236U1, SM-A236B, SM-A236B/DS, SM-A236B/DSN, SM-A236E, SM-S236DL",6.6in,165.4 x 76.9 x 8.4,SAM-1419
+Galaxy Z Flip4,SAM-1714,Samsung,Phone,2022-08,"SM-F721B, SM-F721B/DS, SM-F721N, SM-F721U, SM-F721U1, SM-F721W, SM-F7210",1.9in,84.9 x 71.9 x 15.9,SAM-1422
+Galaxy Z Fold4,SAM-1715,Samsung,Phone,2022-08,"SM-F936B, SM-F936B/DS, SM-F936U, SM-F936U1, SM-F936N, SM-F936W, SM-F9360",6.2in,155.1 x 67.1 x 14.2,SAM-1423
+Galaxy A04e,SAM-1716,Samsung,Phone,2022-10,"SM-A042F, SM-A042F/DS, SM-A042M, SM-A042M/DS",6.5in,164.2 x 75.9 x 9.1,SAM-1400
+Galaxy M04,SAM-1717,Samsung,Phone,2022-12,"SM-M045F, SM-M045F/DS",6.5in,164.2 x 75.9 x 9.1,SAM-1400
+Galaxy A14 5G,SAM-1718,Samsung,Phone,2023-01,"SM-A146B, SM-A146B/DS, SM-A146P, SM-A146P/DS, SM-A146U, SM-A146U1, SM-A146U1/DS, SM-A146W, SM-A146P/N, SM-A146P/DSN, SM-S146VL, SM-A146M",6.6in,167.7 x 78 x 9.1,SAM-1424
+Galaxy F04,SAM-1719,Samsung,Phone,2023-01,"SM-E045F, SM-E045F/DS",6.5in,164.2 x 75.9 x 9.1,SAM-1400
+Galaxy A14,SAM-1720,Samsung,Phone,2023-02,"SM-A145F, SM-A145F/DSN, SM-A145M, SM-A145M/DS, SM-A145P, SM-A145R",6.6in,167.7 x 78 x 9.1,SAM-1424
+Galaxy S23,SAM-1721,Samsung,Phone,2023-02,"SM-S911B, SM-S911B/DS, SM-S911U, SM-S911U1, SM-S911W, SM-S911N, SM-S9110, SM-S911E, SM-S911E/DS",6.1in,146.3 x 70.9 x 7.6,SAM-1416
+Galaxy S23 Ultra,SAM-1722,Samsung,Phone,2023-02,"SM-S918B, SM-S918B/DS, SM-S918U, SM-S918U1, SM-S918W, SM-S918N, SM-S9180, SM-S918E, SM-S918E/DS",6.8in,163.4 x 78.1 x 8.9,SAM-1425
+Galaxy S23+,SAM-1723,Samsung,Phone,2023-02,"SM-S916B, SM-S916B/DS, SM-S916U, SM-S916U1, SM-S916W, SM-S916N, SM-S9160, SM-S916E, SM-S916E/DS",6.6in,157.8 x 76.2 x 7.6,SAM-1417
+Galaxy A34,SAM-1724,Samsung,Phone,2023-03,"SM-A346E, SM-A346B, SM-A346B/DS, SM-A346B/DSN, SM-A346E/DS, SM-A346E/DSN, SM-A346M, SM-A346M/N, SM-A346M/DSN, SM-A3460",6.6in,161.3 x 78.1 x 8.2,SAM-1426
+Galaxy A54,SAM-1725,Samsung,Phone,2023-03,"SM-A546V, SM-A546U, SM-A546U1, SM-A546B, SM-A546B/DS, SM-A546E, SM-A546E/DS, SM-A5460, SM-A546M, SM-A546M/DS, SM-A546W",6.4in,158.2 x 76.7 x 8.2,SAM-1427
+Galaxy F14,SAM-1726,Samsung,Phone,2023-03,"SM-E146B, SM-E146B/DS",6.6in,166.8 x 77.2 x 9.4,SAM-1424
+Galaxy M14,SAM-1727,Samsung,Phone,2023-03,"SM-M146B, SM-M146B/DS, SM-M146B/DSN",6.6in,166.8 x 77.2 x 9.4,SAM-1424
+Galaxy M54,SAM-1728,Samsung,Phone,2023-03,"SM-M546B, SM-M546B/DS",6.7in,164.9 x 77.3 x 8.4,SAM-1428
+Galaxy A24 4G,SAM-1729,Samsung,Phone,2023-04,"SM-A245F, SM-A245F/DS, SM-A245F/DSN, SM-A245M, SM-A245M/DS, SM-A245N",6.5in,162.1 x 77.6 x 8.3,SAM-1429
+Galaxy F54,SAM-1730,Samsung,Phone,2023-06,"SM-E546B, SM-E546B/DS",6.7in,164.9 x 77.3 x 8.4,SAM-1428
+Galaxy M34 5G,SAM-1731,Samsung,Phone,2023-07,"SM-M346B, SM-M346B/DS, SM-M346B1, SM-M346B1/DS",6.5in,161.7 x 77.2 x 8.8,SAM-1429
+Galaxy Z Flip5,SAM-1732,Samsung,Phone,2023-07,"SM-F731B, SM-F731B/DS, SM-F731U, SM-F731U1, SM-F731W, SM-F731N",3.4in,85.1 x 71.9 x 15.1,SAM-1430
+Galaxy Z Fold5,SAM-1733,Samsung,Phone,2023-07,"SM-F946B, SM-F946B/DS, SM-F946U, SM-F946U1, SM-F946N, SM-F946W, SM-F9460",6.2in,154.9 x 67.1 x 13.4,SAM-1423
+Galaxy F34,SAM-1734,Samsung,Phone,2023-08,"SM-E346B, SM-E346B/DS",6.5in,161.7 x 77.2 x 8.8,SAM-1429
+Galaxy A05,SAM-1735,Samsung,Phone,2023-09,"SM-A055F, SM-A055F/DS, SM-A055M, SM-A055M/DS",6.7in,168.8 x 78.2 x 8.8,SAM-1431
+Galaxy A05s,SAM-1736,Samsung,Phone,2023-09,"SM-A057F, SM-A057F/DS, SM-A057M, SM-A057M/DS, SM-A057G/DSN, SM-A057G",6.7in,168 x 77.8 x 8.8,SAM-1431
+Galaxy S23 FE,SAM-1737,Samsung,Phone,2023-10,"SM-S711B, SM-S711B/DS, SM-S711U1, SM-S711U, SM-S711W, SM-S7110, SM-S711N",6.4in,158 x 76.5 x 8.2,SAM-1427
+Galaxy A15,SAM-1738,Samsung,Phone,2023-12,"SM-A155F, SM-A155F/DSN, SM-A155M, SM-A155M/DS, SM-A155P, SM-A155R",6.5in,160.1 x 76.8 x 8.4,SAM-1432
+Galaxy A15 5G,SAM-1738,Samsung,Phone,2023-12,"SM-A156B, SM-A156B/DS, SM-A156P, SM-A156P/DS, SM-A156U, SM-A156U1, SM-A156U1/DS, SM-A156W, SM-A156P/N, SM-A156P/DSN, SM-S156VL, SM-A156M, SM-A156E, SM-A156E/DSN",6.5in,160.1 x 76.8 x 8.4,SAM-1432
+Galaxy A25,SAM-1739,Samsung,Phone,2023-12,"SM-A256E, SM-A256E/DS, SM-A256E/DSN, SM-A256B, SM-A256B/DS, SM-A256B/DSN, SM-A256U, SM-A256U1",6.5in,161 x 76.5 x 8.3,SAM-1432
+Galaxy S24,SAM-1740,Samsung,Phone,2024-01,"SM-S921B, SM-S921B/DS, SM-S921U, SM-S921U1, SM-S921W, SM-S921N, SM-S9210, SM-S921E, SM-S921E/DS",6.2in,147 x 70.6 x 7.6,SAM-1433
+Galaxy S24 Ultra,SAM-1741,Samsung,Phone,2024-01,"SM-S928B, SM-S928B/DS, SM-S928U, SM-S928U1, SM-S928W, SM-S928N, SM-S9280, SM-S928E, SM-S928E/DS",6.8in,162.3 x 79 x 8.6,SAM-1435
+Galaxy S24+,SAM-1742,Samsung,Phone,2024-01,"SM-S926B, SM-S926B/DS, SM-S926U, SM-S926U1, SM-S926W, SM-S926N, SM-S9260, SM-S926E, SM-S926E/DS",6.7in,158.5 x 75.9 x 7.7,SAM-1434
+Galaxy XCover7,SAM-1743,Samsung,Phone,2024-01,"SM-G556B, SM-G556BU1, SM-G556B/DS",6.6in,169 x 80.1 x 10.2,SAM-1421
+Galaxy A35,SAM-1744,Samsung,Phone,2024-03,"SM-A356E, SM-A356E/DS, SM-A356B, SM-A356B/DS, SM-A356U, SM-A356U1",6.6in,161.7 x 78 x 8.2,SAM-1436
+Galaxy A55,SAM-1745,Samsung,Phone,2024-03,"SM-A556V, SM-A556B, SM-A556B/DS, SM-A556E, SM-A556E/DS, SM-A5560",6.6in,161.1 x 77.4 x 8.2,SAM-1436
+Galaxy F15,SAM-1746,Samsung,Phone,2024-03,"SM-E156B, SM-E156B/DS",6.6in,160.1 x 76.8 x 9.3,SAM-1432
+Galaxy M14 4G,SAM-1747,Samsung,Phone,2024-03,"SM-M145F, SM-M145F/DS",6.7in,168 x 77.8 x 8.8,SAM-1431
+Galaxy M15,SAM-1748,Samsung,Phone,2024-03,"SM-M156B, SM-M156B/DS, SM-M156B/DSN",6.5in,160.1 x 76.8 x 9.3,SAM-1432
+Galaxy M55,SAM-1749,Samsung,Phone,2024-03,"SM-M556B, SM-M556B/DS",6.7in,163.9 x 76.5 x 7.8,SAM-1378
+Galaxy C55,SAM-1750,Samsung,Phone,2024-04,SM-C5560,6.7in,163.9 x 76.5 x 7.8,SAM-1378
+Galaxy F55,SAM-1751,Samsung,Phone,2024-05,"SM-E556B/DS, SM-E556B",6.7in,163.9 x 76.5 x 7.8,SAM-1378
+Galaxy M35,SAM-1752,Samsung,Phone,2024-05,"SM-M356B, SM-M356B/DS",6.6in,162.3 x 78.6 x 9.1,SAM-1436
+Galaxy Z Flip6,SAM-1753,Samsung,Phone,2024-07,"SM-F741B, SM-F741B/DS, SM-F741U, SM-F741U1, SM-F741W, SM-F741N",3.4in,85.1 x 71.9 x 14.9,SAM-1430
+Galaxy Z Flip7 FE,SAM-1753,Samsung,Phone,2025-07,"SM-F761B, SM-F761B/DS, SM-F761U1, SM-F761U",3.4in,85.1 x 71.9 x 14.9,SAM-1430
+Galaxy Z Fold6,SAM-1754,Samsung,Phone,2024-07,"SM-F956B, SM-F956B/DS, SM-F956U, SM-F956U1, SM-F956N, SM-F956W, SM-F9560",6.3in,153.5 x 68.1 x 12.1,SAM-1437
+Galaxy A06,SAM-1755,Samsung,Phone,2024-08,"SM-A065F, SM-A065F/DS, SM-A065M, SM-A065M/DS",6.7in,167.3 x 77.3 x 8,SAM-1431
+Galaxy F14 4G,SAM-1756,Samsung,Phone,2024-08,"SM-E145F, SM-E145F/DS",6.7in,168 x 77.8 x 8.8,SAM-1431
+Galaxy F05,SAM-1757,Samsung,Phone,2024-09,"SM-E055F, SM-E055F/DS",6.7in,168.8 x 78.2 x 8.8,SAM-1431
+Galaxy M05,SAM-1758,Samsung,Phone,2024-09,"SM-M055F, SM-M055F/DS",6.7in,168.8 x 78.2 x 8.8,SAM-1431
+Galaxy M55s,SAM-1759,Samsung,Phone,2024-09,"SM-M558B, SM-M558B/DS",6.7in,163.9 x 76.5 x 7.8,SAM-1378
+Galaxy S24 FE,SAM-1760,Samsung,Phone,2024-09,"SM-S721B, SM-S721B/DS, SM-S721U1, SM-S721U, SM-S721W, SM-S7210, SM-S721N",6.7in,162 x 77.3 x 8,SAM-1438
+Galaxy A16 5G,SAM-1761,Samsung,Phone,2024-10,"SM-A166B, SM-A166B/DS, SM-A166P, SM-A166P/DS, SM-A166E, SM-A166E/DS, SM-A166W, SM-A166U, SM-A166U1",6.7in,164.4 x 77.9 x 7.9,SAM-1439
+Galaxy A16,SAM-1761,Samsung,Phone,2024-12,"SM-A165F, SM-A165F/DS, SM-A165M, SM-A165M/DS, SM-A165F/DSB",6.7in,164.4 x 77.9 x 7.9,SAM-1439
+Galaxy Z Fold Special,SAM-1762,Samsung,Phone,2024-10,SM-F958N,6.5in,157.9 x 72.8 x 10.6,SAM-1440
+Galaxy S25,SAM-1763,Samsung,Phone,2025-01,"SM-S931B, SM-S931B/DS, SM-S931U, SM-S931U1, SM-S931W, SM-S931N, SM-S9310, SM-S931E, SM-S931E/DS",6.2in,146.9 x 70.5 x 7.2,SAM-1433
+Galaxy S25 Ultra,SAM-1764,Samsung,Phone,2025-01,"SM-S938B, SM-S938B/DS, SM-S938U, SM-S938U1, SM-S938W, SM-S938N, SM-S9380, SM-S938E, SM-S938E/DS",6.9in,162.8 x 77.6 x 8.2,SAM-1441
+Galaxy S25+,SAM-1765,Samsung,Phone,2025-01,"SM-S936B, SM-S936B/DS, SM-S936U, SM-S936U1, SM-S936W, SM-S936N, SM-S9360, SM-S936E, SM-S936E/DS",6.7in,158.4 x 75.8 x 7.3,SAM-1434
+Galaxy A06 5G,SAM-1766,Samsung,Phone,2025-02,"SM-A066B, SM-A066B/DS",6.7in,167.3 x 77.3 x 8,SAM-1431
+Galaxy F06 5G,SAM-1767,Samsung,Phone,2025-02,"SM-E066B, SM-E066B/DS",6.7in,167.4 x 77.4 x 8,SAM-1431
+Galaxy M06,SAM-1768,Samsung,Phone,2025-02,"SM-M066B, SM-M066B/DS",6.74in,167.4 x 77.4 x 8,SAM-1431
+Galaxy M16,SAM-1769,Samsung,Phone,2025-02,"SM-M166P, SM-M166P/DS",6.7in,164.4 x 77.9 x 7.9,SAM-1439
+Galaxy A26,SAM-1770,Samsung,Phone,2025-03,"SM-A266E, SM-A266E/DS, SM-A266E/DSN, SM-A266B, SM-A266B/DS, SM-A266B/DSN, SM-A266U, SM-A266U1, SM-A266W",6.7in,164 x 77.5 x 7.7,SAM-1439
+Galaxy A36,SAM-1771,Samsung,Phone,2025-03,"SM-A366E, SM-A366E/DS, SM-A366B, SM-A366B/DS, SM-A366U, SM-A366U1, SM-A366W",6.7in,162.9 x 78.2 x 7.4,SAM-1438
+Galaxy A56,SAM-1772,Samsung,Phone,2025-03,"SM-A566V, SM-A566B, SM-A566B/DS, SM-A566E, SM-A566E/DS, SM-A5660, SM-A566U, SM-A566U1, SM-A566W, SM-A566S",6.7in,162.2 x 77.5 x 7.4,SAM-1438
+Galaxy F16,SAM-1773,Samsung,Phone,2025-03,"SM-E166P, SM-E166P/DS",6.7in,164.4 x 77.9 x 7.9,SAM-1439
+Galaxy M56,SAM-1774,Samsung,Phone,2025-04,"SM-M566B, SM-M566B/DS",6.74in,162 x 77.3 x 7.2,SAM-1438
+Galaxy XCover7 Pro,SAM-1775,Samsung,Phone,2025-04,"SM-G766B, SM-G766BU1, SM-G766B/DS",6.6in,168.6 x 79.9 x 10.2,SAM-1421
+Galaxy F56,SAM-1776,Samsung,Phone,2025-05,"SM-E566B, SM-E566B/DS",6.74in,162 x 77.3 x 7.2,SAM-1438
+Galaxy S25 Edge,SAM-1777,Samsung,Phone,2025-05,"SM-S937U, SM-S937U1, SM-S937B, SM-S937B/DS, SM-S9370",6.7in,158.2 x 75.6 x 5.8,SAM-1442
+Galaxy M36,SAM-1778,Samsung,Phone,2025-06,"SM-M366B, SM-M366B/DS",6.7in,164.4 x 77.9 x 7.7,SAM-1439
+Galaxy F36,SAM-1779,Samsung,Phone,2025-07,"SM-E366B, SM-E366B/DS",6.7in,164.4 x 77.9 x 7.7,SAM-1439
+Galaxy Z Flip7,SAM-1780,Samsung,Phone,2025-07,"SM-F766B, SM-F766B/DS, SM-F766U, SM-F766U1",4.1in,85.5 x 75.2 x 13.7,SAM-1444
+Galaxy Z Fold7,SAM-1781,Samsung,Phone,2025-07,"SM-F966B, SM-F966B/DS, SM-F966U, SM-F966U1",6.5in,158.4 x 72.8 x 8.9,SAM-1443
+Galaxy A07 4G,SAM-1782,Samsung,Phone,2025-08,"SM-A075B, SM-A075B/DS, SM-A075F, SM-A075F/DS, SM-A075M, SM-A075M/DS",6.7in,167.4 x 77.4 x 7.6,SAM-1431
+Galaxy A17,SAM-1783,Samsung,Phone,2025-08,"SM-A176B, SM-A176B/DS",6.7in,164.4 x 77.9 x 7.5,SAM-1439
+Galaxy F17,SAM-1784,Samsung,Phone,2025-09,SM-E176B/DS,6.7in,164.4 x 77.9 x 7.5,SAM-1439
+Galaxy S25 FE,SAM-1785,Samsung,Phone,2025-09,"SM-S731B, SM-S731B/DS",6.7in,161.3 x 76.6 x 7.4,SAM-1438
+Galaxy A17 4G,SAM-1786,Samsung,Phone,2025-10,"SM-A175F, SM-A175F/DS, SM-A175M, SM-A175M/DS, SM-A175F/DSB",6.7in,164.4 x 77.9 x 7.5,SAM-1439
+Galaxy F07,SAM-1787,Samsung,Phone,2025-10,"SM-E075F/DS, SM-E075F",6.7in,167.4 x 77.4 x 7.6,SAM-1431
+Galaxy M07,SAM-1788,Samsung,Phone,2025-10,"SM-M075F/DS, SM-M075F",6.7in,167.4 x 77.4 x 7.6,SAM-1431
+Galaxy M17,SAM-1789,Samsung,Phone,2025-10,"M-M176B, M-M176B/DS",6.7in,164.4 x 77.9 x 7.5,SAM-1439
+Galaxy A07,SAM-1790,Samsung,Phone,2025-12,"SM-A076B, SM-A076B/DS",6.7in,167.4 x 77.4 x 8.2,SAM-1431
+Galaxy Z TriFold,SAM-1791,Samsung,Phone,2025-12,"SM-F968B, SM-F968B/DS, SM-D639B, SM-D639B/DS, SM-D639U, SM-D639U1, SM-D639N, SM-D6390",6.5in,159.2 x 75 x 12.9,SAM-1445
+Galaxy F70e,SAM-1792,Samsung,Phone,2026-01,"SM-E076B, SM-E076B/DS",6.7in,167.4 x 77.4 x 8.2,SAM-1431
+Galaxy S26,SAM-1793,Samsung,Phone,2026-02,"SM-S942B, SM-S942B/DS, SM-S942U, SM-S942U1, SM-S942W, SM-S942N, SM-S9420, SM-S942E, SM-S942E/DS",6.3in,149.6 x 71.7 x 7.2,SAM-1446
+Galaxy S26 Ultra,SAM-1794,Samsung,Phone,2026-02,"SM-S948B, SM-S948B/DS, SM-S948U, SM-S948U1, SM-S948W, SM-S948N, SM-S9480, SM-S948E, SM-S948E/DS",6.9in,163.6 x 78.1 x 7.9,SAM-1447
+Galaxy S26+,SAM-1795,Samsung,Phone,2026-02,"SM-S947B, SM-S947B/DS, SM-S947U, SM-S947U1, SM-S947W, SM-S947N, SM-S9470, SM-S947E, SM-S947E/DS",6.7in,158.4 x 75.8 x 7.3,SAM-1442
+Galaxy A37,SAM-1796,Samsung,Phone,2026-03,"SM-A376E, SM-A376E/DS, SM-A376B, SM-A376B/DS, SM-A376U, SM-A376U1, SM-A376W, SM-A3760",6.7in,162.9 x 78.2 x 7.4,SAM-1438
+Galaxy A57,SAM-1797,Samsung,Phone,2026-03,"SM-A576B, SM-A576B/DS, SM-A576Q, SM-A576U1, SM-A576W, SM-A576Z, SM-A5760",6.7in,161.5 x 76.8 x 6.9,SAM-1438
+Galaxy M17e,SAM-1798,Samsung,Phone,2026-03,"SM-M076B, SM-M076B/DS",6.7in,167.4 x 77.4 x 8.2,SAM-1431
+Galaxy A27,SAM-1799,Samsung,Phone,2026-04,"SM-A276E, SM-A276E/DS, SM-A276E/DSN, SM-A276B, SM-A276B/DS, SM-A276B/DSN, SM-A276U, SM-A276U1, SM-A276W",6.7in,162.4 x 78.2 x 7.8,SAM-1448
+Galaxy M47,SAM-1800,Samsung,Phone,2026-06,"SM-M476B/DS, SM-M476B",6.7in,162.4 x 78.2 x 8.1,SAM-1449
+Galaxy Z Flip8,SAM-1801,Samsung,Phone,2026-07,"SM-F776B, SM-F776B/DS, SM-F776U, SM-F776U1",4.1in,85.7 x 75.4 x 13.1,SAM-1444
+Galaxy Z Fold8,SAM-1802,Samsung,Phone,2026-07,"SM-F971B, SM-F971B/DS, SM-F971U, SM-F971U1",,123.9 x 81.9 x 9.7,SAM-1450
+Galaxy Z Fold8 Ultra,SAM-1803,Samsung,Phone,2026-07,"SM-F976B, SM-F976B/DS, SM-F976U, SM-F976U1",6.5in,158.4 x 72.8 x 8.9,SAM-1443
+Galaxy F70 Pro,SAM-1804,Samsung,Phone,2026-08,,6.7in,162.4 x 78.2 x 8.1,SAM-1451
+Galaxy A07s,SAM-1805,Samsung,Phone,2026-09,,6.7in,167.4 x 77.4 x 7.6,SAM-1452
+Galaxy A08,SAM-1806,Samsung,Phone,2026-09,,6.7in,167.4 x 77.4 x 8,SAM-1431
+Galaxy A18,SAM-1807,Samsung,Phone,2026-09,,6.7in,164.4 x 77.9 x 7.7,SAM-1439
+Galaxy S26 FE,SAM-1808,Samsung,Phone,2026-09,,6.7in,161.6 x 76.9 x 7.4,SAM-1438
+Galaxy F08,SAM-1809,Samsung,Phone,2026-10,,6.7in,167.4 x 77.4 x 8,SAM-1453
+Galaxy F70,SAM-1810,Samsung,Phone,2026-10,,,,SAM-1454
+Galaxy M08,SAM-1811,Samsung,Phone,2026-10,,,,SAM-1455
+Samsung W27,SAM-1812,Samsung,Phone,2026-11,,,,SAM-1443
 Galaxy Tab CDMA P100,SAM-2001,Samsung,Tablet,2010-09,,7.0in,190.5 x 119.4 x 11.9,SAM-2001
 P1000 Galaxy Tab,SAM-2002,Samsung,Tablet,2010-09,GT-P1000,7.0in,190.1 x 120.5 x 12,SAM-2002
 Galaxy Tab T-Mobile T849,SAM-2003,Samsung,Tablet,2010-11,,7.0in,190.1 x 120.5 x 12,SAM-2002
@@ -9796,39 +9796,39 @@ Galaxy Tab S6 5G,SAM-2093,Samsung,Tablet,2020-01,SM-T866N,10.5in,244.5 x 159.5 x
 Galaxy Tab A 8.4 (2020),SAM-2094,Samsung,Tablet,2020-03,SM-T307U,8.4in,202 x 125.2 x 7.1,SAM-2050
 Galaxy Tab S6 Lite (2020),SAM-2095,Samsung,Tablet,2020-04,"SM-P610N, SM-P615, SM-P610",10.4in,244.5 x 154.3 x 7,SAM-2051
 Galaxy Tab S7,SAM-2096,Samsung,Tablet,2020-08,"SM-T870, SM-T875, SM-T876B",11.0in,253.8 x 165.3 x 6.3,SAM-2052
+Galaxy Tab S8,SAM-2096,Samsung,Tablet,2022-02,"SM-X700, SM-X706, SM-X706B, SM-X706U, SM-X706N",11.0in,253.8 x 165.3 x 6.3,SAM-2052
 Galaxy Tab S7+,SAM-2097,Samsung,Tablet,2020-08,"SM-T970, SM-T976B, SM-T975",12.4in,285 x 185 x 5.7,SAM-2053
+Galaxy Tab S7 FE,SAM-2097,Samsung,Tablet,2021-05,"SM-T730, SM-T733, SM-T736B, SM-T735",12.4in,284.8 x 185 x 6.3,SAM-2053
+Galaxy Tab S8+,SAM-2097,Samsung,Tablet,2022-02,"SM-X800, SM-X806, SM-X806B, SM-X806U, SM-X806N",12.4in,285 x 185 x 5.7,SAM-2053
 Galaxy Tab A7 10.4 (2020),SAM-2098,Samsung,Tablet,2020-09,"SM-T500, SM-T505, SM-T505N",10.4in,247.6 x 157.4 x 7,SAM-2054
 Galaxy Tab Active3,SAM-2099,Samsung,Tablet,2020-09,SM-T575,8.0in,213.8 x 126.8 x 9.9,SAM-2055
 Galaxy Tab A7 Lite,SAM-2100,Samsung,Tablet,2021-05,"SM-T225, SM-T220, SM-T225N, SM-T227U",8.7in,212.5 x 124.7 x 8,SAM-2056
-Galaxy Tab S7 FE,SAM-2101,Samsung,Tablet,2021-05,"SM-T730, SM-T733, SM-T736B, SM-T735",12.4in,284.8 x 185 x 6.3,SAM-2053
-Galaxy Tab A8 10.5 (2021),SAM-2102,Samsung,Tablet,2021-12,"SM-X200, SM-X205",10.5in,246.8 x 161.9 x 6.9,SAM-2057
-Galaxy Tab S8,SAM-2103,Samsung,Tablet,2022-02,"SM-X700, SM-X706, SM-X706B, SM-X706U, SM-X706N",11.0in,253.8 x 165.3 x 6.3,SAM-2052
-Galaxy Tab S8 Ultra,SAM-2104,Samsung,Tablet,2022-02,"SM-X900, SM-X906, SM-X906B, SM-X906U, SM-X906N",14.6in,326.4 x 208.6 x 5.5,SAM-2058
-Galaxy Tab S8+,SAM-2105,Samsung,Tablet,2022-02,"SM-X800, SM-X806, SM-X806B, SM-X806U, SM-X806N",12.4in,285 x 185 x 5.7,SAM-2053
-Galaxy Tab S6 Lite (2022),SAM-2106,Samsung,Tablet,2022-05,"SM-P613, SM-P619",10.4in,244.5 x 154.3 x 7,SAM-2051
-Galaxy Tab Active4 Pro,SAM-2107,Samsung,Tablet,2022-08,SM-T636B,10.1in,242.9 x 170.2 x 10.2,SAM-2049
-Galaxy Tab A7 10.4 (2022),SAM-2108,Samsung,Tablet,2022-11,SM-T509,10.4in,247.6 x 157.4 x 7,SAM-2054
-Galaxy Tab S9,SAM-2109,Samsung,Tablet,2023-07,"SM-X710, SM-X716B",11.0in,254.3 x 165.8 x 5.9,SAM-2052
-Galaxy Tab S9 Ultra,SAM-2110,Samsung,Tablet,2023-07,"SM-X910, SM-X916B, SM-X918U",14.6in,326.4 x 208.6 x 5.5,SAM-2059
-Galaxy Tab S9+,SAM-2111,Samsung,Tablet,2023-07,"SM-X810, SM-X816B",12.4in,285.4 x 185.4 x 5.7,SAM-2053
-Galaxy Tab A9,SAM-2112,Samsung,Tablet,2023-10,"SM-X110, SM-X115",8.7in,211 x 124.7 x 8,SAM-2060
-Galaxy Tab A9+,SAM-2113,Samsung,Tablet,2023-10,"SM-X210, SM-X215, SM-X216B, SM-X216R",11.0in,257.1 x 168.7 x 6.9,SAM-2061
-Galaxy Tab S9 FE,SAM-2114,Samsung,Tablet,2023-10,"SM-X510, SM-X516B",10.9in,254.3 x 165.8 x 6.5,SAM-2052
-Galaxy Tab S9 FE+,SAM-2115,Samsung,Tablet,2023-10,"SM-X610, SM-X616B",12.4in,285.4 x 185.4 x 6.5,SAM-2053
-Galaxy Tab Active5,SAM-2116,Samsung,Tablet,2024-01,SM-X306B,8.0in,213.8 x 126.8 x 10.1,SAM-2062
-Galaxy Tab S6 Lite (2024),SAM-2117,Samsung,Tablet,2024-03,"SM-P620, SM-P625",10.4in,244.5 x 154.3 x 7,SAM-2051
-Galaxy Tab S10 Ultra,SAM-2118,Samsung,Tablet,2024-09,"SM-X920, SM-X926B, SM-X926N, SM-X920N",14.6in,326.4 x 208.6 x 5.4,SAM-2059
-Galaxy Tab S10+,SAM-2119,Samsung,Tablet,2024-09,"SM-X820, SM-X826B, SM-X820N, SM-X826N",12.4in,285.4 x 185.4 x 5.6,SAM-2053
-Galaxy Tab Active5 Pro,SAM-2120,Samsung,Tablet,2025-04,"SM-X356B, SM-X350",10.1in,242.9 x 170.2 x 10.2,SAM-2049
-Galaxy Tab S10 FE,SAM-2121,Samsung,Tablet,2025-04,"SM-X520, SM-X526, SM-X526B",10.9in,254.3 x 165.8 x 6,SAM-2052
-Galaxy Tab S10 FE+,SAM-2122,Samsung,Tablet,2025-04,"SM-X620, SM-X626, SM-X626B",13.1in,300.6 x 194.7 x 6,SAM-2063
-Galaxy Tab S10 Lite,SAM-2123,Samsung,Tablet,2025-09,"SM-X400, SM-X406, SM-X406B",10.9in,254.3 x 165.8 x 6.6,SAM-2052
-Galaxy Tab S11,SAM-2124,Samsung,Tablet,2025-09,"SM-X730, SM-X736, SM-X736B",11.0in,253.8 x 165.3 x 5.5,SAM-2052
-Galaxy Tab S11 Ultra,SAM-2125,Samsung,Tablet,2025-09,"SM-X930, SM-X936B, SM-X936N, SM-X930N",14.6in,326.3 x 208.5 x 5.1,SAM-2059
-Galaxy Tab A11,SAM-2126,Samsung,Tablet,2025-10,"SM-X133, SM-X135, SM-X135F",8.7in,211 x 124.7 x 8,SAM-2060
-Galaxy Tab A11+,SAM-2127,Samsung,Tablet,2025-10,"SM-X230, SM-X236B",11.0in,257.1 x 168.7 x 6.9,SAM-2061
-Galaxy Tab S12 Ultra,SAM-2128,Samsung,Tablet,2026-10,,,,SAM-2059
-Galaxy Tab S12+,SAM-2129,Samsung,Tablet,2026-10,,,,SAM-2064
+Galaxy Tab A8 10.5 (2021),SAM-2101,Samsung,Tablet,2021-12,"SM-X200, SM-X205",10.5in,246.8 x 161.9 x 6.9,SAM-2057
+Galaxy Tab S8 Ultra,SAM-2102,Samsung,Tablet,2022-02,"SM-X900, SM-X906, SM-X906B, SM-X906U, SM-X906N",14.6in,326.4 x 208.6 x 5.5,SAM-2058
+Galaxy Tab S9 Ultra,SAM-2102,Samsung,Tablet,2023-07,"SM-X910, SM-X916B, SM-X918U",14.6in,326.4 x 208.6 x 5.5,SAM-2059
+Galaxy Tab S10 Ultra,SAM-2102,Samsung,Tablet,2024-09,"SM-X920, SM-X926B, SM-X926N, SM-X920N",14.6in,326.4 x 208.6 x 5.4,SAM-2059
+Galaxy Tab S6 Lite (2022),SAM-2103,Samsung,Tablet,2022-05,"SM-P613, SM-P619",10.4in,244.5 x 154.3 x 7,SAM-2051
+Galaxy Tab Active4 Pro,SAM-2104,Samsung,Tablet,2022-08,SM-T636B,10.1in,242.9 x 170.2 x 10.2,SAM-2049
+Galaxy Tab A7 10.4 (2022),SAM-2105,Samsung,Tablet,2022-11,SM-T509,10.4in,247.6 x 157.4 x 7,SAM-2054
+Galaxy Tab S9,SAM-2106,Samsung,Tablet,2023-07,"SM-X710, SM-X716B",11.0in,254.3 x 165.8 x 5.9,SAM-2052
+Galaxy Tab S9+,SAM-2107,Samsung,Tablet,2023-07,"SM-X810, SM-X816B",12.4in,285.4 x 185.4 x 5.7,SAM-2053
+Galaxy Tab S10+,SAM-2107,Samsung,Tablet,2024-09,"SM-X820, SM-X826B, SM-X820N, SM-X826N",12.4in,285.4 x 185.4 x 5.6,SAM-2053
+Galaxy Tab A9,SAM-2108,Samsung,Tablet,2023-10,"SM-X110, SM-X115",8.7in,211 x 124.7 x 8,SAM-2060
+Galaxy Tab A9+,SAM-2109,Samsung,Tablet,2023-10,"SM-X210, SM-X215, SM-X216B, SM-X216R",11.0in,257.1 x 168.7 x 6.9,SAM-2061
+Galaxy Tab S9 FE,SAM-2110,Samsung,Tablet,2023-10,"SM-X510, SM-X516B",10.9in,254.3 x 165.8 x 6.5,SAM-2052
+Galaxy Tab S10 FE,SAM-2110,Samsung,Tablet,2025-04,"SM-X520, SM-X526, SM-X526B",10.9in,254.3 x 165.8 x 6,SAM-2052
+Galaxy Tab S9 FE+,SAM-2111,Samsung,Tablet,2023-10,"SM-X610, SM-X616B",12.4in,285.4 x 185.4 x 6.5,SAM-2053
+Galaxy Tab Active5,SAM-2112,Samsung,Tablet,2024-01,SM-X306B,8.0in,213.8 x 126.8 x 10.1,SAM-2062
+Galaxy Tab S6 Lite (2024),SAM-2113,Samsung,Tablet,2024-03,"SM-P620, SM-P625",10.4in,244.5 x 154.3 x 7,SAM-2051
+Galaxy Tab Active5 Pro,SAM-2114,Samsung,Tablet,2025-04,"SM-X356B, SM-X350",10.1in,242.9 x 170.2 x 10.2,SAM-2049
+Galaxy Tab S10 FE+,SAM-2115,Samsung,Tablet,2025-04,"SM-X620, SM-X626, SM-X626B",13.1in,300.6 x 194.7 x 6,SAM-2063
+Galaxy Tab S10 Lite,SAM-2116,Samsung,Tablet,2025-09,"SM-X400, SM-X406, SM-X406B",10.9in,254.3 x 165.8 x 6.6,SAM-2052
+Galaxy Tab S11,SAM-2117,Samsung,Tablet,2025-09,"SM-X730, SM-X736, SM-X736B",11.0in,253.8 x 165.3 x 5.5,SAM-2052
+Galaxy Tab S11 Ultra,SAM-2118,Samsung,Tablet,2025-09,"SM-X930, SM-X936B, SM-X936N, SM-X930N",14.6in,326.3 x 208.5 x 5.1,SAM-2059
+Galaxy Tab S12 Ultra,SAM-2118,Samsung,Tablet,2026-10,,,,SAM-2059
+Galaxy Tab A11,SAM-2119,Samsung,Tablet,2025-10,"SM-X133, SM-X135, SM-X135F",8.7in,211 x 124.7 x 8,SAM-2060
+Galaxy Tab A11+,SAM-2120,Samsung,Tablet,2025-10,"SM-X230, SM-X236B",11.0in,257.1 x 168.7 x 6.9,SAM-2061
+Galaxy Tab S12+,SAM-2121,Samsung,Tablet,2026-10,,,,SAM-2064
 Samsung S9110,SAM-3001,Samsung,Wearable,2009-07,,1.76in,57.5 x 41.1 x 12,SAM-3001
 Galaxy Gear,SAM-3002,Samsung,Wearable,2013-09,,1.63in,56.6 x 36.8 x 11.1,SAM-3002
 Gear 2 Neo,SAM-3003,Samsung,Wearable,2014-02,SM-R3810,1.63in,58.7 x 37.9 x 9.9,SAM-3003
@@ -9860,27 +9860,27 @@ Galaxy Watch3 41mm,SAM-3028,Samsung,Wearable,2020-08,,1.2in,42.5 x 41.0 x 11.3,S
 Galaxy Watch3 45mm,SAM-3029,Samsung,Wearable,2020-08,,1.4in,46.2 x 45 x 11.1,SAM-3022
 Galaxy Fit2,SAM-3030,Samsung,Wearable,2020-09,,1.1in,46.6 x 18.6 x 11.1,SAM-3023
 Galaxy Watch4 40mm,SAM-3031,Samsung,Wearable,2021-08,,1.19in,40.4 x 39.3 x 9.8,SAM-3024
+Galaxy Watch5 40mm,SAM-3031,Samsung,Wearable,2022-08,,1.19in,40.4 x 39.3 x 9.8,SAM-3028
 Galaxy Watch4 44mm,SAM-3032,Samsung,Wearable,2021-08,,1.4in,44.4 x 43.3 x 9.8,SAM-3025
+Galaxy Watch5 44mm,SAM-3032,Samsung,Wearable,2022-08,,1.4in,44.4 x 43.3 x 9.8,SAM-3025
 Galaxy Watch4 Classic 42mm,SAM-3033,Samsung,Wearable,2021-08,,1.19in,41.5 x 41.5 x 11.2,SAM-3026
 Galaxy Watch4 Classic 46mm,SAM-3034,Samsung,Wearable,2021-08,,1.4in,45.5 x 45.5 x 11,SAM-3027
-Galaxy Watch5 40mm,SAM-3035,Samsung,Wearable,2022-08,,1.19in,40.4 x 39.3 x 9.8,SAM-3028
-Galaxy Watch5 44mm,SAM-3036,Samsung,Wearable,2022-08,,1.4in,44.4 x 43.3 x 9.8,SAM-3025
-Galaxy Watch5 Pro 45mm,SAM-3037,Samsung,Wearable,2022-08,,1.4in,45.4 x 45.4 x 10.5,SAM-3029
-Galaxy Watch6 40mm,SAM-3038,Samsung,Wearable,2023-07,,1.3in,40.4 x 38.8 x 9.0,SAM-3030
-Galaxy Watch6 44mm,SAM-3039,Samsung,Wearable,2023-07,,1.5in,42.8 x 44.4 x 9,SAM-3031
-Galaxy Watch6 Classic 43mm,SAM-3040,Samsung,Wearable,2023-07,,1.3in,42.5 x 42.5 x 10.9,SAM-3032
-Galaxy Watch6 Classic 47mm,SAM-3041,Samsung,Wearable,2023-07,,1.5in,46.5 x 46.5 x 10.9,SAM-3033
-Galaxy Fit3,SAM-3042,Samsung,Wearable,2024-02,,1.6in,42.9 x 28.8 x 9.9,SAM-3034
-Galaxy Watch FE 40mm,SAM-3043,Samsung,Wearable,2024-06,,1.2in,40.4 x 39.3 x 9.8,SAM-3035
-Galaxy Watch Ultra 47mm,SAM-3044,Samsung,Wearable,2024-07,,1.5in,47.4 x 47.4 x 12.1,SAM-3037
-Galaxy Watch7 40mm,SAM-3045,Samsung,Wearable,2024-07,,1.3in,40.4 x 40.4 x 9.7,SAM-3036
-Galaxy Watch7 44mm,SAM-3046,Samsung,Wearable,2024-07,,1.5in,44.4 x 44.4 x 9.7,SAM-3031
-Galaxy Watch8 40mm,SAM-3047,Samsung,Wearable,2025-07,,1.34in,42.7 x 40.4 x 8.6,SAM-3038
-Galaxy Watch8 44mm,SAM-3048,Samsung,Wearable,2025-07,,1.47in,46.0 x 43.7 x 8.6,SAM-3031
-Galaxy Watch8 Classic 46mm,SAM-3049,Samsung,Wearable,2025-07,,1.34in,46.4 x 46 x 10.6,SAM-3039
-Galaxy Watch Ultra2,SAM-3050,Samsung,Wearable,2026-07,"SM-L715F, SM-L715U",1.52in,47.4 x 47.1 x 10.7,SAM-3041
-Galaxy Watch9 40mm,SAM-3051,Samsung,Wearable,2026-07,,1.34in,42.7 x 40.4 x 8.6,SAM-3040
-Galaxy Watch9 44mm,SAM-3052,Samsung,Wearable,2026-07,,1.47in,46.0 x 43.7 x 8.6,SAM-3042
+Galaxy Watch5 Pro 45mm,SAM-3035,Samsung,Wearable,2022-08,,1.4in,45.4 x 45.4 x 10.5,SAM-3029
+Galaxy Watch6 40mm,SAM-3036,Samsung,Wearable,2023-07,,1.3in,40.4 x 38.8 x 9.0,SAM-3030
+Galaxy Watch6 44mm,SAM-3037,Samsung,Wearable,2023-07,,1.5in,42.8 x 44.4 x 9,SAM-3031
+Galaxy Watch6 Classic 43mm,SAM-3038,Samsung,Wearable,2023-07,,1.3in,42.5 x 42.5 x 10.9,SAM-3032
+Galaxy Watch6 Classic 47mm,SAM-3039,Samsung,Wearable,2023-07,,1.5in,46.5 x 46.5 x 10.9,SAM-3033
+Galaxy Fit3,SAM-3040,Samsung,Wearable,2024-02,,1.6in,42.9 x 28.8 x 9.9,SAM-3034
+Galaxy Watch FE 40mm,SAM-3041,Samsung,Wearable,2024-06,,1.2in,40.4 x 39.3 x 9.8,SAM-3035
+Galaxy Watch Ultra 47mm,SAM-3042,Samsung,Wearable,2024-07,,1.5in,47.4 x 47.4 x 12.1,SAM-3037
+Galaxy Watch7 40mm,SAM-3043,Samsung,Wearable,2024-07,,1.3in,40.4 x 40.4 x 9.7,SAM-3036
+Galaxy Watch7 44mm,SAM-3044,Samsung,Wearable,2024-07,,1.5in,44.4 x 44.4 x 9.7,SAM-3031
+Galaxy Watch8 40mm,SAM-3045,Samsung,Wearable,2025-07,,1.34in,42.7 x 40.4 x 8.6,SAM-3038
+Galaxy Watch9 40mm,SAM-3045,Samsung,Wearable,2026-07,,1.34in,42.7 x 40.4 x 8.6,SAM-3040
+Galaxy Watch8 44mm,SAM-3046,Samsung,Wearable,2025-07,,1.47in,46.0 x 43.7 x 8.6,SAM-3031
+Galaxy Watch9 44mm,SAM-3046,Samsung,Wearable,2026-07,,1.47in,46.0 x 43.7 x 8.6,SAM-3042
+Galaxy Watch8 Classic 46mm,SAM-3047,Samsung,Wearable,2025-07,,1.34in,46.4 x 46 x 10.6,SAM-3039
+Galaxy Watch Ultra2,SAM-3048,Samsung,Wearable,2026-07,"SM-L715F, SM-L715U",1.52in,47.4 x 47.1 x 10.7,SAM-3041
 Galaxy Buds,SAM-6001,Samsung,Earbuds,2019-03,SM-R170,,,
 Galaxy Buds+,SAM-6002,Samsung,Earbuds,2020-02,SM-R175,,,
 Galaxy Buds Live,SAM-6003,Samsung,Earbuds,2020-08,SM-R180,,,
@@ -9890,8 +9890,8 @@ Galaxy Buds2 Pro,SAM-6003,Samsung,Earbuds,2022-08,SM-R510,,,
 Galaxy Buds FE,SAM-6003,Samsung,Earbuds,2023-10,SM-R400N,,,
 Galaxy Buds Core,SAM-6003,Samsung,Earbuds,2025-06,SM-R410,,,
 Galaxy Buds3,SAM-6004,Samsung,Earbuds,2024-07,SM-R530,,,
-Galaxy Buds3 Pro,SAM-6005,Samsung,Earbuds,2024-07,SM-R630,,,
-Galaxy Buds3 FE,SAM-6006,Samsung,Earbuds,2025-09,SM-R420,,,
+Galaxy Buds3 Pro,SAM-6004,Samsung,Earbuds,2024-07,SM-R630,,,
+Galaxy Buds3 FE,SAM-6004,Samsung,Earbuds,2025-09,SM-R420,,,
 Sega Game Gear,SEG-4001,SEGA,Handheld,1990-10,,3.2in,210 x 113 x 38,SEG-4001
 Sega Nomad,SEG-4002,SEGA,Handheld,1995-10,,,,SEG-4002
 Sega Game Gear Micro,SEG-4003,SEGA,Handheld,2020-10,,1.14in,80 x 43 x 20,SEG-4003
