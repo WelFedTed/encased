@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Label maker · Encased</title>
+<meta name="description" content="Print divider tabs and pack stickers for case groups, for thermal label printers or A4 sheets.">
+<link rel="canonical" href="https://encased.info/labels">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#111111">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800;900&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css?v=9">
+<script src="assets/theme.js?v=9"></script>
+<style>
+header.band{padding-bottom:28px}
+.wrap{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:28px;align-items:start}
+@media(max-width:860px){.wrap{grid-template-columns:minmax(0,1fr)}.preview{order:-1}.sheet{min-height:120px;padding:16px}}
+.controls{display:grid;align-content:start}
+.controls>*{padding:18px 20px}
+fieldset{border:0;margin:0;display:grid;gap:10px;border-bottom:2px dashed var(--dash)}
+legend{float:left;width:100%;padding:0;margin-bottom:2px;font:700 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.seg{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);border:2px solid var(--edge);border-radius:8px;overflow:hidden}
+.seg label{position:relative}
+.seg label+label{border-left:2px solid var(--edge)}
+.seg input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.seg span{display:flex;align-items:center;justify-content:center;text-align:center;padding:6px 10px;font-size:15px;font-weight:700;min-height:46px;cursor:pointer}
+.seg input:checked+span{background:var(--edge);color:var(--bg);font-weight:800}
+.seg input:focus-visible+span{outline:3px solid var(--acc);outline-offset:-5px}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.row>*{flex:1 1 120px}
+.chk{display:flex;gap:10px;align-items:center;min-height:40px;font-size:15px;font-weight:600}
+.chk input{width:20px;height:20px;accent-color:var(--edge);flex:none;margin:0}
+.xrow{position:relative;display:flex;align-items:center;gap:8px}
+.xrow .chk{flex:1 1 auto}
+.info{flex:none;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;min-height:0;padding:0;border:0;border-radius:50%;background:transparent;color:var(--mute);cursor:pointer}
+.info svg{width:22px;height:22px}
+.info:hover,.info[aria-expanded=true]{color:var(--ink);background:var(--chip)}
+.tip{display:none;position:absolute;z-index:20;top:calc(100% + 4px);right:0;width:min(340px,100%);padding:12px 14px;background:var(--panel);color:var(--ink);border:2px solid var(--edge);border-radius:10px;box-shadow:4px 4px 0 var(--shadow);font-size:14px;font-weight:500;line-height:1.45}
+.xrow.open .tip{display:block}
+@media(hover:hover){.info:hover+.tip{display:block}}
+.tip dl{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;margin:8px 0 0}
+.tip dt{font:800 12px/1.6 var(--mono)}
+.tip dd{margin:0}
+.xrow .chk:has(#priceOn){flex:0 0 auto}
+.xrow input.price{flex:0 1 130px;width:130px;min-width:0;min-height:40px;padding:6px 10px;font:700 16px var(--mono)}
+.xrow .info{margin-left:auto}
+.types .chk{flex:0 1 auto;border:2px solid var(--edge);border-radius:8px;padding:0 14px;min-height:46px;font-weight:700}
+.list{max-height:340px;overflow:auto;border:2px solid var(--edge);border-radius:8px;background:var(--field)}
+.list .chk{font-size:14px;min-height:44px;padding:6px 12px;border-bottom:1px solid var(--line);align-items:flex-start}
+.list .chk input{margin-top:2px}
+.list b{width:84px;flex:none;font:800 14px var(--mono)}
+.list small{color:var(--mute);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:13px;padding-top:1px}
+.list .note{padding:10px 12px}
+.selbar{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:15px;font-weight:700}
+.selbar button{min-height:40px;font-size:14px;padding:0 12px}
+.finish{display:grid;gap:12px}
+.outbtns{display:flex;gap:10px}
+.outbtns .go{flex:1 1 auto}
+.printbtn{flex:0 0 auto;min-height:56px;padding:0 22px;border:3px solid var(--edge);border-radius:10px;font-size:18px;font-weight:900}
+.status{font-size:14px;color:var(--accInk);min-height:1.5em;margin:0;font-weight:600}
+.preview{display:grid;gap:14px;align-content:start}
+.preview .head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 16px}
+.preview h2{margin:0}
+.count{font:700 14px var(--mono);margin:0}
+.sheet{display:flex;flex-wrap:wrap;gap:16px;padding:24px;border-radius:14px;border:2px solid var(--edge);background:var(--sheet);min-height:300px;align-content:flex-start}
+.sheet canvas{background:#fff;border-radius:6px;box-shadow:0 1px 0 rgba(0,0,0,.25),0 4px 10px rgba(0,0,0,.12);max-width:100%;height:auto}
+.keys{display:flex;flex-wrap:wrap;gap:10px 24px;font-size:14px;color:var(--mute)}
+.keys span{display:inline-flex;align-items:center;gap:8px}
+.hint{font-size:14px;color:var(--mute);margin:0}
+.hint .code{font-size:13px;color:var(--ink);background:var(--panel);border:1px solid var(--dash);border-radius:4px;padding:1px 6px}
+</style>
+</head>
+<body>
+<div class="top"><div class="inner">
+<a class="brand" href="./"><svg aria-hidden="true" viewBox="0 0 40 52"><path d="M10 2H30A8 8 0 0 1 38 10V42A8 8 0 0 1 30 50H10A8 8 0 0 1 2 42V10A8 8 0 0 1 10 2Z" fill="currentColor"/><rect x="7" y="7" width="15" height="17" rx="4.5" fill="#2cf0d4"/></svg>Encased</a>
+<nav aria-label="Main"><a href="./">Fit finder</a><a href="labels.html" aria-current="page">Label maker</a><a href="changes.html">Changes</a></nav>
+<button id="theme" class="theme" type="button" aria-label="Switch between light and dark mode" hidden><svg class="moon" width="22" height="22" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.2A8.5 8.5 0 1 1 9.8 3.5a6.8 6.8 0 0 0 10.7 10.7Z"/></svg><svg class="sun" width="22" height="22" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.2M12 19.8V22M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2 12h2.2M19.8 12H22M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></svg></button>
+</div></div>
+
+<header class="band"><div class="inner hero">
+<p class="eyebrow">Label maker</p>
+<h1>Print the tabs.<br>Sticker the packs.</h1>
+<p class="lede">Pick a label, choose the groups and case types you carry, then download a PDF for your thermal printer or an A4 sheet.</p>
+</div></header>
+
+<div class="band" style="padding-top:0"><div class="inner wrap">
+<form class="controls panel" id="f" autocomplete="off" onsubmit="return false">
+<fieldset><legend>1 · Label</legend>
+<div class="seg"><label><input type="radio" name="kind" value="div" checked><span>Divider tab</span></label><label><input type="radio" name="kind" value="pack"><span>Pack sticker</span></label></div>
+<select id="size" aria-label="Label size">
+<optgroup label="Thermal labels">
+<option value="50x25">50 × 25 thermal (divider default)</option>
+<option value="50x30">50 × 30 thermal</option>
+<option value="40x30">40 × 30 thermal (sticker default)</option>
+<option value="40x20">40 × 20 thermal</option>
+</optgroup>
+<optgroup label="Brother QL-700 (DK labels)">
+<option value="62x29" data-note="In the print dialog choose the Brother QL-700, set the paper size to 29mm x 62mm (DK-11209), and print at 100% (actual size). If the label comes out sideways, tick Rotate 90° and print again.">62 × 29 small address, DK-11209</option>
+<option value="90x29" data-note="In the print dialog choose the Brother QL-700, set the paper size to 29mm x 90mm (DK-11201), and print at 100% (actual size). If the label comes out sideways, tick Rotate 90° and print again.">90 × 29 standard address, DK-11201</option>
+<option value="90x38" data-note="In the print dialog choose the Brother QL-700, set the paper size to 38mm x 90mm (DK-11208), and print at 100% (actual size). If the label comes out sideways, tick Rotate 90° and print again.">90 × 38 large address, DK-11208</option>
+<option value="54x17" data-note="In the print dialog choose the Brother QL-700, set the paper size to 17mm x 54mm (DK-11204), and print at 100% (actual size). At 17 mm tall there's no room for the QR code.">54 × 17 multi-purpose, DK-11204</option>
+<option value="100x62" data-note="In the print dialog choose the Brother QL-700, set the paper size to 62mm x 100mm (DK-11202), and print at 100% (actual size). If the label comes out sideways, tick Rotate 90° and print again.">100 × 62 shipping, DK-11202</option>
+<option value="50x29" data-note="In the print dialog choose the Brother QL-700, set the paper size to 29mm continuous (DK-22210), 50 mm long, and print at 100% (actual size). If the label comes out sideways, tick Rotate 90° and print again.">50 × 29 on 29 mm continuous, DK-22210</option>
+<option value="62x40" data-note="In the print dialog choose the Brother QL-700, set the paper size to 62mm continuous (DK-22205), 40 mm long, and print at 100% (actual size). If the label comes out sideways, tick Rotate 90° and print again.">62 × 40 on 62 mm continuous, DK-22205</option>
+<option value="62x40@DK-22113" data-note="DK-22113 is clear film: it prints black on a see-through label, so stick it on a light surface for the QR code and barcode to scan. In the print dialog choose the Brother QL-700, set the paper size to 62mm continuous, 40 mm long, and print at 100% (actual size). If the label comes out sideways, tick Rotate 90° and print again.">62 × 40 on 62 mm clear film, DK-22113</option>
+</optgroup>
+<option value="custom">Custom…</option>
+</select>
+<p class="note" id="sizeNote" hidden></p>
+<div class="row" id="customRow" hidden><input type="number" id="cw" min="15" max="150" step="1" value="50" aria-label="Width mm"><input type="number" id="ch" min="10" max="100" step="1" value="25" aria-label="Height mm"></div>
+</fieldset>
+<fieldset><legend>Extras</legend>
+<div class="xrow"><label class="chk"><input type="checkbox" id="tagsOn" checked>Fit Notes</label>
+<button type="button" class="info" aria-label="About fit notes" aria-expanded="false" aria-controls="tip-tags"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 11v6M12 7.5v.01"/></svg></button>
+<div class="tip" id="tip-tags" role="note">Short warnings printed above the barcode, only on groups that need them:
+<dl>
+<dt>MAGSAFE</dt><dd>MagSafe iPhone. Stock cases with magnets if your customers use MagSafe chargers.</dd>
+<dt>CAM CTRL</dt><dd>Camera Control button. The case needs a cut-out or a sapphire-capped button cover.</dd>
+<dt>ACTION</dt><dd>Action button instead of the mute switch. Older cases block it.</dd>
+<dt>S PEN</dt><dd>Built-in S Pen slot. The case must leave the slot open.</dd>
+<dt>JOY-CON</dt><dd>Joy-Con attached. Cases fit around the controllers.</dd>
+<dt>FOLD</dt><dd>Foldable. The case comes in two parts.</dd>
+<dt>MEASURE</dt><dd>No body size on record. Measure the device first.</dd>
+</dl></div></div>
+<div class="xrow"><label class="chk"><input type="checkbox" id="bc" checked>Barcode</label>
+<button type="button" class="info" aria-label="About the barcode" aria-expanded="false" aria-controls="tip-bc"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 11v6M12 7.5v.01"/></svg></button>
+<div class="tip" id="tip-bc" role="note">A Code 128 barcode along the bottom carrying the label code with its case letter, e.g. <span class="code">APP-1030-W</span>. Each case type scans as a different item, so your point-of-sale system can price them separately. Any USB or Bluetooth barcode scanner reads it. It needs a label about 39 mm wide or more.</div></div>
+<div class="xrow"><label class="chk"><input type="checkbox" id="qr">QR Code</label>
+<button type="button" class="info" aria-label="About the QR code" aria-expanded="false" aria-controls="tip-qr"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 11v6M12 7.5v.01"/></svg></button>
+<div class="tip" id="tip-qr" role="note">A small QR code in the top-right corner (below the case type on pack stickers). Scan it with a phone camera to open the group in the fit finder: every model the case fits, screen sizes and fit notes. It's 11.6 mm square, the smallest size phones read reliably, so labels too short to fit it leave it off.</div></div>
+<div class="xrow"><label class="chk"><input type="checkbox" id="priceOn">Sell Price</label>
+<input type="text" id="price" class="price" placeholder="$29.95" maxlength="14" inputmode="decimal" autocomplete="off" aria-label="Sell price to print" hidden>
+<button type="button" class="info" aria-label="About the sell price" aria-expanded="false" aria-controls="tip-price"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 11v6M12 7.5v.01"/></svg></button>
+<div class="tip" id="tip-price" role="note">Prints the price you type on every label in this PDF, in bold at the bottom left, above the barcode. Type it exactly as it should appear, e.g. <span class="code">$29.95</span>. If case types sell at different prices, print each type separately with its own price.</div></div>
+</fieldset>
+<fieldset><legend>2 · Case types you carry</legend>
+<div class="row types"><label class="chk"><input type="checkbox" name="t" value="S" checked><span class="code">S</span>Slim</label><label class="chk"><input type="checkbox" name="t" value="C"><span class="code">C</span>Clear</label><label class="chk"><input type="checkbox" name="t" value="R"><span class="code">R</span>Rugged</label><label class="chk"><input type="checkbox" name="t" value="W"><span class="code">W</span>Wallet</label><label class="chk"><input type="checkbox" name="t" value="F"><span class="code">F</span>Folio</label><label class="chk"><input type="checkbox" name="t" value="B"><span class="code">B</span>Bumper</label></div>
+</fieldset>
+<fieldset><legend>3 · Groups</legend>
+<div class="row"><select id="dev" aria-label="Device"><option value="">All devices</option><option value="Phone">Phones (1000s)</option><option value="Tablet">Tablets (2000s)</option><option value="Wearable">Wearables (3000s)</option><option value="Handheld">Handhelds (4000s)</option><option value="Laptop">Laptops (5000s)</option><option value="Earbuds">Earbuds (6000s)</option><option value="Misc">iPods (0000s)</option></select><select id="brand" aria-label="Brand"><option value="">All brands</option></select></div>
+<input type="search" id="q" placeholder="Search a model or code" aria-label="Search groups">
+<label class="chk"><input type="checkbox" id="onlySel">Show selected only</label>
+<div class="row"><button type="button" id="all">Select shown</button><button type="button" id="none">Clear shown</button></div>
+<div class="list" id="list"><p class="note">Loading the catalogue…</p></div>
+<div class="selbar"><span id="selCount">0 groups selected</span><button type="button" id="clearSel">Clear all</button></div>
+</fieldset>
+<div class="finish">
+<div style="display:grid;gap:6px"><span id="printOn" style="font-size:14px;font-weight:600">Print on</span>
+<div class="seg" role="radiogroup" aria-labelledby="printOn"><label><input type="radio" name="layout" value="roll" checked><span>Label printer</span></label><label><input type="radio" name="layout" value="a4"><span>A4 sheet</span></label></div>
+<label class="chk" id="rotRow"><input type="checkbox" id="rot">Rotate 90° (if labels print sideways)</label>
+</div>
+<label style="display:grid;gap:6px;font-size:14px;font-weight:600">Copies of each label
+<input type="number" id="copies" min="1" max="200" step="1" value="1"></label>
+<div class="outbtns"><button type="button" class="go" id="dl" disabled>Download PDF</button><button type="button" class="printbtn" id="pr" disabled>Print</button></div>
+<p class="status" id="status" role="status"></p>
+</div>
+</form>
+<section class="preview" aria-live="polite">
+<div class="head"><h2>Preview</h2><p class="count" id="count"></p></div>
+<div class="sheet" id="sheet"></div>
+<div class="keys">
+<span><i class="gk p" aria-hidden="true">R</i>Rugged: solid black badge</span>
+<span><i class="gk m" aria-hidden="true">W</i>Wallet: double outline</span>
+<span><i class="gk" aria-hidden="true">S</i>Other types: outlined badge</span>
+<span>Black on white, so they print on any thermal printer.</span>
+</div>
+<p class="hint">Tip: link straight to groups with <span class="code">labels.html#APP-1030,SAM-1740</span>. To reprint the labels an update changed, use the button on the <a href="changes.html">Changes</a> page.</p>
+</section>
+</div></div>
+
+<footer class="band"><div class="inner">
+<p>Fits are a guide, not a guarantee. Found a wrong fit or a missing model? <a href="https://github.com/WelFedTed/encased/issues">Open an issue</a>.</p>
+</div></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jsbarcode/3.11.6/JsBarcode.all.min.js"></script>
+<script src="assets/catalogue.js"></script>
+<script>
+{
+let groups = [], CAT = null;
+const sel = new Set();
+const $ = id => document.getElementById(id);
+const esc = Encased.esc;
+const TYPE = {S: 'SLIM', C: 'CLEAR', R: 'RUGGED', W: 'WALLET', F: 'FOLIO', B: 'BUMPER'};
+const PT = 0.3528;
+
+function shorten(models) {
+  if (models.length < 2) return models[0] || '';
+  const w = models.map(m => m.split(' '));
+  let n = 0;
+  while (w.every(x => x.length > n + 1 && x[n] === w[0][n])) n++;
+  if (!n) return models.join(' · ');
+  return w[0].slice(0, n).join(' ') + ' ' + w.map(x => x.slice(n).join(' ')).join(' · ');
+}
+function wrap(P, text, maxW, pt) {
+  const out = []; let cur = '';
+  for (const word of text.split(' ')) {
+    const t = cur ? cur + ' ' + word : word;
+    if (P.w(t, pt, false) <= maxW || !cur) cur = t; else { out.push(cur); cur = word; }
+  }
+  if (cur) out.push(cur);
+  return out;
+}
+// QR modules for a group's fit finder link (cached), or null if the QR library didn't load
+const QR = {}, QR_MODULE = 0.4;  // mm per module
+function qrFor(id) {
+  if (!window.qrcode) return null;
+  if (!QR[id]) { const q = qrcode(0, 'L'); q.addData(Encased.SITE + '?q=' + id); q.make(); QR[id] = q; }
+  return QR[id];
+}
+// Draws a QR code as filled runs of dark modules, s mm square, with its top-left at x, y
+function drawQr(P, q, x, y, s) {
+  const n = q.getModuleCount(), m = s / n;
+  for (let r = 0; r < n; r++) for (let c = 0; c < n; c++) {
+    if (!q.isDark(r, c)) continue;
+    let e = c; while (e + 1 < n && q.isDark(r, e + 1)) e++;
+    P.rect(x + c * m, y + r * m, (e - c + 1) * m + 0.01, m + 0.01, '#000', null);
+    c = e;
+  }
+}
+// Code 128 bars for a label code as a string of 1s (bar) and 0s (space), or null if the library didn't load
+const BC = {};
+function barsFor(text) {
+  if (!window.JsBarcode) return null;
+  if (!(text in BC)) { const o = {}; JsBarcode(o, text, {format: 'CODE128'}); BC[text] = o.encodings.map(e => e.data).join(''); }
+  return BC[text];
+}
+function drawBars(P, bits, x, y, X, h) {
+  for (let i = 0; i < bits.length; i++) {
+    if (bits[i] !== '1') continue;
+    let e = i; while (e + 1 < bits.length && bits[e + 1] === '1') e++;
+    P.rect(x + i * X, y, (e - i + 1) * X, h, '#000', null);
+    i = e;
+  }
+}
+function drawLabel(P, L, W, H) {
+  const pad = Math.max(1.2, Math.min(2, Math.min(W, H) * 0.06));
+  const bits = L.barcode && barsFor(L.id + '-' + L.type);
+  let floor = H - pad;  // lowest point the QR may reach: the top of the barcode, or the label's bottom margin
+  if (bits) {
+    // Barcode along the bottom: bars 0.25 mm (2 dots at 203 dpi) or wider, with at least 5 bars' width of
+    // clear space each side for scanners. Skipped if the label is too narrow for that.
+    const X = Math.min(0.38, W / (bits.length + 10));
+    if (X >= 0.25) {
+      const h = Math.max(4, Math.min(7, H * 0.2));
+      drawBars(P, bits, (W - bits.length * X) / 2, H - pad - h, X, h);
+      floor = H - pad - h;
+      H = H - h - 1;
+    }
+  }
+  const q = L.qr && qrFor(L.id);
+  if (q) {
+    // QR in the top-right corner at the smallest size phones scan reliably: 0.4 mm per module, about 3 dots on a
+    // 203 dpi thermal printer (a 29-module code is 11.6 mm). Skipped if the label is too short to fit it.
+    // Pack stickers put the case badge above the QR, so the type reads at a glance on the shelf.
+    const n = q.getModuleCount(), s = n * QR_MODULE, gap = Math.max(2 * pad, 3 * QR_MODULE);
+    // Largest badge that fits above the QR: shrink the type, then trim its padding, before giving up
+    let bPt = badgePt(H), compact = false, gapQ = 0.8;
+    const room = () => H - 2 * pad - s - gapQ;
+    while (bPt > 5 && badgeDims(P, L.type, bPt).bh > room()) bPt -= 0.5;
+    if (badgeDims(P, L.type, bPt).bh > room()) { compact = true; gapQ = 0.5; }
+    const d = badgeDims(P, L.type, bPt, compact);
+    if (L.kind === 'pack' && d.bh <= room()) {
+      drawBadge(P, L.type, W - pad - d.bw, pad, bPt, compact);
+      // QR centred in the space between the badge and the barcode, never closer than gapQ to either
+      const qy = Math.max(pad + d.bh + gapQ, Math.min(floor - gapQ - s, (pad + d.bh + floor - s) / 2));
+      drawQr(P, q, W - pad - s, qy, s);
+      W = W - Math.max(s, d.bw) - gap;
+      L = {...L, badgeDone: true};
+    } else if (s <= H - 2 * pad) { drawQr(P, q, W - pad - s, pad, s); W = W - s - gap; }
+  }
+  // Bottom line, above the barcode: the sell price in bold, then the fit notes beside it if they fit, else on
+  // their own line above
+  const tPt = Math.max(4.5, Math.min(6.5, H * 0.2));
+  // The fit notes that fit in room mm: shrink to 4.5 pt, then (if drop) leave notes off the end. Null if they don't fit.
+  const notesFor = (room, drop) => {
+    const t = [...(L.tags || [])];
+    while (t.length) {
+      for (let pt = tPt; pt >= 4.5; pt -= 0.5) if (P.w(t.join(' · '), pt, true) <= room) return {text: t.join(' · '), pt};
+      if (!drop) return null;
+      t.pop();
+    }
+    return null;
+  };
+  if (L.price) {
+    let pPt = Math.max(7, Math.min(12, H * 0.42));
+    while (pPt > 5 && P.w(L.price, pPt, true) > W - 2 * pad) pPt -= 0.5;
+    P.text(L.price, pad, H - pad, pPt, true, '#000');
+    const x = pad + P.w(L.price, pPt, true) + 1.5;
+    const beside = notesFor(W - pad - x, false);  // all of them beside the price, or none
+    if (beside) P.text(beside.text, x, H - pad, beside.pt, true, '#000');
+    H = H - pPt * PT - 0.8;
+    const above = !beside && notesFor(W - 2 * pad, true);
+    if (above) { P.text(above.text, pad, H - pad + 0.3, above.pt, true, '#000'); H = H - above.pt * PT - 0.8; }
+  } else {
+    const notes = notesFor(W - 2 * pad, true);
+    if (notes) { P.text(notes.text, pad, H - pad, notes.pt, true, '#000'); H = H - notes.pt * PT - 0.8; }
+  }
+  drawBody(P, L, W, H, pad);
+}
+// Case badge (SLIM, CLEAR, RUGGED...) size at a given point size. The Wallet double outline needs extra room
+// inside so the text clears the inner line.
+const badgePt = H => Math.max(5, Math.min(8, H * 0.28));
+// compact trims the padding for tight spots (the badge above a QR code on a short label).
+function badgeDims(P, type, bPt, compact = false) {
+  const tn = TYPE[type], bIn = type === 'W' ? (compact ? 0.6 : 0.9) : 0, bTw = P.w(tn, bPt, true), bCap = bPt * PT * 0.72;
+  return {tn, bTw, bCap, bh: bCap + (compact ? 1.2 : 1.8) + 2 * bIn, bw: bTw + 2.4 + 2 * bIn};
+}
+function drawBadge(P, type, bx, by, bPt, compact = false) {
+  const d = badgeDims(P, type, bPt, compact);
+  // Text centred in the badge: horizontally by its width, vertically by its cap height
+  const tx = bx + (d.bw - d.bTw) / 2, ty = by + (d.bh + d.bCap) / 2;
+  if (type === 'R') { P.rect(bx, by, d.bw, d.bh, '#000', null); P.text(d.tn, tx, ty, bPt, true, '#fff'); }
+  else {
+    P.rect(bx, by, d.bw, d.bh, null, 0.3);
+    if (type === 'W') P.rect(bx + 0.6, by + 0.6, d.bw - 1.2, d.bh - 1.2, null, 0.25);
+    P.text(d.tn, tx, ty, bPt, true, '#000');
+  }
+  return d;
+}
+function drawBody(P, L, W, H, pad) {
+  const code = L.id + '-' + L.type, bPt = badgePt(H);
+  const {bw, bh} = L.badgeDone ? {bw: 0, bh: 0} : badgeDims(P, L.type, bPt);
+  // Code and case badge side by side; if the code would drop below 8 pt that way, stack the badge under it
+  const fit = room => { let p = 60; while (p > 6 && (P.w(code, p, true) > room || p * PT * 0.72 > (H - 2 * pad) * 0.42)) p -= 0.5; return p; };
+  let idPt = fit(W - 2 * pad - (L.badgeDone ? 0 : bw + 1.5));
+  const stacked = !L.badgeDone && idPt < 8;
+  if (stacked) idPt = Math.min(fit(W - 2 * pad), Math.max(6, (H - 2 * pad) * 0.3 / (PT * 0.72)));
+  const cap = idPt * PT * 0.72;
+  P.text(code, pad, pad + cap, idPt, true, '#000');
+  const bx = stacked ? pad : W - pad - bw, by = stacked ? pad + cap + 0.8 : pad + Math.max(0, (cap - bh) / 2);
+  if (!L.badgeDone) drawBadge(P, L.type, bx, by, bPt);
+  // Model text starts below whichever is lower: the code or its badge (the Wallet badge can be taller than the code)
+  const top = Math.max(pad + cap, by + bh) + Math.max(1, H * 0.06);
+  const bottom = H - pad;
+  const text = shorten(L.models);
+  let pt = Math.min(14, Math.max(7, H * 0.4)), lines, lh;
+  for (; pt >= 4.5; pt -= 0.5) {
+    lines = wrap(P, text, W - 2 * pad, pt); lh = pt * PT * 1.18;
+    if (lines.length * lh <= bottom - top) break;
+  }
+  if (pt < 4.5) {
+    pt = 4.5; lh = pt * PT * 1.18;
+    const max = Math.floor((bottom - top) / lh);
+    if (max < 1) return;  // no room for even one line of model names
+    if (lines.length > max) {
+      lines = lines.slice(0, max);
+      let last = lines[max - 1];
+      while (last && P.w(last + ' …', pt, false) > W - 2 * pad) last = last.slice(0, -1).trimEnd();
+      lines[max - 1] = last + ' …';
+    }
+  }
+  lines.forEach((ln, i) => P.text(ln, pad, top + lh * i + pt * PT * 0.8, pt, false, '#000'));
+}
+function canvasPainter(ctx) {
+  const f = (pt, b) => `${b ? 700 : 400} ${pt * PT}px Helvetica, Arial, sans-serif`;
+  return {
+    // Text is measured and drawn 100x larger, then scaled down: browsers round tiny font sizes, which skews widths
+    w(s, pt, b) { ctx.font = f(pt * 100, b); return ctx.measureText(s).width / 100; },
+    text(s, x, y, pt, b, c) { ctx.save(); ctx.translate(x, y); ctx.scale(0.01, 0.01); ctx.font = f(pt * 100, b); ctx.fillStyle = c; ctx.fillText(s, 0, 0); ctx.restore(); },
+    rect(x, y, w, h, fill, lw) { if (fill) { ctx.fillStyle = fill; ctx.fillRect(x, y, w, h); } if (lw) { ctx.lineWidth = lw; ctx.strokeStyle = '#000'; ctx.strokeRect(x, y, w, h); } }
+  };
+}
+// Draws a W x H label turned a quarter turn clockwise onto an H x W page, for printers that feed the other way
+// Draws a W x H label a quarter turn counter-clockwise on an H-wide, W-tall page: label (x, y) lands at page (y, W - x)
+function pdfPainterRot(doc, W) {
+  const font = (pt, b) => { doc.setFont('helvetica', b ? 'bold' : 'normal'); doc.setFontSize(pt); };
+  return {
+    w(s, pt, b) { font(pt, b); return doc.getTextWidth(s); },
+    text(s, x, y, pt, b, c) { font(pt, b); doc.setTextColor(c); doc.text(s, y, W - x, {angle: 90}); },
+    rect(x, y, w, h, fill, lw) {
+      if (fill) { doc.setFillColor(fill); doc.rect(y, W - x - w, h, w, 'F'); }
+      if (lw) { doc.setDrawColor('#000000'); doc.setLineWidth(lw); doc.rect(y, W - x - w, h, w, 'S'); }
+    }
+  };
+}
+function pdfPainter(doc, ox, oy) {
+  const font = (pt, b) => { doc.setFont('helvetica', b ? 'bold' : 'normal'); doc.setFontSize(pt); };
+  return {
+    w(s, pt, b) { font(pt, b); return doc.getTextWidth(s); },
+    text(s, x, y, pt, b, c) { font(pt, b); doc.setTextColor(c); doc.text(s, ox + x, oy + y); },
+    rect(x, y, w, h, fill, lw) {
+      if (fill) { doc.setFillColor(fill); doc.rect(ox + x, oy + y, w, h, 'F'); }
+      if (lw) { doc.setDrawColor('#000000'); doc.setLineWidth(lw); doc.rect(ox + x, oy + y, w, h, 'S'); }
+    }
+  };
+}
+const val = n => [...document.querySelectorAll(`input[name=${n}]:checked`)].map(i => i.value);
+function size() {
+  const v = $('size').value;
+  if (v === 'custom') return [Math.min(150, Math.max(15, +$('cw').value || 50)), Math.min(100, Math.max(10, +$('ch').value || 25))];
+  return v.split('@')[0].split('x').map(Number);  // "@roll" tells apart presets of the same size
+}
+function labels() {
+  const types = val('t'), out = [];
+  const copies = Math.max(1, Math.min(200, Math.round(+$('copies').value) || 1));
+  for (const g of groups) {
+    if (!sel.has(g.id)) continue;
+    const tags = $('tagsOn').checked ? g.tags.map(k => (Encased.TAGS[k] || [, k.toUpperCase()])[1]) : [];
+    for (const t of types) for (let i = 0; i < copies; i++) out.push({id: g.id, type: t, kind: $('f').kind.value, models: g.models.map(m => m[0]), qr: $('qr').checked, barcode: $('bc').checked, tags, price: $('priceOn').checked ? $('price').value.trim() : ''});
+  }
+  return out;
+}
+function shown() {
+  if (!CAT) return [];
+  let S = Encased.search(CAT, $('q').value, {dev: $('dev').value, brand: $('brand').value});
+  if (!Encased.terms($('q').value).length) { const keep = new Set(S); S = groups.filter(g => keep.has(g)); }
+  if ($('onlySel').checked) S = S.filter(g => sel.has(g.id));
+  return S;
+}
+const MAXLIST = 300;
+function renderList() {
+  const S = shown(), more = S.length - MAXLIST;
+  $('list').innerHTML = S.slice(0, MAXLIST).map(g => `<label class="chk"><input type="checkbox" data-id="${g.id}" ${sel.has(g.id) ? 'checked' : ''}><b>${g.id}</b><small>${esc(g.models.map(m => m[0]).join(', '))}</small></label>`).join('') + (more > 0 ? `<p class="note">${more.toLocaleString()} more groups: pick a brand or search to narrow the list. "Select shown" still selects all ${S.length.toLocaleString()}.</p>` : '') || '<p class="note">No groups match.</p>';
+}
+function renderPreview() {
+  const L = labels(), [W, H] = size(), k = 5, dpr = window.devicePixelRatio || 1;
+  $('selCount').textContent = `${sel.size.toLocaleString()} group${sel.size === 1 ? '' : 's'} selected`;
+  $('count').textContent = L.length ? `${L.length.toLocaleString()} label${L.length > 1 ? 's' : ''} at ${W} × ${H} mm` + (L.length > 30 ? ' · showing the first 30' : '') : 'No labels selected yet. Tick a case type and at least one group.';
+  $('dl').disabled = $('pr').disabled = !L.length;
+  const sh = $('sheet'); sh.innerHTML = '';
+  for (const l of L.slice(0, 30)) {
+    const c = document.createElement('canvas');
+    c.width = W * k * dpr; c.height = H * k * dpr; c.style.width = W * k + 'px';
+    const ctx = c.getContext('2d'); ctx.scale(k * dpr, k * dpr);
+    // Paint the label stock white in the image itself, so browser dark modes can't recolour it
+    ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, W, H);
+    drawLabel(canvasPainter(ctx), l, W, H);
+    sh.appendChild(c);
+  }
+  save();
+}
+function buildPdf() {
+  const {jsPDF} = window.jspdf, L = labels(), [W, H] = size();
+  if ($('f').layout.value === 'a4') {
+    const doc = new jsPDF({unit: 'mm', format: 'a4'}), m = 8, gap = 2;
+    const cols = Math.max(1, Math.floor((210 - 2 * m + gap) / (W + gap))), rows = Math.max(1, Math.floor((297 - 2 * m + gap) / (H + gap)));
+    L.forEach((l, i) => {
+      const p = i % (cols * rows);
+      if (i && !p) doc.addPage();
+      const x = m + (p % cols) * (W + gap), y = m + Math.floor(p / cols) * (H + gap);
+      doc.setDrawColor('#b4b4b4'); doc.setLineWidth(0.1); doc.rect(x, y, W, H, 'S');
+      drawLabel(pdfPainter(doc, x, y), l, W, H);
+    });
+    return doc;
+  }
+  if ($('rot').checked) {
+    // Page is H wide and W tall, with each label turned a quarter turn
+    const o = H > W ? 'landscape' : 'portrait';
+    const doc = new jsPDF({unit: 'mm', format: [H, W], orientation: o});
+    L.forEach((l, i) => { if (i) doc.addPage([H, W], o); drawLabel(pdfPainterRot(doc, W), l, W, H); });
+    return doc;
+  }
+  const o = W > H ? 'landscape' : 'portrait';
+  const doc = new jsPDF({unit: 'mm', format: [W, H], orientation: o});
+  L.forEach((l, i) => { if (i) doc.addPage([W, H], o); drawLabel(pdfPainter(doc, 0, 0), l, W, H); });
+  return doc;
+}
+function canMake(L) {
+  if (!L.length) { $('status').textContent = 'Nothing to print yet: tick a case type and at least one group.'; return false; }
+  if (!window.jspdf) { $('status').textContent = "The PDF library didn't load. Reload the page and try again."; return false; }
+  const missing = [$('qr').checked && !window.qrcode && 'QR codes', $('bc').checked && !window.JsBarcode && 'barcodes'].filter(Boolean);
+  if (missing.length && !confirm(`The ${missing.join(' and ')} couldn't load (are you offline?), so these labels won't have them. Print anyway?`)) return false;
+  // The PDF's built-in font covers Western European characters only (e.g. $, €, £, ¥, but not ₹)
+  const bad = $('priceOn').checked && [...$('price').value].filter(c => c.charCodeAt(0) > 255 && c !== '€');
+  if (bad && bad.length && !confirm(`The price contains ${[...new Set(bad)].join(' ')}, which won't print in the PDF. Print anyway?`)) return false;
+  return true;
+}
+// Print: the same PDF, opened in the browser's print dialog. Print at 100% / actual size so labels line up.
+$('pr').addEventListener('click', () => {
+  const L = labels();
+  if (!canMake(L)) return;
+  const safari = /^((?!chrome|chromium|android|crios|fxios|edg).)*safari/i.test(navigator.userAgent);
+  let url;
+  try { const doc = buildPdf(); if (safari) doc.autoPrint(); url = doc.output('bloburl'); }
+  catch (e) { $('status').textContent = "Couldn't make the PDF."; return; }
+  setTimeout(() => URL.revokeObjectURL(url), 120000);
+  if (safari) {
+    if (!window.open(url, '_blank')) { $('status').textContent = 'Your browser blocked the print window. Use Download PDF and print the file.'; return; }
+  } else {
+    document.querySelectorAll('iframe.printframe').forEach(f => f.remove());
+    const f = document.createElement('iframe');
+    f.className = 'printframe'; f.title = 'Labels to print';
+    f.style.cssText = 'position:fixed;right:0;bottom:0;width:1px;height:1px;border:0;opacity:0';
+    f.onload = () => {
+      try { f.contentWindow.focus(); f.contentWindow.print(); }
+      catch (e) { $('status').textContent = "Your browser won't print from here. Use Download PDF and print the file."; }
+    };
+    f.src = url;
+    document.body.appendChild(f);
+  }
+  $('status').textContent = `Printing ${L.length.toLocaleString()} label${L.length === 1 ? '' : 's'}. In the print dialog, print at 100% (actual size).`;
+});
+$('dl').addEventListener('click', () => {
+  const L = labels();
+  if (!canMake(L)) return;
+  const kind = $('f').kind.value === 'div' ? 'divider-tabs' : 'pack-stickers';
+  try {
+    buildPdf().save(`${kind}-${size().join('x')}mm.pdf`);
+    $('status').textContent = `Saved ${L.length.toLocaleString()} label${L.length === 1 ? '' : 's'}.`;
+  } catch (e) { $('status').textContent = "Couldn't make the PDF."; }
+});
+// #APP-1013,SAM-1464 selects those groups; #changes=<id> selects every group that update needs a new label for
+const REPRINT = new Set(['new', 'merged', 'split', 'models changed', 'renumbered', 'new code', 'models added']);
+async function selectFromHash() {
+  let h;
+  try { h = decodeURIComponent(location.hash.slice(1)); } catch (e) { return; }
+  if (h.startsWith('changes=')) {
+    try {
+      const log = await (await fetch('data/changelog.json')).json();
+      const e = log.entries.find(x => x.base === h.slice(8));
+      if (!e) { $('status').textContent = "That update isn't in the changelog."; return; }
+      if (e !== log.entries.find(x => x.changes.length)) {
+        $('status').textContent = `Codes have changed since “${e.title}”, so its labels would print for the wrong groups. Print from the latest update on the Changes page.`;
+        return;
+      }
+      const ids = e.changes.filter(c => c.kinds.some(k => REPRINT.has(k)) && CAT.byId[c.code]).map(c => c.code);
+      sel.clear(); ids.forEach(id => sel.add(id));
+      $('onlySel').checked = true;
+      $('status').textContent = `Selected ${ids.length.toLocaleString()} labels changed in “${e.title}” (${e.date}).`;
+      renderList(); renderPreview();
+    } catch (err) { $('status').textContent = "Couldn't load the changelog."; }
+    return;
+  }
+  const ids = h.split(',').map(s => s.trim().toUpperCase()).filter(id => CAT.byId[id]);
+  if (!ids.length) return;
+  sel.clear(); ids.forEach(id => sel.add(id));
+  $('onlySel').checked = true;
+  renderList(); renderPreview();
+}
+$('list').addEventListener('change', e => { const id = e.target.dataset.id; if (!id) return; e.target.checked ? sel.add(id) : sel.delete(id); renderPreview(); });
+$('all').addEventListener('click', () => { shown().forEach(g => sel.add(g.id)); renderList(); renderPreview(); });
+$('none').addEventListener('click', () => { shown().forEach(g => sel.delete(g.id)); renderList(); renderPreview(); });
+$('clearSel').addEventListener('click', () => { sel.clear(); renderList(); renderPreview(); });
+let t;
+$('q').addEventListener('input', () => { clearTimeout(t); t = setTimeout(renderList, 120); });
+['brand', 'dev', 'onlySel'].forEach(id => $(id).addEventListener('change', renderList));
+function showSizeNote() { const o = $('size').selectedOptions[0], n = o && o.dataset.note; $('sizeNote').hidden = !n; $('sizeNote').textContent = n || ''; }
+$('size').addEventListener('change', () => { $('customRow').hidden = $('size').value !== 'custom'; showSizeNote(); renderPreview(); });
+document.querySelectorAll('input[name=kind]').forEach(r => r.addEventListener('change', () => { $('size').value = r.value === 'div' ? '50x25' : '40x30'; $('customRow').hidden = true; showSizeNote(); renderPreview(); }));
+['cw', 'ch', 'copies'].forEach(id => $(id).addEventListener('input', renderPreview));
+['qr', 'bc', 'tagsOn'].forEach(id => $(id).addEventListener('change', renderPreview));
+$('priceOn').addEventListener('change', () => { $('price').hidden = !$('priceOn').checked; if ($('priceOn').checked && !$('price').value) $('price').focus(); renderPreview(); });
+$('price').addEventListener('input', renderPreview);
+// Info buttons on the extras: tap or click to open an explainer, tap again, click elsewhere or press Escape to close
+const closeTips = except => document.querySelectorAll('.xrow.open').forEach(r => { if (r !== except) { r.classList.remove('open'); r.querySelector('.info').setAttribute('aria-expanded', 'false'); } });
+document.querySelectorAll('.xrow .info').forEach(b => b.addEventListener('click', e => {
+  e.stopPropagation();
+  const row = b.closest('.xrow'), open = !row.classList.contains('open');
+  closeTips(row); row.classList.toggle('open', open); b.setAttribute('aria-expanded', String(open));
+}));
+document.addEventListener('click', e => { if (!e.target.closest('.tip')) closeTips(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeTips(); });
+document.querySelectorAll('input[name=t],input[name=layout]').forEach(i => i.addEventListener('change', renderPreview));
+const showRot = () => { $('rotRow').hidden = $('f').layout.value !== 'roll'; };
+document.querySelectorAll('input[name=layout]').forEach(i => i.addEventListener('change', showRot));
+$('rot').addEventListener('change', save);
+window.addEventListener('hashchange', () => CAT && selectFromHash());
+function save() { try { localStorage.setItem('encased-labels', JSON.stringify({size: $('size').value, t: val('t'), layout: $('f').layout.value, qr: $('qr').checked, bc: $('bc').checked, tags: $('tagsOn').checked, priceOn: $('priceOn').checked, price: $('price').value, rot: $('rot').checked, cw: $('cw').value, ch: $('ch').value})); } catch (e) {} }
+try { const s = JSON.parse(localStorage.getItem('encased-labels') || 'null'); if (s) { $('size').value = s.size; document.querySelectorAll('input[name=t]').forEach(i => i.checked = s.t.includes(i.value)); $('f').layout.value = s.layout; $('customRow').hidden = s.size !== 'custom'; if ('qr' in s) $('qr').checked = s.qr; if ('bc' in s) $('bc').checked = s.bc; if ('priceOn' in s) { $('priceOn').checked = s.priceOn; $('price').value = s.price || ''; $('price').hidden = !s.priceOn; } if ('tags' in s) $('tagsOn').checked = s.tags; if ('rot' in s) $('rot').checked = s.rot; if (s.cw) $('cw').value = s.cw; if (s.ch) $('ch').value = s.ch; } } catch (e) {}
+showRot();
+showSizeNote();
+
+Encased.load().then(cat => {
+  CAT = cat; groups = cat.groups;
+  $('brand').insertAdjacentHTML('beforeend', cat.brandOrder.map(c => `<option value="${c}">${esc(cat.brandNames[c])}</option>`).join(''));
+  renderList();
+  selectFromHash();
+  (document.fonts ? document.fonts.ready : Promise.resolve()).then(renderPreview);
+}).catch(() => { $('list').innerHTML = '<p class="note">Couldn\'t load the catalogue. Reload the page to try again.</p>'; });
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+name: Fit report
+description: Tell us whether a case fits the models in a case group, or fits another model too.
+title: "Fit report: "
+labels: ["fit report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for checking a fit. Reports from people who have fitted a case are how models get shared groups.
+  - type: input
+    id: group
+    attributes:
+      label: Case group code
+      description: The code from the fit finder, e.g. APP-1030.
+      placeholder: APP-1030
+    validations:
+      required: true
+  - type: textarea
+    id: models
+    attributes:
+      label: Models in the group
+      description: Filled in from the fit finder. Edit it if a model is missing or wrong.
+  - type: dropdown
+    id: result
+    attributes:
+      label: What happened?
+      options:
+        - The same case fits all the models listed
+        - It fits some of the models (say which below)
+        - It doesn't fit a model listed (say which below)
+        - It also fits another model (say which below)
+        - A model is missing from this group
+        - Something else is wrong (note, size, model number)
+    validations:
+      required: true
+  - type: input
+    id: glass
+    attributes:
+      label: Case used
+      description: Brand and product, if you know it.
+      placeholder: e.g. Spigen Ultra Hybrid, OtterBox Defender
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Which models you fitted it to, and anything to watch for (camera cut-out, buttons, MagSafe, thickness).
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Listing or photo link
+      description: Optional. A product page that names the models, or a photo of the fit.

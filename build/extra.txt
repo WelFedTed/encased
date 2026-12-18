@@ -1,0 +1,101 @@
+# Hand-researched devices that tempered.info doesn't cover.
+# date|type|brand code|name|model numbers|screen|body
+# type: L laptop, E earbuds (the charging case is what the cover fits)
+# Release months marked ~ in the brand notes are approximate.
+
+# MacBook Air: names from Apple's "Identify your MacBook Air model" (support.apple.com/102869),
+# model numbers from everymac.com. Shells and sleeves are sold by model number.
+2017-06|L|APP|MacBook Air (13-inch, 2017)|A1466|13.3in|325 x 227 x 17 mm
+2018-11|L|APP|MacBook Air (Retina, 13-inch, 2018)|A1932|13.3in|304.1 x 212.4 x 15.6 mm
+2019-07|L|APP|MacBook Air (Retina, 13-inch, 2019)|A1932|13.3in|304.1 x 212.4 x 15.6 mm
+2020-03|L|APP|MacBook Air (Retina, 13-inch, 2020)|A2179|13.3in|304.1 x 212.4 x 16.1 mm
+2020-11|L|APP|MacBook Air (M1, 2020)|A2337|13.3in|304.1 x 212.4 x 16.1 mm
+2022-07|L|APP|MacBook Air (M2, 2022)|A2681|13.6in|304.1 x 215 x 11.3 mm
+2023-06|L|APP|MacBook Air (15-inch, M2, 2023)|A2941|15.3in|340.4 x 237.6 x 11.5 mm
+2024-03|L|APP|MacBook Air (13-inch, M3, 2024)|A3113|13.6in|304.1 x 215 x 11.3 mm
+2024-03|L|APP|MacBook Air (15-inch, M3, 2024)|A3114|15.3in|340.4 x 237.6 x 11.5 mm
+2025-03|L|APP|MacBook Air (13-inch, M4, 2025)|A3240|13.6in|304.1 x 215 x 11.3 mm
+2025-03|L|APP|MacBook Air (15-inch, M4, 2025)|A3241|15.3in|340.4 x 237.6 x 11.5 mm
+2026-03|L|APP|MacBook Air (13-inch, M5)|A3449|13.6in|
+2026-03|L|APP|MacBook Air (15-inch, M5)|A3448|15.3in|
+
+# MacBook Pro: names from Apple's "Identify your MacBook Pro model" (support.apple.com/108052), model numbers from everymac.com
+2016-11|L|APP|MacBook Pro (13-inch, 2016, Two Thunderbolt 3 ports)|A1708|13.3in|304.1 x 212.4 x 14.9 mm
+2016-11|L|APP|MacBook Pro (13-inch, 2016, Four Thunderbolt 3 ports)|A1706|13.3in|304.1 x 212.4 x 14.9 mm
+2016-11|L|APP|MacBook Pro (15-inch, 2016)|A1707|15.4in|349.3 x 240.7 x 15.5 mm
+2017-06|L|APP|MacBook Pro (13-inch, 2017, Two Thunderbolt 3 ports)|A1708|13.3in|304.1 x 212.4 x 14.9 mm
+2017-06|L|APP|MacBook Pro (13-inch, 2017, Four Thunderbolt 3 ports)|A1706|13.3in|304.1 x 212.4 x 14.9 mm
+2017-06|L|APP|MacBook Pro (15-inch, 2017)|A1707|15.4in|349.3 x 240.7 x 15.5 mm
+2018-07|L|APP|MacBook Pro (13-inch, 2018, Four Thunderbolt 3 ports)|A1989|13.3in|304.1 x 212.4 x 14.9 mm
+2018-07|L|APP|MacBook Pro (15-inch, 2018)|A1990|15.4in|349.3 x 240.7 x 15.5 mm
+2019-05|L|APP|MacBook Pro (13-inch, 2019, Four Thunderbolt 3 ports)|A1989|13.3in|304.1 x 212.4 x 14.9 mm
+2019-05|L|APP|MacBook Pro (15-inch, 2019)|A1990|15.4in|349.3 x 240.7 x 15.5 mm
+2019-07|L|APP|MacBook Pro (13-inch, 2019, Two Thunderbolt 3 ports)|A2159|13.3in|304.1 x 212.4 x 14.9 mm
+2019-11|L|APP|MacBook Pro (16-inch, 2019)|A2141|16in|357.9 x 245.9 x 16.2 mm
+2020-05|L|APP|MacBook Pro (13-inch, 2020, Two Thunderbolt 3 ports)|A2289|13.3in|304.1 x 212.4 x 15.6 mm
+2020-05|L|APP|MacBook Pro (13-inch, 2020, Four Thunderbolt 3 ports)|A2251|13.3in|304.1 x 212.4 x 15.6 mm
+2020-11|L|APP|MacBook Pro (13-inch, M1, 2020)|A2338|13.3in|304.1 x 212.4 x 15.6 mm
+2021-10|L|APP|MacBook Pro (14-inch, 2021)|A2442|14.2in|312.6 x 221.2 x 15.5 mm
+2021-10|L|APP|MacBook Pro (16-inch, 2021)|A2485|16.2in|355.7 x 248.1 x 16.8 mm
+2022-06|L|APP|MacBook Pro (13-inch, M2, 2022)|A2338|13.3in|304.1 x 212.4 x 15.6 mm
+2023-01|L|APP|MacBook Pro (14-inch, 2023)|A2779|14.2in|312.6 x 221.2 x 15.5 mm
+2023-01|L|APP|MacBook Pro (16-inch, 2023)|A2780|16.2in|355.7 x 248.1 x 16.8 mm
+2023-11|L|APP|MacBook Pro (14-inch, Nov 2023, M3)|A2918|14.2in|312.6 x 221.2 x 15.5 mm
+2023-11|L|APP|MacBook Pro (14-inch, Nov 2023, M3 Pro or M3 Max)|A2992|14.2in|312.6 x 221.2 x 15.5 mm
+2023-11|L|APP|MacBook Pro (16-inch, Nov 2023)|A2991|16.2in|355.7 x 248.1 x 16.8 mm
+2024-11|L|APP|MacBook Pro (14-inch, 2024, M4)|A3112|14.2in|312.6 x 221.2 x 15.5 mm
+2024-11|L|APP|MacBook Pro (14-inch, 2024, M4 Pro or M4 Max)|A3401, A3185|14.2in|312.6 x 221.2 x 15.5 mm
+2024-11|L|APP|MacBook Pro (16-inch, 2024)|A3403, A3186|16.2in|355.7 x 248.1 x 16.8 mm
+2025-10|L|APP|MacBook Pro (14-inch, M5)|A3434|14.2in|312.6 x 221.2 x 15.5 mm
+2026-03|L|APP|MacBook Pro (14-inch, M5 Pro or M5 Max)|A3426, A3427|14.2in|
+2026-03|L|APP|MacBook Pro (16-inch, M5 Pro or M5 Max)|A3428, A3429|16.2in|
+2026-10|L|APP|MacBook Pro (14-inch PROLED XDR, M5 Pro or M5 Max)|A3468, A3375|14.2in|
+2026-10|L|APP|MacBook Pro (16-inch PROLED XDR, M5 Pro or M5 Max)|A3469, A3376|16.2in|
+2026-10|L|APP|MacBook Pro (14-inch, M6)|A3536|14.2in|
+
+# Earbud charging cases. Release months from each maker's launch announcement.
+2016-12|E|APP|AirPods (1st gen)|A1602||
+2019-03|E|APP|AirPods (2nd gen)|A1602, A1938||
+2019-10|E|APP|AirPods Pro (1st gen)|A2190||
+2021-10|E|APP|AirPods (3rd gen)|A2566, A2897||
+2022-09|E|APP|AirPods Pro (2nd gen, Lightning)|A2700||
+2023-09|E|APP|AirPods Pro (2nd gen, USB-C)|A2968||
+2024-09|E|APP|AirPods 4|A3058||
+2024-09|E|APP|AirPods 4 with Active Noise Cancellation|A3059||
+2025-09|E|APP|AirPods Pro 3|A3122||
+2019-05|E|BEA|Powerbeats Pro|||
+2021-06|E|BEA|Beats Studio Buds|||
+2021-11|E|BEA|Beats Fit Pro|||
+2023-05|E|BEA|Beats Studio Buds +|||
+2024-06|E|BEA|Beats Solo Buds|||
+2025-02|E|BEA|Powerbeats Pro 2|||
+2019-03|E|SAM|Galaxy Buds|SM-R170||
+2020-02|E|SAM|Galaxy Buds+|SM-R175||
+2020-08|E|SAM|Galaxy Buds Live|SM-R180||
+2021-01|E|SAM|Galaxy Buds Pro|SM-R190||
+2021-08|E|SAM|Galaxy Buds2|SM-R177||
+2022-08|E|SAM|Galaxy Buds2 Pro|SM-R510||
+2023-10|E|SAM|Galaxy Buds FE|SM-R400N||
+2024-07|E|SAM|Galaxy Buds3|SM-R530||
+2024-07|E|SAM|Galaxy Buds3 Pro|SM-R630||
+2025-09|E|SAM|Galaxy Buds3 FE|SM-R420||
+2020-04|E|GOO|Pixel Buds (2nd gen)|||
+2021-06|E|GOO|Pixel Buds A-Series|||
+2022-07|E|GOO|Pixel Buds Pro|||
+2024-09|E|GOO|Pixel Buds Pro 2|||
+2025-08|E|GOO|Pixel Buds 2a|||
+2019-07|E|SON|Sony WF-1000XM3|||
+2021-06|E|SON|Sony WF-1000XM4|||
+2023-07|E|SON|Sony WF-1000XM5|||
+2022-02|E|SON|Sony LinkBuds|||
+2022-05|E|SON|Sony LinkBuds S|||
+2021-07|E|NTH|Nothing Ear (1)|||
+2022-11|E|NTH|Nothing Ear (stick)|||
+2023-03|E|NTH|Nothing Ear (2)|||
+2024-04|E|NTH|Nothing Ear|||
+2024-04|E|NTH|Nothing Ear (a)|||
+2021-08|E|ONE|OnePlus Buds Pro|||
+2023-02|E|ONE|OnePlus Buds Pro 2|||
+2024-08|E|ONE|OnePlus Buds Pro 3|||
+2025-06|E|SAM|Galaxy Buds Core|SM-R410||
+2026-09|E|APP|AirPods 5|A3530, A3529||

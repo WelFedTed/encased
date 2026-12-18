@@ -3,117 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Encased mockup</title>
-<meta name="claude:search" content="A mockup of encased.info, a phone case fit finder in a label-tape style with black bars, bench-paper background and a cyan accent. Type a phone, tablet, watch, handheld, earbuds or laptop and see which case fit group it belongs to and which other models take the same case. A sister site to a screen protector fit guide.">
+<title>Encased: case fit finder</title>
+<meta name="description" content="Find which case fits a phone, tablet, watch, handheld, laptop or earbuds, and which other models take the same case.">
+<link rel="canonical" href="https://encased.info/">
 <meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#111111">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800;900&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css?v=9">
+<script src="assets/theme.js?v=9"></script>
 <style>
-/* Encased: shared styles. "Label tape": bench paper, black ink, thick rules, one signal-cyan accent. */
-:root{
-  --bg:#f4f2ec;--panel:#fff;--field:#fff;--ink:#111;--mute:#4a463f;--line:#e3e0d8;--dash:#b9b4a8;
-  --edge:#111;--shadow:#111;--acc:#2cf0d4;--accInk:#07796a;--accHover:#05584d;--onAcc:#111;--mark:#c4fbf1;
-  --ok:#1d5e26;--okBg:#dcefdc;--warn:#6e4700;--warnBg:#f8ebc6;--var:#1c4f7a;--varBg:#dce8f4;--chip:#e4e1d9;--sheet:#e4e1d9;
-  --bar:#111;--barInk:#f4f2ec;--barMute:#c9c5bb;
-  --sans:Archivo,system-ui,-apple-system,"Segoe UI",sans-serif;
-  --mono:"JetBrains Mono",ui-monospace,"Cascadia Mono",Consolas,monospace;
-  color-scheme:light;
-}
-@media (prefers-color-scheme:dark){
-  :root:not([data-theme=light]){
-    --bg:#161513;--panel:#201f1c;--field:#1a1917;--ink:#f1efe9;--mute:#b3afa5;--line:#34322d;--dash:#55524b;
-    --edge:#d9d6cf;--shadow:#000;--accInk:#2cf0d4;--accHover:#8ff8e8;--mark:rgba(44,240,212,.3);
-    --ok:#8fd492;--okBg:#1f3320;--warn:#f0c56a;--warnBg:#3a2f12;--var:#9cc4ec;--varBg:#1a2b3d;--chip:#2c2b27;--sheet:#2a2925;
-    --bar:#0b0b0a;--barInk:#f1efe9;--barMute:#b3afa5;
-    color-scheme:dark;
-  }
-}
-:root[data-theme=dark]{
-  --bg:#161513;--panel:#201f1c;--field:#1a1917;--ink:#f1efe9;--mute:#b3afa5;--line:#34322d;--dash:#55524b;
-  --edge:#d9d6cf;--shadow:#000;--accInk:#2cf0d4;--accHover:#8ff8e8;--mark:rgba(44,240,212,.3);
-  --ok:#8fd492;--okBg:#1f3320;--warn:#f0c56a;--warnBg:#3a2f12;--var:#9cc4ec;--varBg:#1a2b3d;--chip:#2c2b27;--sheet:#2a2925;
-  --bar:#0b0b0a;--barInk:#f1efe9;--barMute:#b3afa5;
-  color-scheme:dark;
-}
-*{box-sizing:border-box;min-width:0}
-[hidden]{display:none!important}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--sans);overflow-x:clip}
-a{color:var(--accInk)}
-a:hover{color:var(--accHover)}
-a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.band{padding:clamp(24px,4vw,48px) max(4vw,16px)}
-.inner{max-width:1200px;margin:0 auto}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-
-/* Top bar */
-.top{background:var(--bar);color:var(--barInk)}
-.top .inner{display:flex;align-items:center;gap:8px 24px;flex-wrap:wrap;padding:12px max(4vw,16px)}
-.brand{font-weight:900;font-size:22px;letter-spacing:-.035em;text-decoration:none;color:var(--barInk);display:flex;align-items:center;gap:10px;margin-right:auto}
-.brand:hover{color:var(--barInk)}
-.brand svg{flex:none;width:20px;height:26px}
-.top nav{display:flex;gap:4px;flex-wrap:wrap}
-.top nav a{color:var(--barInk);text-decoration:none;padding:10px 14px;border-radius:6px;font-weight:600;font-size:15px}
-.top nav a[aria-current=page]{background:#f4f2ec;color:#111;font-weight:700}
-.top nav a:hover:not([aria-current]){background:rgba(255,255,255,.12)}
-@media(max-width:480px){.top nav a{padding:10px;font-size:14px}}
-/* Light / dark button: far right of the bar, and beside the logo once the menu drops to its own row. It shows the theme you'd switch to. */
-.theme{flex:none;display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;margin-right:-11px;border-radius:8px;color:var(--barInk)}
-.theme:hover:not(:disabled){background:rgba(255,255,255,.12)}
-.theme svg{grid-area:1/1;width:22px;height:22px}
-.theme .sun{display:none}
-:root[data-theme=dark] .theme .sun{display:block}
-:root[data-theme=dark] .theme .moon{display:none}
-@media (prefers-color-scheme:dark){
-  :root:not([data-theme=light]) .theme .sun{display:block}
-  :root:not([data-theme=light]) .theme .moon{display:none}
-}
-@media(max-width:760px){.top nav{order:1;flex-basis:100%}}
-
-/* Type */
-.eyebrow{margin:0;font-family:var(--mono);font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
-h1{font-size:clamp(36px,5.6vw,72px);line-height:.95;margin:0;font-weight:900;letter-spacing:-.03em;text-wrap:balance}
-h2{font-size:22px;line-height:1.2;margin:0 0 10px;font-weight:800}
-.lede{margin:0;font-size:18px;color:var(--mute);max-width:60ch}
-.note{font-size:13px;color:var(--mute);margin:0}
-.hero{display:grid;gap:16px}
-
-/* Panels: white label stock with a thick edge and a hard offset shadow */
-.panel{background:var(--panel);border:3px solid var(--edge);border-radius:14px;box-shadow:6px 6px 0 var(--shadow)}
-
-/* Form controls */
-select,input[type=number],input[type=search],input[type=text],textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--field);border:2px solid var(--edge);border-radius:8px;padding:9px 12px;min-height:46px;width:100%}
-button{font:inherit;font-weight:700;font-size:15px;min-height:44px;padding:0 16px;border-radius:8px;border:2px solid var(--edge);background:transparent;color:var(--ink);cursor:pointer}
-button:hover:not(:disabled){background:var(--chip)}
-button.go{background:var(--acc);border:3px solid var(--edge);color:var(--onAcc);font-size:18px;font-weight:900;min-height:56px;border-radius:10px}
-button.go:hover:not(:disabled){background:#7ff6e2}
-button:disabled{opacity:.5;cursor:not-allowed}
-
-/* Chips and badges */
-.chip{display:inline-block;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;background:var(--chip);color:var(--ink);white-space:nowrap}
-.badge{display:inline-flex;align-items:center;gap:5px;font-size:13px;font-weight:700;padding:4px 10px;border-radius:999px;white-space:nowrap}
-.badge svg{width:14px;height:14px;flex:none}
-.badge.ok{background:var(--okBg);color:var(--ok)}
-.badge.warn{background:var(--warnBg);color:var(--warn)}
-.badge.var{background:var(--varBg);color:var(--var)}
-.code{font-family:var(--mono);font-weight:800;letter-spacing:-.01em}
-
-/* Glass type keys: Clear outline, Privacy solid, Matte double outline (as printed) */
-.gk{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:3px;font:800 13px var(--mono);color:var(--ink);border:2px solid var(--edge);flex:none}
-.gk.p{background:var(--edge);color:var(--bg)}
-.gk.m{border:4px double var(--edge)}
-
-/* Tape band: a black strip for stats and key facts */
-.tape{background:var(--bar);color:var(--barInk)}
-.tape .inner{display:flex;flex-wrap:wrap;gap:12px 40px;padding:18px max(4vw,16px);font-family:var(--mono)}
-.tape div{display:flex;align-items:baseline;gap:10px}
-.tape b{font-size:26px;font-weight:800}
-.tape span{font-size:13px;color:var(--barMute)}
-.tape div:last-child b{color:var(--acc)}
-
-footer.band{border-top:3px solid var(--edge);color:var(--mute);font-size:14px}
-footer p{margin:0 0 6px;max-width:80ch}
 .hero-wrap{display:flex;flex-wrap:wrap;gap:40px;align-items:flex-end}
 .hero{flex:999 1 560px;gap:20px}
 .searchbar{display:flex;flex-wrap:wrap;max-width:760px;border:3px solid var(--edge);border-radius:10px;background:var(--field);overflow:hidden}
@@ -137,97 +41,82 @@ footer p{margin:0 0 6px;max-width:80ch}
 .anatomy .parts span:last-child{border-color:var(--acc)}
 .anatomy p{margin:0;font-size:14px;color:var(--mute)}
 .anatomy p b{color:var(--ink)}
+@media(max-width:760px){.searching .anatomy{display:none}}
+
 main.band{padding-top:36px}
-.summary{margin:0;font-weight:700;font-size:17px}
+.summary{margin:0 0 16px;font-weight:700;font-size:17px}
 .resbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 20px;margin-bottom:18px}
+.resbar .summary{margin:0}
 .sortby{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:700}
 .sortby select{width:auto;min-width:190px;font-weight:700}
+.resctl{display:flex;flex-wrap:wrap;align-items:center;gap:10px 24px}
+.switch{position:relative;display:flex;align-items:center;gap:10px;min-height:44px;font-size:14px;font-weight:700;cursor:pointer}
+.switch input{position:absolute;opacity:0;width:48px;height:28px;margin:0;cursor:pointer}
+.switch .track{position:relative;flex:none;width:48px;height:28px;border:2px solid var(--edge);border-radius:999px;background:var(--field);transition:background .15s}
+.switch .track::after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:var(--edge);transition:transform .15s}
+.switch input:checked+.track{background:var(--acc)}
+.switch input:checked+.track::after{transform:translateX(20px);background:#111}
+.switch input:focus-visible+.track{outline:3px solid var(--acc);outline-offset:2px}
 .results{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:20px}
 .card{background:var(--panel);border:2px solid var(--edge);border-radius:12px;display:flex;flex-direction:column}
 .card header{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;padding:16px 18px 6px}
-.card header .code{font-size:30px;line-height:1;margin:0 auto 0 0}
+.card header .code{font-size:30px;line-height:1;margin-right:auto}
 .card .meta{margin:0;padding:0 18px;font-size:13px;font-weight:600;color:var(--mute)}
 .models{list-style:none;margin:12px 0 0;padding:14px 18px;border-top:2px dashed var(--dash);display:grid;gap:6px;font-size:17px;font-weight:600}
 .models li{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
 .models small{font:500 13px var(--mono);color:var(--mute);white-space:nowrap}
 .models mark{background:var(--mark);color:inherit;border-radius:2px}
+.models small.mno{margin-left:6px;white-space:normal}
 .models .size{display:block;margin-top:1px;font-size:12px;font-weight:500;white-space:normal}
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0;padding:0 18px}
 .tags .badge{font-size:12px;padding:3px 9px}
+.cnote.rep{font-size:13px}
 .cnote{margin:0;padding:0 18px 14px;font-size:14px;color:var(--mute)}
-.glass{margin:0 18px 14px;padding:10px 12px;border:2px dashed var(--dash);border-radius:8px;font-size:13px;color:var(--mute)}
-.glass b{color:var(--ink);font-family:var(--mono)}
+.cnote+.srcs{margin-top:-8px}
+.glass{margin:0 18px 14px;padding:8px 12px;border:2px dashed var(--dash);border-radius:8px;font-size:13px;color:var(--mute)}
+.glass a{font-family:var(--mono);font-weight:800}
+.srcs{font-size:13px}
+.srcbox{margin-bottom:10px;border-block:2px dashed var(--dash)}
+.srcbox summary{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:46px;padding:0 18px;font-size:14px;font-weight:700;cursor:pointer;list-style:none;-webkit-user-select:none;user-select:none}
+.srcbox summary::-webkit-details-marker{display:none}
+.srcbox summary:hover{background:var(--chip)}
+.srcbox summary:focus-visible{outline-offset:-3px}
+.srcbox .cnt{font-weight:600;color:var(--mute)}
+.srcbox svg{flex:none;width:20px;height:20px;transition:transform .15s}
+.srcbox[open] svg{transform:rotate(180deg)}
+.srcbox[open] summary{margin-bottom:4px}
+.srcbox a{overflow-wrap:anywhere}
+@media(prefers-reduced-motion:reduce){.srcbox svg{transition:none}}
 .acts{margin-top:auto;display:flex;border-top:2px solid var(--edge)}
 .acts a,.acts button{flex:1 1 0;display:flex;align-items:center;justify-content:center;min-height:48px;font-size:15px;font-weight:800;text-decoration:none;color:var(--ink);border:0;border-radius:0}
 .acts a{background:var(--acc);color:var(--onAcc);border-radius:0 0 0 10px}
 .acts a:hover{background:#7ff6e2;color:var(--onAcc)}
 .acts button{border-left:2px solid var(--edge);border-radius:0 0 10px 0}
-.explain{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px;margin-top:44px}
+.more{margin-top:20px}
+.explain{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px;margin-bottom:40px}
 .explain .card{padding:18px 20px;gap:10px}
 .explain .card p{margin:0;font-size:15px}
 table.ranges{border-collapse:collapse;font-size:15px;width:100%}
 table.ranges td{padding:6px 10px 6px 0;border-bottom:1px solid var(--line)}
 table.ranges .code{font-size:15px}
-.mocknote{background:var(--acc);color:#111;font:700 13px var(--mono);text-align:center;padding:6px 12px}
-.icons{display:flex;flex-wrap:wrap;gap:28px;align-items:center}
-.icons figure{margin:0;display:grid;justify-items:center;gap:8px;font-size:13px;color:var(--mute)}
-.tile{display:grid;place-items:center;border-radius:22%;}
+.brandnote{background:var(--panel);border:2px solid var(--edge);border-radius:12px;padding:12px 16px;margin-bottom:16px;font-size:15px}
 </style>
-<script>
-// Light / dark toggle. Loaded in <head> so a saved choice applies before the page is drawn.
-// With no saved choice the site follows the device; picking the device's own theme goes back to following it.
-(() => {
-  const KEY = 'encased-theme', root = document.documentElement, dark = matchMedia('(prefers-color-scheme: dark)');
-  const saved = () => { try { const t = localStorage.getItem(KEY); return t === 'light' || t === 'dark' ? t : ''; } catch { return ''; } };
-  const device = () => dark.matches ? 'dark' : 'light';
-  let pick = saved();
-  const theme = () => pick || device();
-
-  function apply() {
-    if (pick) root.dataset.theme = pick; else delete root.dataset.theme;
-    const b = document.getElementById('theme');
-    if (!b) return;
-    b.hidden = false;
-    b.title = `Switch to ${theme() === 'dark' ? 'light' : 'dark'} mode`;
-    b.setAttribute('aria-label', b.title);
-  }
-
-  apply();
-  document.addEventListener('DOMContentLoaded', () => {
-    apply();
-    document.getElementById('theme').addEventListener('click', () => {
-      const t = theme() === 'dark' ? 'light' : 'dark';
-      pick = t === device() ? '' : t;
-      try { pick ? localStorage.setItem(KEY, pick) : localStorage.removeItem(KEY); } catch {}
-      apply();
-    });
-  });
-  // Keep up with the device's setting, other open tabs, and pages restored by the back button
-  dark.addEventListener('change', apply);
-  addEventListener('storage', e => { if (e.key === KEY || e.key === null) { pick = saved(); apply(); } });
-  addEventListener('pageshow', e => { if (e.persisted) { pick = saved(); apply(); } });
-})();
-</script>
 </head>
 <body>
-<div class="mocknote">Mockup with sample data. Codes, groups and counts are illustrative, not researched yet.</div>
 <div class="top"><div class="inner">
-<a class="brand" href="#"><svg aria-hidden="true" viewBox="0 0 40 52"><use href="#mark"/></svg>Encased</a>
-<nav aria-label="Main"><a href="#" aria-current="page">Fit finder</a><a href="#">Label maker</a><a href="#">Changes</a></nav>
+<a class="brand" href="./"><svg aria-hidden="true" viewBox="0 0 40 52"><path d="M10 2H30A8 8 0 0 1 38 10V42A8 8 0 0 1 30 50H10A8 8 0 0 1 2 42V10A8 8 0 0 1 10 2Z" fill="currentColor"/><rect x="7" y="7" width="15" height="17" rx="4.5" fill="#2cf0d4"/></svg>Encased</a>
+<nav aria-label="Main"><a href="./" aria-current="page">Fit finder</a><a href="labels.html">Label maker</a><a href="changes.html">Changes</a></nav>
 <button id="theme" class="theme" type="button" aria-label="Switch between light and dark mode" hidden><svg class="moon" width="22" height="22" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.2A8.5 8.5 0 1 1 9.8 3.5a6.8 6.8 0 0 0 10.7 10.7Z"/></svg><svg class="sun" width="22" height="22" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.2M12 19.8V22M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2 12h2.2M19.8 12H22M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></svg></button>
 </div></div>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
-<g id="mark"><path d="M10 2H30A8 8 0 0 1 38 10V42A8 8 0 0 1 30 50H10A8 8 0 0 1 2 42V10A8 8 0 0 1 10 2Z" fill="currentColor"/><rect x="7" y="7" width="15" height="17" rx="4.5" fill="#2cf0d4"/></g>
-</defs></svg>
 
 <header class="band"><div class="inner hero-wrap">
 <div class="hero">
 <p class="eyebrow">Case fit finder</p>
 <h1>Which case<br>fits this one?</h1>
-<p class="lede">Type a phone, tablet, watch, handheld, earbuds or laptop, or its model number (e.g. A3090 or SM-S921B). Get its case fit group code and every other model that takes the same case.</p>
-<form class="searchbar" role="search" id="f">
-<input type="search" id="q" value="" placeholder="e.g. iPhone 15, Galaxy A15, A3090, SM-S921B" aria-label="Search models, model numbers or codes" autocomplete="off" spellcheck="false">
-<select id="brand" aria-label="Brand"><option value="">All brands</option><option>Apple</option><option>Samsung</option><option>Google</option><option>Nintendo</option><option>Nokia</option></select>
+<p class="lede">Type a phone, tablet, watch, handheld, laptop or earbuds, or its model number (e.g. A2681 or SM-S921B). Get its case group code and every other model that takes the same case.</p>
+<form class="searchbar" role="search" onsubmit="return false">
+<input type="search" id="q" placeholder="e.g. iPhone 15, Galaxy A15, AirPods, A2681" aria-label="Search models, model numbers or codes" autocomplete="off" spellcheck="false" autofocus>
+<select id="brand" aria-label="Brand"><option value="">All brands</option></select>
 </form>
 <div class="devs" role="group" aria-label="Device type" id="devs">
 <label><input type="radio" name="dev" value="" checked><span>All</span></label>
@@ -235,106 +124,204 @@ table.ranges .code{font-size:15px}
 <label><input type="radio" name="dev" value="Tablet"><span>Tablets &amp; e-readers</span></label>
 <label><input type="radio" name="dev" value="Wearable"><span>Wearables</span></label>
 <label><input type="radio" name="dev" value="Handheld"><span>Handhelds</span></label>
-<label><input type="radio" name="dev" value="Earbuds"><span>Earbuds</span></label>
 <label><input type="radio" name="dev" value="Laptop"><span>Laptops</span></label>
+<label><input type="radio" name="dev" value="Earbuds"><span>Earbuds</span></label>
+<label><input type="radio" name="dev" value="Misc"><span>iPods</span></label>
 </div>
 </div>
 <aside class="panel anatomy" aria-label="How codes work">
 <p class="eyebrow" style="font-size:12px">Reading a label</p>
-<div class="parts"><b>APP</b><b>-1018</b><b>-W</b><span>Brand</span><span>Fit group</span><span>Case type</span></div>
+<div class="parts"><b>APP</b><b>-1030</b><b>-W</b><span>Brand</span><span>Case group</span><span>Case type</span></div>
 <p>Every model in a group takes the same case, so one label covers them all. Case: <b>S</b> Slim, <b>C</b> Clear, <b>R</b> Rugged, <b>W</b> Wallet, <b>F</b> Folio, <b>B</b> Bumper.</p>
 </aside>
 </div></header>
 
-<div class="tape"><div class="inner"><div><b>12,000</b><span>case groups</span></div><div><b>14,500</b><span>models</span></div><div><b>180</b><span>brands</span></div><div><b>1,400</b><span>shared by sellers</span></div></div></div>
+<div class="tape"><div class="inner" id="stats" aria-label="Catalogue size"></div></div>
 
 <main class="band"><div class="inner">
-<div class="resbar">
+<p id="loading" class="summary">Loading the catalogue…</p>
+<div id="brandnote" class="brandnote" hidden></div>
+<div class="resbar" id="resbar" hidden>
 <p id="summary" class="summary" role="status" aria-live="polite"></p>
+<div class="resctl">
+<label class="switch"><input type="checkbox" id="mnos" role="switch" checked><span class="track" aria-hidden="true"></span>Include model numbers</label>
 <label class="sortby">Fit notes<select id="tag"><option value="">Any</option></select></label>
+<label class="sortby">Sort by<select id="sort">
+<option value="">Best match</option>
+<option value="new">Newest release</option>
+<option value="old">Oldest release</option>
+<option value="models">Most models</option>
+<option value="code">Code (A–Z)</option>
+</select></label>
+</div>
 </div>
 <div id="results" class="results"></div>
+<button type="button" id="more" class="more" hidden>Show more</button>
 
-<section class="explain">
-<div class="card"><h2>Cases are stricter than glass</h2>
-<p>Two phones can share a screen protector and still need different cases. The iPhone 14 Pro, 15 and 16 take the same glass, but their cameras and buttons sit in different places, so each gets its own case group here.</p>
-<p>Every card shows the matching glass group on tempered.info, so you can sell the pair together.</p></div>
-<div class="card"><h2>Shared or single</h2>
-<p><span class="badge ok">✓ Shared</span> a case maker or seller lists these models together, so one case fits them all. Sources are linked on the result.</p>
-<p><span class="badge var">Single model</span> no seller lists this model with any other yet, so it has its own case group, even if a near twin looks the same.</p>
-<p>Know a case that fits two models? Use <b>Report a fit</b> on the result.</p></div>
+
+<section id="intro" hidden>
+<div class="explain">
 <div class="card"><h2>Number ranges</h2>
 <table class="ranges"><tbody>
+<tr><td class="code">0001+</td><td>iPods</td></tr>
 <tr><td class="code">1001+</td><td>Phones, including flip and feature phones</td></tr>
 <tr><td class="code">2001+</td><td>Tablets and e-readers</td></tr>
 <tr><td class="code">3001+</td><td>Wearables (bumpers by case size)</td></tr>
 <tr><td class="code">4001+</td><td>Handheld consoles</td></tr>
-<tr><td class="code">5001+</td><td>Laptops and Chromebooks</td></tr>
+<tr><td class="code">5001+</td><td>Laptops</td></tr>
 <tr><td class="code">6001+</td><td>Earbud charging cases</td></tr>
-</tbody></table></div>
-</section>
-
-<h2 style="margin-top:44px">New icon</h2>
-<p class="note" style="margin-bottom:16px">The back of a case with its camera cut-out in cyan-green, the same black slab and corner accent as the Tempered mark.</p>
-<div class="icons">
-<figure><div class="tile" style="width:96px;height:96px;background:#f4f2ec;border:2px solid var(--line)"><svg width="52" height="66" viewBox="0 0 40 52" style="color:#111"><use href="#mark"/></svg></div>App icon, light</figure>
-<figure><div class="tile" style="width:96px;height:96px;background:#111"><svg width="52" height="66" viewBox="0 0 40 52" style="color:#f4f2ec"><use href="#mark"/></svg></div>App icon, dark</figure>
-<figure><svg width="32" height="42" viewBox="0 0 40 52" style="color:var(--ink)"><use href="#mark"/></svg>Favicon</figure>
-<figure><svg width="16" height="21" viewBox="0 0 40 52" style="color:var(--ink)"><use href="#mark"/></svg>16 px</figure>
+</tbody></table>
+<p class="note">Within a brand, groups are numbered oldest first.</p></div>
+<div class="card"><h2>Shared or single</h2>
+<p><span class="badge ok">✓ Shared</span> a case maker or seller lists these models together, so one case fits them all. The listings are linked under Sources on the result.</p>
+<p><span class="badge var">Single model</span> no seller we've checked lists this model with another, so it has a case group of its own, even when a near twin looks the same.</p>
+<p>Know a case that fits two models? Use <b>Report a fit</b> on the result.</p></div>
+<div class="card"><h2>Cases are stricter than glass</h2>
+<p>Two phones can share a screen protector and still need different cases, because the camera, buttons and thickness change. Each result shows its screen protector group on <a href="https://tempered.info/">tempered.info</a>, so you can sell the pair together.</p></div>
 </div>
+<h2>Latest releases</h2>
+<div id="latest" class="results"></div>
+</section>
 </div></main>
 
 <footer class="band"><div class="inner">
-<p>Download the data: case groups (CSV) · models (CSV) · brands (CSV) · everything (JSON).</p>
-<p>Sister site to <a href="https://tempered.info/">tempered.info</a>, the screen protector fit guide. Fits are a guide, not a guarantee.</p>
+<p>Download the data: <a href="data/case-groups.csv">case groups (CSV)</a> · <a href="data/models.csv">models (CSV)</a> · <a href="data/brands.csv">brands (CSV)</a> · <a href="data/catalogue.json">everything (JSON)</a>. What changed in each update, and which labels to reprint: <a href="changes.html">Changes</a>.</p>
+<p>Sister site to <a href="https://tempered.info/">tempered.info</a>, the screen protector fit guide. Devices come from its catalogue, the open <a href="https://github.com/adelindanaila05/gsmarena-catalog-builder">GSMArena catalogue</a> and hand-researched lists. Fits are a guide, not a guarantee. Found a wrong fit or a missing model? <a href="https://github.com/WelFedTed/encased/issues">Open an issue</a>.</p>
+<p id="built"></p>
 </div></footer>
 
+<script src="assets/catalogue.js"></script>
 <script>
 {
 const $ = id => document.getElementById(id);
-const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const TAGS = {magsafe:'MagSafe magnets', camctl:'Camera Control cut-out', action:'Action button', spen:'S Pen slot', joycon:'Joy-Con attached', measure:'Measure first', cover:'Foldable: two-part case'};
+const PAGE = 40;
 const TICK = '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>';
-// Sample groups: [code, brand, dev, check, tags, glass group, note, models [name, release, size, body]]
-const G = [
- ['APP-1016','Apple','Phone','Shared',['magsafe'],'APP-1014','Most case makers list both. The iPhone 14 camera bump is a little taller, so very tight clear cases can rub.',[['iPhone 13','Sep 2021','6.1in','146.7 × 71.5 × 7.65 mm'],['iPhone 14','Sep 2022','6.1in','146.7 × 71.5 × 7.8 mm']]],
- ['APP-1017','Apple','Phone','Single',['magsafe'],'APP-1016','Shares glass with the iPhone 15 and 16, but the larger camera block needs its own case.',[['iPhone 14 Pro','Sep 2022','6.1in','147.5 × 71.5 × 7.85 mm']]],
- ['APP-1018','Apple','Phone','Single',['magsafe','action'],'APP-1016','Takes the same glass as the iPhone 14 Pro and 16. The cases do not swap: the 16 has a vertical camera and the Camera Control button.',[['iPhone 15','Sep 2023','6.1in','147.6 × 71.6 × 7.8 mm']]],
- ['APP-1020','Apple','Phone','Single',['magsafe','action','camctl'],'APP-1016','',[['iPhone 16','Sep 2024','6.1in','147.6 × 71.6 × 7.8 mm']]],
- ['APP-1022','Apple','Phone','Single',['magsafe','camctl','measure'],'APP-1020','Same height and width as the iPhone 16 Pro, but no seller lists them together yet.',[['iPhone 17','Sep 2025','6.3in','149.6 × 71.5 × 8 mm']]],
- ['GOO-1040','Google','Phone','Shared',[],'GOO-1033','Same body and camera bar. Case makers sell one case for both.',[['Pixel 9','Aug 2024','6.3in','152.8 × 72 × 8.5 mm'],['Pixel 9 Pro','Aug 2024','6.3in','152.8 × 72 × 8.5 mm']]],
- ['SAM-1450','Samsung','Phone','Shared',[],'SAM-1432','',[['Galaxy A15','Dec 2023','6.5in','160.1 × 76.8 × 8.4 mm'],['Galaxy A15 5G','Dec 2023','6.5in','160.1 × 76.8 × 8.4 mm']]],
- ['SAM-1462','Samsung','Phone','Single',[],'SAM-1433','Shares glass with the S25. The S25 is 0.4 mm thinner with a new camera ring, so cases are sold separately.',[['Galaxy S24','Jan 2024','6.2in','147 × 70.6 × 7.6 mm']]],
- ['NOK-1210','Nokia','Phone','Single',['measure'],'NOK-1180','Flip phone: wallet and pouch cases only.',[['Nokia 2660 Flip','Aug 2022','2.8in','108 × 55 × 18.9 mm']]],
- ['SAM-2070','Samsung','Tablet','Single',['spen'],'SAM-2052','',[['Galaxy Tab S9','Jul 2023','11.0in','254.3 × 165.8 × 5.9 mm']]],
- ['NIN-4030','Nintendo','Handheld','Single',['joycon'],'NIN-4024','',[['Nintendo Switch 2','Jun 2025','7.9in','272 × 116 × 13.9 mm']]],
- ['APP-3014','Apple','Wearable','Shared',[],'APP-3020','Bumper cases go by case size.',[['Apple Watch Series 10 46mm','Sep 2024','1.96in','46 × 39 × 9.7 mm'],['Apple Watch Series 11 46mm','Sep 2025','1.96in','46 × 39 × 9.7 mm']]],
- ['APP-5004','Apple','Laptop','Shared',[],'','Snap-on shells list both. Check the model number on the base: A2681 and A3113.',[['MacBook Air 13 (M2)','Jul 2022','13.6in','304.1 × 215 × 11.3 mm'],['MacBook Air 13 (M3)','Mar 2024','13.6in','304.1 × 215 × 11.3 mm']]],
- ['APP-6003','Apple','Earbuds','Shared',[],'','Charging case covers. The USB-C case has a lanyard loop and speaker holes that some covers leave open.',[['AirPods Pro (2nd gen, Lightning)','Sep 2022','','45.2 × 60.6 × 21.7 mm'],['AirPods Pro (2nd gen, USB-C)','Sep 2023','','45.2 × 60.6 × 21.7 mm']]],
- ['SAM-6005','Samsung','Earbuds','Shared',[],'','',[['Galaxy Buds2','Aug 2021','','50 × 50.2 × 27.8 mm'],['Galaxy Buds2 Pro','Aug 2022','','50 × 50.2 × 27.8 mm'],['Galaxy Buds FE','Oct 2023','','50 × 50.2 × 27.8 mm']]]
-];
-$('tag').insertAdjacentHTML('beforeend', Object.entries(TAGS).map(([k,l]) => `<option value="${k}">${esc(l)}</option>`).join(''));
-const norm = s => s.toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
-const mark = (t, ts) => ts.length ? esc(t).replace(new RegExp('(' + ts.map(x => x.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|') + ')','gi'), '<mark>$1</mark>') : esc(t);
-function card([id, brand, dev, check, tags, glass, note, ms], ts) {
-  const badge = check === 'Shared' ? `<span class="badge ok">${TICK}Shared</span>` : '<span class="badge var">Single model</span>';
-  return `<article class="card"><header><h3 class="code">${id}</h3>${badge}</header>
-<p class="meta">${brand} · ${dev}</p>${tags.length ? `<p class="tags">${tags.map(t => `<span class="badge warn">${esc(TAGS[t])}</span>`).join('')}</p>` : ''}
-<ul class="models">${ms.map(([n, r, s, b]) => `<li><span>${mark(n, ts)}<small class="size">${[s, b].filter(Boolean).join(' · ')}</small></span><small>${r}</small></li>`).join('')}</ul>
-${note ? `<p class="cnote">${esc(note)}</p>` : ''}${glass ? `<p class="glass">Screen protector: <a href="https://tempered.info/?q=${glass}"><b>${glass}</b> on tempered.info</a></p>` : ''}
-<p class="cnote"><a href="https://github.com/WelFedTed/encased/issues/new?template=fit-report.yml">Report a fit or a mistake</a></p>
-<div class="acts"><a href="#">Print labels</a><button type="button" data-copy="${id}">Copy code</button></div></article>`;
+const CHEV = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
+let CAT, NAMES, shownCount = PAGE, found = [], last = [];
+// The catalogue with every model number removed, searched when "Include model numbers" is off
+const namesOnly = cat => ({...cat, groups: cat.groups.map(g => ({...g, ccodes: (g.ccodes || []).map(() => [])}))});
+const useCodes = () => $('mnos').checked;
+
+// Sorts after search. Best match keeps the search order; dates use each group's newest or oldest model.
+const byId = (a, b) => a.id.localeCompare(b.id);
+const SORTS = {
+  new: (a, b) => b.latest.localeCompare(a.latest) || byId(a, b),
+  old: (a, b) => (a.earliest || '9999').localeCompare(b.earliest || '9999') || byId(a, b),
+  models: (a, b) => b.models.length - a.models.length || byId(a, b),
+  code: byId
+};
+
+const params = new URLSearchParams(location.search);
+$('q').value = params.get('q') || '';
+if (SORTS[params.get('sort')]) $('sort').value = params.get('sort');
+if (params.get('mno') === '0') $('mnos').checked = false;
+
+// The parts of a note that warn about the fit, and the rest (who sells what), as [warnings, evidence]
+const WARN = /\btest\b|\bmeasure|check (fit|front|the variant|model)|don't confuse|not the global|foldable|universal round|two screens|both screens|top screen|rest match|^sellers confirm|curved screen|^curved|mostly UV|UV glass|approximate|notch|punch hole|^buy |^caveat|\bdiffer(s|ent)?\b(?! sku)|glass does not swap|(does|do|should|will|would|did|can)(n't| not) (fit|swap|be used|cover|fully)|won't|not compatible|only compatible|not fit\b|not the same|(don't|do not|not to) (assume|swap|use)|can block|^not |not for\b|glass will not|their own|needs its own|smaller/i;
+function splitNote(note) {
+  const parts = note ? note.split(/\. (?=[A-Z0-9])/) : [];
+  const pick = f => parts.filter(f).join('. ');
+  return [pick(s => WARN.test(s)), pick(s => !WARN.test(s))];
 }
+
+function cardHtml(g, terms, q = '') {
+  const hits = q ? Encased.codeMatches(g, q) : [];
+  const mno = h => h.slice(0, 4).map(c => Encased.highlight(c, terms)).join(', ') + (h.length > 4 ? ` +${h.length - 4} more` : '');
+  const size = (sc, dm) => sc || dm ? `<small class="size">${Encased.esc([sc, dm && dm.replace(/ x /g, ' × ')].filter(Boolean).join(' · '))}</small>` : '';
+  const ms = g.models.map(([m, r, , sc, dm], i) => `<li><span>${Encased.highlight(m, terms)}${hits[i] && hits[i].length ? ` <small class="mno">Model no. ${mno(hits[i])}</small>` : ''}${size(sc, dm)}</span>${r && !r.startsWith('1900') ? `<small>${Encased.month(r)}</small>` : ''}</li>`).join('');
+  const tags = g.tags.length ? `<p class="tags">${g.tags.map(t => `<span class="badge warn">${Encased.esc((Encased.TAGS[t] || [t])[0])}</span>`).join('')}</p>` : '';
+  const report = `<p class="cnote rep"><a href="${Encased.reportUrl(g)}" target="_blank" rel="noopener">Report a fit or a mistake</a></p>`;
+  // Sources and what they say are folded away; fitting warnings in the note stay in view
+  const [warn, proof] = g.sources.length ? splitNote(g.note) : [g.note, ''];
+  const para = (s, cls = '') => s ? `<p class="cnote${cls}">${Encased.linkCodes(Encased.esc(s))}</p>` : '';
+  const links = g.sources.map(([n, u]) => /^https?:\/\//.test(u) ? `<a href="${Encased.esc(u)}" rel="nofollow noopener" target="_blank">${Encased.esc(n)}</a>` : Encased.esc(n)).join(', ');
+  const src = links ? `<details class="srcbox"><summary><span>Sources <span class="cnt">(${g.sources.length})</span></span>${CHEV}</summary>${para(proof)}<p class="cnote srcs">Sources: ${links}</p></details>` : '';
+  const note = para(warn) + src;
+  const badge = g.check === 'Shared' ? `<span class="badge ok">${TICK}Shared</span>` : '<span class="badge var">Single model</span>';
+  // Screen protector groups on tempered.info, one link per group
+  const gl = [...new Set(g.models.map(m => m[5]).filter(Boolean))];
+  const glass = gl.length ? `<p class="glass">Screen protector: ${gl.map(id => `<a href="${Encased.GLASS}?q=${id}" target="_blank" rel="noopener">${id}</a>`).join(', ')} on tempered.info</p>` : '';
+  return `<article class="card" id="${g.id}">
+<header><h3 class="code" style="margin:0">${g.id}</h3>${badge}</header>
+<p class="meta">${Encased.esc(g.brandName)} · ${Encased.DEVICE[g.dev] || g.dev}</p>${tags}
+<ul class="models">${ms}</ul>${note}${glass}${report}
+<div class="acts"><a href="labels.html#${g.id}">Print labels</a><button type="button" data-copy="${g.id}">Copy code</button></div>
+</article>`;
+}
+
 function run() {
-  const q = $('q').value, ts = norm(q).split(' ').filter(Boolean), dev = document.querySelector('input[name=dev]:checked').value, br = $('brand').value, tag = $('tag').value;
-  const r = G.filter(g => (!dev || g[2] === dev) && (!br || g[1] === br) && (!tag || g[4].includes(tag)) && ts.every(t => norm(g[0] + ' ' + g[1] + ' ' + g[7].map(m => m[0]).join(' ')).includes(t)));
-  $('summary').textContent = r.length ? `${r.length} case group${r.length > 1 ? 's' : ''}${q.trim() ? ` for “${q.trim()}”` : ''}` : 'No match in the sample. Try iPhone, Galaxy, Pixel, AirPods, MacBook or Switch.';
-  $('results').innerHTML = r.map(g => card(g, ts)).join('');
+  if (!CAT) return;
+  const q = $('q').value.trim(), dev = document.querySelector('input[name=dev]:checked').value, brand = $('brand').value;
+  const url = new URL(location.href);
+  q ? url.searchParams.set('q', q) : url.searchParams.delete('q');
+  $('sort').value ? url.searchParams.set('sort', $('sort').value) : url.searchParams.delete('sort');
+  useCodes() ? url.searchParams.delete('mno') : url.searchParams.set('mno', '0');
+  $('tag').value ? url.searchParams.set('tag', $('tag').value) : url.searchParams.delete('tag');
+  history.replaceState(null, '', url);
+  const bn = $('brandnote');
+  if (brand && CAT.brandNotes[brand]) { bn.hidden = false; bn.innerHTML = `<b>${Encased.esc(CAT.brandNames[brand])}</b>: ${Encased.esc(CAT.brandNotes[brand])}`; } else bn.hidden = true;
+  const searching = !!(q || dev || brand);
+  document.body.classList.toggle('searching', searching);
+  $('resbar').hidden = !searching;
+  if (!searching) {
+    $('intro').hidden = false; $('results').innerHTML = ''; $('summary').textContent = ''; $('more').hidden = true;
+    return;
+  }
+  $('intro').hidden = true;
+  const tag = $('tag').value;
+  const scored = Encased.search(useCodes() ? CAT : NAMES, q, {dev, brand, scores: true}).filter(([, g]) => !tag || g.tags.includes(tag));
+  found = scored.map(x => x[1]);
+  sortResults();
 }
-$('f').addEventListener('submit', e => e.preventDefault());
-['q','brand','devs','tag'].forEach(i => $(i).addEventListener(i === 'q' ? 'input' : 'change', run));
-document.addEventListener('click', e => { const c = e.target.closest('[data-copy]'); if (c) navigator.clipboard?.writeText(c.dataset.copy).then(() => { c.textContent = 'Copied'; setTimeout(() => c.textContent = 'Copy code', 1200); }).catch(() => {}); });
-run();
+function sortResults() {
+  const cmp = SORTS[$('sort').value];
+  last = cmp ? [...found].sort(cmp) : found;
+  shownCount = PAGE;
+  render();
+}
+function render() {
+  const q = $('q').value.trim(), terms = Encased.terms(q);
+  const n = last.length;
+  $('summary').textContent = n ? `${n.toLocaleString()} case group${n > 1 ? 's' : ''}${q ? ` for “${q}”` : ''}` : 'No match. Try fewer words, or just the model number (e.g. "S24" or "A55").';
+  $('results').innerHTML = last.slice(0, shownCount).map(g => cardHtml(g, terms, useCodes() ? q : '')).join('');
+  $('more').hidden = n <= shownCount;
+  $('more').textContent = `Show more (${(n - shownCount).toLocaleString()} left)`;
+}
+
+let t;
+$('q').addEventListener('input', () => { clearTimeout(t); t = setTimeout(run, 120); });
+$('brand').addEventListener('change', run);
+$('devs').addEventListener('change', run);
+$('mnos').addEventListener('change', run);
+$('tag').addEventListener('change', run);
+$('sort').addEventListener('change', () => {
+  const url = new URL(location.href);
+  $('sort').value ? url.searchParams.set('sort', $('sort').value) : url.searchParams.delete('sort');
+  history.replaceState(null, '', url);
+  sortResults();
+});
+$('more').addEventListener('click', () => { shownCount += PAGE; render(); });
+document.addEventListener('click', e => {
+  const c = e.target.closest('[data-copy]');
+  if (c) { navigator.clipboard?.writeText(c.dataset.copy).then(() => { c.textContent = 'Copied'; setTimeout(() => c.textContent = 'Copy code', 1200); }); return; }
+  const a = e.target.closest('a[data-code]');
+  if (a) { e.preventDefault(); $('q').value = a.dataset.code; document.querySelector('input[name=dev][value=""]').checked = true; $('brand').value = ''; run(); scrollTo({top: 0}); }
+});
+
+Encased.load().then(cat => {
+  CAT = cat; NAMES = namesOnly(cat);
+  $('loading').hidden = true;
+  const used = new Set(cat.groups.flatMap(g => g.tags));
+  $('tag').insertAdjacentHTML('beforeend', Object.entries(Encased.TAGS).filter(([k]) => used.has(k)).map(([k, [l]]) => `<option value="${k}">${Encased.esc(l.split(':')[0])}</option>`).join(''));
+  if (used.has(params.get('tag'))) $('tag').value = params.get('tag');
+  $('brand').insertAdjacentHTML('beforeend', cat.brandOrder.map(c => `<option value="${c}">${Encased.esc(cat.brandNames[c])}</option>`).join(''));
+  $('stats').innerHTML = [[cat.groups.length, 'case groups'], [cat.modelCount, 'models'], [cat.brandOrder.length, 'brands'], [cat.groups.filter(g => g.check === 'Shared').length, 'shared by sellers']]
+    .map(([n, l]) => `<div><b>${n.toLocaleString()}</b><span>${l}</span></div>`).join('');
+  const latest = [...cat.groups].sort((a, b) => b.latest.localeCompare(a.latest)).slice(0, 8);
+  $('latest').innerHTML = latest.map(g => cardHtml(g, [])).join('');
+  $('built').textContent = `Catalogue built ${cat.built}.`;
+  run();
+}).catch(() => { $('loading').textContent = "Couldn't load the catalogue. Reload the page to try again."; });
 }
 </script>
 </body>
