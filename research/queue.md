@@ -94,3 +94,9 @@ Still to do:
 - Flipkart search pages (https://www.flipkart.com/q/<phone>-back-cover) often name every model a case fits, robots.txt allows them, and they read well at one every 8 seconds. Good for finding a second seller on Indian pairs.
 - Weak with one seller: Realme 7 / Narzo 20 Pro, Realme 8 5G / 8s 5G, Realme 14x / C75, Oppo A16K / A16e, vivo T1 5G / Y75 5G, vivo V21e / Y73, Xperia 10 VII / VIII, Alcatel 1S / 3L (2021), OnePlus Nord N30 SE / Oppo A79.
 - Redmi 17C 4G has no size in the catalogue, so it can't be compared with the 14C and Poco C75.
+
+## Round 22: Flipkart search pages
+- Read 214 search pages for phones with a same-size twin, one every 10 seconds. None refused. The titles name every model a case fits, but no-name sellers copy each other, so a merge needs at least four sellers for every pair, plus sizes within 0.3 x 0.3 x 0.5 mm.
+- Watch for 4G and 5G names: titles for the Redmi 13C 5G, Redmi Note 11T 5G, Honor Play 40C and iQOO Z10R can look like the Redmi 13C, Redmi Note 11, Honor Play 40 and iQOO Z10. Those were dropped.
+- Weak with three sellers: Redmi 14C 5G / A4 5G / Poco M7 / Poco C75 5G, and vivo T1 5G / Y75 5G with Y55 5G / iQOO Z6.
+- About 1,700 phones have a same-size twin. The rest are being read in batches.

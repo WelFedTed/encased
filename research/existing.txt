@@ -305,7 +305,7 @@ OnePlus 10T | OnePlus Ace Pro
 Realme X2 | Realme XT
 Honor Magic7 Lite | Honor X9c
 Realme 11 Pro | Realme 11 Pro+
-WEAK Realme 11 Pro | Realme 11 Pro+ | Realme Narzo 60 Pro
+Realme 11 Pro | Realme 11 Pro+ | Realme Narzo 60 Pro
 Realme 12 Pro | Realme 12 Pro+
 Realme 9 Pro | OnePlus Nord CE 2 Lite 5G
 Realme 9 Pro | Realme 9 5G | Realme V25 | Realme Q5 | OnePlus Nord CE 2 Lite 5G
@@ -327,7 +327,6 @@ OnePlus Nord 3 | OnePlus Ace 2V
 OnePlus Nord CE4 | Oppo K12
 Realme 12 | Realme 12x
 Oppo A5 (2020) | Oppo A9 (2020)
-WEAK vivo Y11 (2019) | vivo Y12 | vivo Y15 | vivo Y17
 Honor X9a | Honor Magic5 Lite
 Honor X9b | Honor Magic6 Lite
 WEAK Realme 7 (Asia) | Realme Narzo 20 Pro
@@ -390,7 +389,7 @@ vivo Y16 | vivo Y02s
 vivo Y35 | vivo Y22 | vivo Y22s
 vivo Y91 | vivo Y93 | vivo Y95
 Honor X9 | Honor X9 5G | Honor X30 | Honor Magic4 Lite
-WEAK vivo iQOO Z7 Pro | vivo T2 Pro
+vivo iQOO Z7 Pro | vivo T2 Pro
 WEAK vivo iQOO Z7 | vivo iQOO Z7s
 WEAK Huawei Y6p | Honor 9A
 WEAK Honor V30 | Honor V30 Pro
@@ -463,7 +462,7 @@ Galaxy Watch4 40mm | Galaxy Watch5 40mm | Galaxy Watch FE 40mm
 Galaxy A22 | Galaxy M22 | Galaxy M32
 WEAK Galaxy M13 | Galaxy F13
 Galaxy M54 | Galaxy F54
-WEAK Galaxy A04e | Galaxy M04 | Galaxy F04
+Galaxy A04e | Galaxy M04 | Galaxy F04
 WEAK Galaxy A05 | Galaxy F05 | Galaxy M05
 WEAK Galaxy A06 | Galaxy A06 5G
 WEAK Galaxy M56 | Galaxy F56
@@ -782,7 +781,6 @@ Redmi 9 Prime | Poco M2 | Poco M2 Reloaded
 Realme 7i | Realme C17
 Realme C12 | Realme Narzo 20
 Realme C25 | Realme C25s
-WEAK Realme C12 | Realme Narzo 20 | Realme C25 | Realme C25s
 Realme C61 | Realme C63 | Realme Note 60x
 WEAK Realme C61 | Realme C63 | Realme Note 60x | Realme Note 60
 vivo Y1s | vivo Y90 | vivo Y91i | vivo Y91i (India)
@@ -790,9 +788,43 @@ WEAK Realme 14x | Realme C75
 WEAK Realme 7 | Realme Narzo 20 Pro
 WEAK Realme 8 5G | Realme 8s 5G
 WEAK Oppo A16K | Oppo A16e
-WEAK vivo T1 5G | vivo Y75 5G
+vivo T1 5G | vivo Y75 5G
 WEAK vivo V21e | vivo Y73
 WEAK Xperia 10 VII | Xperia 10 VIII
 WEAK Alcatel 1S (2021) | Alcatel 3L (2021)
-WEAK OnePlus Nord N30 SE | Oppo A79
 WEAK Redmi 17C 4G | Redmi 14C | Poco C75
+vivo Y200 Pro | vivo Y300 Plus
+vivo Y03 | vivo Y18e | vivo Y18 | vivo T3 Lite | vivo Y28s | vivo iQOO Z9 Lite
+vivo Y04 | vivo Y29s | vivo Y19 | vivo T4 Lite | vivo iQOO Z10 Lite
+vivo T5x | vivo Y51 Pro | vivo iQOO Z11x
+vivo T3 Pro | vivo iQOO Z9s Pro
+vivo Y17 | vivo Y15 | vivo Y12 | vivo U10 | vivo Y11 (2019)
+Oppo A6x | Oppo A6x 5G | Oppo K14x
+vivo T4x | vivo iQOO Z10x
+Realme C85 | Realme Narzo 90X
+Realme C12 | Realme Narzo 20 | Realme Narzo 30A | Realme C25 | Realme C25s
+Tecno Spark 7 | Tecno Spark 7T
+Oppo A98 | Oppo F23
+Infinix Hot 50i | Infinix Smart 9 | Infinix Smart 9 HD
+Galaxy M36 | Galaxy F36
+vivo Y200e | vivo T3
+Redmi Note 10 5G | Poco M3 Pro | Poco M3 Pro 5G | Redmi Note 10T 5G
+Infinix Hot 40i | Tecno Spark 20
+Tecno Camon 20 | Tecno Camon 20 Pro
+vivo V40 | vivo V40 Pro | vivo T3 Ultra
+Oppo A3 | Oppo A3x
+Oppo Reno2 F | Oppo Reno2 Z
+vivo Y20 | vivo Y20i | vivo Y11s | vivo Y20s | vivo Y12s | vivo Y20g
+Realme GT 5G | Realme X7 Max 5G
+vivo iQOO Z9s | vivo V40e
+Infinix Smart 8 HD | Tecno Spark 20C | Tecno Spark Go 2024
+Tecno Spark Go 2020 | Tecno Spark 6 Go
+vivo Y19s 4G | vivo Y29
+vivo Y11 | vivo Y05 | vivo Y21 | vivo T5 Lite
+Realme C75 | Realme C73 | Realme Narzo 80 Lite 5G | Realme P3 Lite
+vivo Y18i | vivo Y18t
+Moto E32 | Moto E22s
+Realme P4 Power | Realme Narzo Power
+OnePlus Nord N30 SE | Oppo A79 | Oppo A2
+WEAK vivo Y75 5G | vivo T1 5G | vivo Y55 5G | vivo iQOO Z6
+WEAK Redmi 14C 5G | Redmi A4 5G | Redmi A4 | Poco M7 | Poco C75 5G
