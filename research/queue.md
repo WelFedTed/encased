@@ -73,3 +73,11 @@ Still to do:
 - Seven searches (Cadorabo, Techsuit, Avizar, Nillkin, Imak) for a second maker on the Dux Ducis-only notes found almost nothing for vivo, Oppo, Honor and Realme pairs. Those phones are mostly sold where these makers don't list.
 - LG K52 / K62 / Q52 are already one group. Only Dux Ducis Skin Pro adds the K42, so that stays weak.
 - Poco F7 Pro / F7 Ultra stays weak: Avizar, Xundd and Bizon sell one case for both, but Nillkin sells them separately.
+
+## Round 19: shops in central Europe, the Netherlands and Scandinavia
+- Read the public sitemaps of about 25 more shops (486,000 listings). The most useful were telefontok.hu, mobilonline.sk, obalynamobil.cz and smartphonehoesjes.nl. handyhuellen.de is the same company as smartphonehoesjes.nl, so the two count as one seller.
+- Several Shopify shops returned "too many requests" when read ten at a time: casekaro.com, lux-case.co.uk, teknikproffset.se, mobilcovers.dk, 1001coques.fr and kapaver.com are partly read; mybat, case-mate, zagg, speck, tech21, thinborne, panzerglass, dbramante, geckocovers, procase, fintie and cellet not at all. Read them one at a time, with long pauses, and stop at the first refusal.
+- gsm-hoesjes.nl disallows crawling, so it was not read.
+- Left weak: Redmi Note 14 Pro / Pro+ and Note 15 Pro 5G / Poco M8 Pro (other makers sell them separately); Honor 9X / P Smart Z (fingerprint reader on the side against the back).
+- Honor X40 with X9a / Magic5 Lite: the Digitec Imak page timed out, so its model list still needs checking.
+- Catalogue gaps seen: Galaxy A07 5G, Redmi Note 17 Pro+, Oppo Reno13 FS.
