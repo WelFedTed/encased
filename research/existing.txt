@@ -268,7 +268,7 @@ Huawei P smart 2019 | Honor 10 Lite
 Huawei P30 lite | Huawei P30 lite New Edition
 Xperia XZ | Xperia XZs
 WEAK Huawei P Smart Z | Huawei Y9 Prime (2019) | Honor 9X
-WEAK Huawei P40 lite | Huawei nova 6 SE | Huawei nova 7i
+Huawei P40 lite | Huawei nova 6 SE | Huawei nova 7i
 WEAK Huawei P30 lite | Huawei nova 4e
 WEAK LG G8X ThinQ | LG V50S ThinQ 5G
 WEAK LG Q Stylus | LG Q Stylo 4
@@ -491,3 +491,30 @@ Galaxy A11 | Galaxy M11
 WEAK Galaxy A01 Core | Galaxy M01 Core
 WEAK Galaxy A22 5G | Galaxy F42 5G
 WEAK Galaxy A17 | Galaxy A17 4G | Galaxy M17
+Moto G4 | Moto G4 Plus
+Moto G6 Play | Moto E5
+WEAK Moto E5 Play | Moto E5 Cruise
+HTC Desire 530 | HTC Desire 630
+HTC Desire 10 Lifestyle | HTC Desire 825
+LG K10 (2018) | LG K11 Plus
+WEAK LG K10 (2018) | LG K11 Plus | LG K30
+WEAK LG Stylo 2 | LG Stylus 2 | LG Stylus 2 Plus
+Lenovo K6 | Lenovo K6 Power
+Honor 20 | Honor 20S | Huawei nova 5T
+Honor 20 lite | Honor 20i | Huawei Enjoy 9s
+WEAK Honor 20 lite | Huawei P Smart+ 2019
+Huawei P Smart Z | Huawei Y9 Prime (2019) | Huawei Enjoy 10 Plus
+Huawei P40 lite 5G | Huawei nova 7 SE
+vivo Y52 5G | vivo Y72 5G
+vivo V21 | vivo V21 5G
+Oppo A16s | Oppo A54s
+WEAK Oppo A16 | Oppo A16s | Oppo A54s
+Oppo A36 | Oppo A76 | Oppo A96 | Oppo K10 | Realme 9i
+Oppo Reno Ace | Realme X2 Pro
+OnePlus Nord CE4 Lite | Oppo K12x (China)
+Realme 5 | Realme 5i | Realme 6i | Realme C3 | Realme C3 (3 cameras)
+Realme 8 5G | Realme V13 5G | Realme Q3 5G | Realme Q3i 5G | Realme Narzo 30 5G
+Redmi 10C | Poco C40
+Redmi Note 11 Pro | Redmi Note 11 Pro 5G
+Redmi A3 | Redmi A3x
+WEAK Redmi A1 | Redmi A2

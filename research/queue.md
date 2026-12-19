@@ -38,12 +38,15 @@ Web search was capped at about 200 calls per turn and fetches at about 100 an ho
 
 - Switch vs Switch OLED: only no-name "compatible with both" listings. DS Lite vs DSi: shells sold separately. Recheck only with new sources.
 
-### Everything else
+### Everything else (first pass in round 13)
 
-- Huawei Mate / P series and Honor numbered 2015-2026.
-- Google Pixel 1-5, Pixel Tablet, Pixel Fold.
-- Sony Xperia 1 / 5 / 10 (II-VII), Asus Zenfone 6-11.
-- Older Motorola still unchecked: Moto X Force / Droid Turbo 2, Moto Maxx / DROID Turbo, Moto G4 / G4 Plus, E5 Play / E5 Cruise, G6 Play / E5, E6 Plus / E6s (2020), G9 (India) with G9 Play / E7 Plus.
-- Older LG / HTC / Sony: K30 / K10 (2018), Stylus 3 / Stylo 3 Plus, Stylo 2 / Stylus 2 / Stylus 2 Plus, G Stylo / G4 Stylus, HTC Desire 626 family, Desire 530 / 630, HTC 10 / 10 Lifestyle, One (M8) variants, Xperia Z3+ / Z3+ dual.
+Done in round 13: G4 / G4 Plus, G6 Play / E5, Desire 530 / 630, Desire 10 Lifestyle / 825, K10 (2018) / K11 Plus, and the Cadorabo twin titles found so far for Huawei, Honor, Lenovo, Oppo, Realme, vivo and Redmi.
+
+Still to do:
+
+- Huawei Mate / P series and Honor numbered 2015-2026. Google Pixel 1-5, Pixel Tablet, Pixel Fold. Sony Xperia 1 / 5 / 10 (II-VII), Asus Zenfone 6-11.
+- Motorola: X Force / Droid Turbo 2, Maxx / DROID Turbo, E6 Plus / E6s (2020; only a per-model listing so far), G9 (India) with G9 Play / E7 Plus.
+- LG Stylus 3 / Stylo 3 Plus, G Stylo / G4 Stylus, HTC Desire 626 family, One (M8) variants, Xperia Z3+ / Z3+ dual (cases say Z3+ / Z4 only).
 - OnePlus 6T / 6T McLaren, 7 Pro 5G / 7T Pro 5G McLaren.
 - Weak notes that a second maker would upgrade: see `research/existing.txt` lines starting `WEAK`.
+- Good sources: Cadorabo titles on Digitec, Galaxus, Elkjøp, Elgiganten, Gigantti, MediaMarkt CH and Prisma. eBay, CDW, Newegg, Walmart and Digitec pages refuse plain downloads, so those are read from search results.
