@@ -11,7 +11,8 @@ Every model starts in a case group of its own. Models are merged only by a "same
 a case maker or seller lists them together. A finding marked "weak" (one listing that disagrees with the rest)
 is shown as a note but doesn't merge anything. A "oneway" finding (the "cases" models' cases also fit the "also"
 models, but not the other way round, e.g. a bigger camera bump) never merges: the "also" models keep their own group
-and are also listed, as guests, in the "cases" models' group.
+and are also listed, as guests, in the "cases" models' group. A "both" finding adds an extra group listing its models,
+each of which keeps its own group (for cases that fit all of them, when other cases fit one only).
 """
 import json, os, re, sys, collections
 
@@ -50,6 +51,7 @@ def find(i):
     while parent[i] != i: parent[i] = parent[parent[i]]; i = parent[i]
     return i
 for f in fits:
+    if f['fit'] not in ('same', 'oneway', 'both'): sys.exit(f'fits.json: unknown fit {f["fit"]}')
     if f['fit'] == 'oneway' and set(f['cases'] + f['also']) != set(f['models']): sys.exit(f'fits.json: oneway {f["models"]} needs cases + also = models')
     missing = [m for m in f['models'] if m not in by]
     if missing: sys.exit(f'fits.json: no model called {missing}')
@@ -80,7 +82,7 @@ for ids in members.values():
     ms = [models[i] for i in ids]
     names = {m[1] for m in ms}
     # A one-way fit's note and sources go on the group of the models whose cases fit both (see guests below)
-    found = [f for f in fits if names & set(f['cases'] if f['fit'] == 'oneway' else f['models'])]
+    found = [f for f in fits if f['fit'] != 'both' and names & set(f['cases'] if f['fit'] == 'oneway' else f['models'])]
     note = '. '.join(dict.fromkeys(f['note'] for f in found if f.get('note')))
     srcs = [[s['name'], s['url']] for f in found for s in f['sources']]
     srcs = [list(x) for x in dict.fromkeys(map(tuple, srcs))]
@@ -90,6 +92,18 @@ for ids in members.values():
                        models=[m[1] for m in ms], released=[m[3] for m in ms], codes=[m[4] for m in ms],
                        screens=[m[5] for m in ms], dims=[m[6] for m in ms], glass=[('P-' + m[7] if m[7] and not m[7].startswith('P-') else m[7]) for m in ms],
                        sources=srcs, tags=tg))
+
+# A "both" fit adds a group of its own, listing models that each keep their own group too (e.g. cases with a plain
+# camera cutout fit the 12 mini and 13 mini, while cases with lens holes fit one only)
+for f in fits:
+    if f['fit'] != 'both': continue
+    home0 = {m: g for g in groups if not g.get('_both') for m in g['models']}
+    own = [home0[m] for m in f['models']]
+    rows = [(o, o['models'].index(m)) for m, o in zip(f['models'], own)]
+    groups.append(dict(brand=own[0]['brand'], brands=list(dict.fromkeys(b for o in own for b in o['brands'])), device=own[0]['device'],
+                       check='Shared', note=f.get('note', ''), _both=True,
+                       **{k2: [o[k2][i] for o, i in rows] for k2 in ('models', 'released', 'codes', 'screens', 'dims', 'glass')},
+                       sources=[[x['name'], x['url']] for x in f['sources']], tags=list(dict.fromkeys(t for o in own for t in o['tags']))))
 
 # Number oldest first within each brand and device type
 groups.sort(key=lambda g: (g['brand'], CATBASE[g['device']], min(r or '9999' for r in g['released']), g['models'][0]))
@@ -103,7 +117,12 @@ for g in groups:
     g['brand'] = brands[g['brand']][1]
 
 # One-way fits: the "also" models keep their own group and are listed as guests in the group whose cases also fit them
-home = {m: g for g in groups for m in g['models']}
+home = {m: g for g in groups if not g.get('_both') for m in g['models']}
+for g in groups:
+    if not g.pop('_both', None): continue
+    g['also'] = [[m, home[m]['id']] for m in g['models']]
+    for m in g['models']:
+        o = home[m]; o['note'] = '. '.join(filter(None, [f"Cases that fit both the {' and the '.join(g['models'])} are in {g['id']}", o['note']]))
 for f in fits:
     if f['fit'] != 'oneway': continue
     g = home[f['cases'][0]]
