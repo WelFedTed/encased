@@ -43,6 +43,11 @@ N = {m: g for g in real(new) for m in own(g)}
 
 changes = []
 for g in real(new):
+    if not own(g):  # an extra group of guests only ("both" fit): the same models in an old one means it is not new
+        prev = next((o for o in real(old) if not own(o) and set(o['models']) == set(g['models'])), None)
+        if prev and prev['id'] == g['id']: continue
+        if prev:
+            changes.append(dict(code=g['id'], kinds=['renumbered'], old=[prev['id']], models=g['models'], check=g['check'])); continue
     olds = list(dict.fromkeys(O[m]['id'] for m in own(g) if m in O))
     added = [m for m in own(g) if m not in O]
     kinds = []
