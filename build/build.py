@@ -9,7 +9,8 @@ Sources, in order:
 
 Every model starts in a case group of its own. Models are merged only by a "same" finding in build/fits.json:
 a case maker or seller lists them together. A finding marked "weak" (one listing that disagrees with the rest)
-is shown as a note but doesn't merge anything.
+is shown as a note but doesn't merge anything. A "oneway" finding (the "cases" models' cases also fit the "also"
+models, but not the other way round, e.g. a bigger camera bump) never merges: its note shows on the "also" cards only.
 """
 import json, os, re, sys, collections
 
@@ -48,6 +49,7 @@ def find(i):
     while parent[i] != i: parent[i] = parent[parent[i]]; i = parent[i]
     return i
 for f in fits:
+    if f['fit'] == 'oneway' and set(f['cases'] + f['also']) != set(f['models']): sys.exit(f'fits.json: oneway {f["models"]} needs cases + also = models')
     missing = [m for m in f['models'] if m not in by]
     if missing: sys.exit(f'fits.json: no model called {missing}')
     if f['fit'] == 'same' and not f.get('weak'):
@@ -76,7 +78,8 @@ for ids in members.values():
     ids.sort(key=lambda i: (models[i][3] or '9999', models[i][1]))
     ms = [models[i] for i in ids]
     names = {m[1] for m in ms}
-    found = [f for f in fits if names & set(f['models'])]
+    # A one-way fit (bigger model's cases also fit the smaller one) only notes the smaller model's card
+    found = [f for f in fits if names & set(f['also'] if f['fit'] == 'oneway' else f['models'])]
     note = '. '.join(dict.fromkeys(f['note'] for f in found if f.get('note')))
     srcs = [[s['name'], s['url']] for f in found for s in f['sources']]
     srcs = [list(x) for x in dict.fromkeys(map(tuple, srcs))]
