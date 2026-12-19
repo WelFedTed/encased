@@ -71,5 +71,5 @@ Still to do:
 - About 45 weak notes rest on one Dux Ducis line each. A second maker would upgrade them.
 - Razr 70+ is sold as the Razr+ 2026 in other regions (TechRadar), but no case listing names it yet.
 - Seven searches (Cadorabo, Techsuit, Avizar, Nillkin, Imak) for a second maker on the Dux Ducis-only notes found almost nothing for vivo, Oppo, Honor and Realme pairs. Those phones are mostly sold where these makers don't list.
-- Lead for the next round: LG K52 / K62, Cadorabo TPU Ultra Slim AIR names both (https://www.digitec.ch/en/s1/product/cadorabo-tpu-ultra-slim-air-cover-lg-k52-lg-k62-mobile-phone-covers-17978728), plus Dux Ducis Skin Pro for K42 / K52 / K62.
+- LG K52 / K62 / Q52 are already one group. Only Dux Ducis Skin Pro adds the K42, so that stays weak.
 - Poco F7 Pro / F7 Ultra stays weak: Avizar, Xundd and Bizon sell one case for both, but Nillkin sells them separately.
