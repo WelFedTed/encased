@@ -84,7 +84,7 @@ for ids in members.values():
     groups.append(dict(brand=ms[0][0], brands=list(dict.fromkeys(m[0] for m in ms)), device=ms[0][2],
                        check='Shared' if len(ms) > 1 else 'Single', note=note,
                        models=[m[1] for m in ms], released=[m[3] for m in ms], codes=[m[4] for m in ms],
-                       screens=[m[5] for m in ms], dims=[m[6] for m in ms], glass=[m[7] for m in ms],
+                       screens=[m[5] for m in ms], dims=[m[6] for m in ms], glass=[('P-' + m[7] if m[7] and not m[7].startswith('P-') else m[7]) for m in ms],
                        sources=srcs, tags=tg))
 
 # Number oldest first within each brand and device type
@@ -93,7 +93,8 @@ count = collections.Counter()
 for g in groups:
     k = (g['brand'], g['device'])
     count[k] += 1
-    g['id'] = f"{g['brand']}-{CATBASE[g['device']] + count[k]:04d}"
+    # C- marks a case group, so codes never clash with tempered.info's P- screen protector groups
+    g['id'] = f"C-{g['brand']}-{CATBASE[g['device']] + count[k]:04d}"
     if count[k] > 999: sys.exit(f'More than 999 {g["device"]} groups for {g["brand"]}')
     g['brand'] = brands[g['brand']][1]
     for k2 in ('codes', 'screens', 'dims', 'glass', 'sources', 'tags', 'note'):

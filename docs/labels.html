@@ -130,7 +130,7 @@ legend{float:left;width:100%;padding:0;margin-bottom:2px;font:700 12px var(--mon
 </dl></div></div>
 <div class="xrow"><label class="chk"><input type="checkbox" id="bc" checked>Barcode</label>
 <button type="button" class="info" aria-label="About the barcode" aria-expanded="false" aria-controls="tip-bc"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 11v6M12 7.5v.01"/></svg></button>
-<div class="tip" id="tip-bc" role="note">A Code 128 barcode along the bottom carrying the label code with its case letter, e.g. <span class="code">APP-1030-W</span>. Each case type scans as a different item, so your point-of-sale system can price them separately. Any USB or Bluetooth barcode scanner reads it. It needs a label about 39 mm wide or more.</div></div>
+<div class="tip" id="tip-bc" role="note">A Code 128 barcode along the bottom carrying the label code with its case letter, e.g. <span class="code">C-APP-1030-W</span>. Each case type scans as a different item, so your point-of-sale system can price them separately. Any USB or Bluetooth barcode scanner reads it. It needs a label about 39 mm wide or more.</div></div>
 <div class="xrow"><label class="chk"><input type="checkbox" id="qr">QR Code</label>
 <button type="button" class="info" aria-label="About the QR code" aria-expanded="false" aria-controls="tip-qr"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 11v6M12 7.5v.01"/></svg></button>
 <div class="tip" id="tip-qr" role="note">A small QR code in the top-right corner (below the case type on pack stickers). Scan it with a phone camera to open the group in the fit finder: every model the case fits, screen sizes and fit notes. It's 11.6 mm square, the smallest size phones read reliably, so labels too short to fit it leave it off.</div></div>
@@ -170,7 +170,7 @@ legend{float:left;width:100%;padding:0;margin-bottom:2px;font:700 12px var(--mon
 <span><i class="gk" aria-hidden="true">S</i>Other types: outlined badge</span>
 <span>Black on white, so they print on any thermal printer.</span>
 </div>
-<p class="hint">Tip: link straight to groups with <span class="code">labels.html#APP-1030,SAM-1740</span>. To reprint the labels an update changed, use the button on the <a href="changes.html">Changes</a> page.</p>
+<p class="hint">Tip: link straight to groups with <span class="code">labels.html#C-APP-1030,C-SAM-1740</span>. To reprint the labels an update changed, use the button on the <a href="changes.html">Changes</a> page.</p>
 </section>
 </div></div>
 
@@ -507,7 +507,7 @@ $('dl').addEventListener('click', () => {
     $('status').textContent = `Saved ${L.length.toLocaleString()} label${L.length === 1 ? '' : 's'}.`;
   } catch (e) { $('status').textContent = "Couldn't make the PDF."; }
 });
-// #APP-1013,SAM-1464 selects those groups; #changes=<id> selects every group that update needs a new label for
+// #C-APP-1013,C-SAM-1464 selects those groups (codes from before the C- prefix still work); #changes=<id> selects every group that update needs a new label for
 const REPRINT = new Set(['new', 'merged', 'split', 'models changed', 'renumbered', 'new code', 'models added']);
 async function selectFromHash() {
   let h;
@@ -529,7 +529,7 @@ async function selectFromHash() {
     } catch (err) { $('status').textContent = "Couldn't load the changelog."; }
     return;
   }
-  const ids = h.split(',').map(s => s.trim().toUpperCase()).filter(id => CAT.byId[id]);
+  const ids = h.split(',').map(s => s.trim().toUpperCase()).map(id => CAT.byId[id] ? id : 'C-' + id).filter(id => CAT.byId[id]);
   if (!ids.length) return;
   sel.clear(); ids.forEach(id => sel.add(id));
   $('onlySel').checked = true;

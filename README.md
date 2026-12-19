@@ -5,7 +5,7 @@
 **Site:** https://encased.info/
 
 - **Fit finder:** type a model or its model number (e.g. `A2681`, `SM-S921B`) and get its case group code plus every other model that takes the same case. Results show screen size and body dimensions, fit tags (MagSafe, Camera Control, S Pen slot…), seller sources, the matching screen protector group on tempered.info, and a **Report a fit** link that opens a pre-filled GitHub issue.
-- **Label maker:** print divider tabs and pack stickers as PDFs for thermal label printers or A4 sheets, with a QR code, a Code 128 barcode of the label code (e.g. `APP-1030-W`), the fit tags and an optional sell price.
+- **Label maker:** print divider tabs and pack stickers as PDFs for thermal label printers or A4 sheets, with a QR code, a Code 128 barcode of the label code (e.g. `C-APP-1030-W`), the fit tags and an optional sell price.
 - **Changes:** a changelog of every update to the case groups, with a button to print every label an update changed.
 - **Works offline:** once opened, the site and catalogue are cached.
 - **Data downloads:** case groups, models and brands as CSV or JSON in [`docs/data/`](docs/data).
@@ -14,8 +14,9 @@ The catalogue has 13,143 case groups covering 13,432 models from 157 brands: pho
 
 ## Codes
 
-`APP-1030-W` breaks down as:
+`C-APP-1030-W` breaks down as:
 
+- **`C`**: a case group. tempered.info's screen protector groups start with `P` (e.g. `P-APP-1013`), so codes from the two sites never clash.
 - **`APP`**: a 3-letter brand code (see [`brands.csv`](docs/data/brands.csv)), the same codes tempered.info uses.
 - **`1030`**: the case group number.
 - **`W`**: the case type, used on printed labels: `S` Slim, `C` Clear, `R` Rugged, `W` Wallet, `F` Folio, `B` Bumper.
@@ -30,7 +31,7 @@ The catalogue has 13,143 case groups covering 13,432 models from 157 brands: pho
 | 5001+ | Laptops |
 | 6001+ | Earbud charging cases |
 
-Within a brand and category, groups are numbered oldest first. Adding a missing older model can shift later numbers, so a rebuild can mean reprinting some labels. Group numbers are Encased's own: `APP-1030` here is not `APP-1030` on tempered.info.
+Within a brand and category, groups are numbered oldest first. Adding a missing older model can shift later numbers, so a rebuild can mean reprinting some labels. Group numbers are Encased's own: `C-APP-1030` here is not `P-APP-1030` on tempered.info. Codes printed before the `C-` prefix was added (19 Dec 2026) still work in the fit finder and label maker.
 
 ## When do models share a case?
 

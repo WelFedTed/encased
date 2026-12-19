@@ -33,6 +33,9 @@ def short(ref):
 old = at(a.base)
 new = at(a.head) if a.head else json.load(open(os.path.join(ROOT, 'data.json'), encoding='utf-8'))
 real = lambda d: d['groups']
+# Codes gained their C- prefix on 19 Dec 2026: older catalogues are read with it, so the prefix alone isn't a renumbering
+for g in old['groups']:
+    if not g['id'].startswith('C-'): g['id'] = 'C-' + g['id']
 O = {m: g for g in real(old) for m in g['models']}
 N = {m: g for g in real(new) for m in g['models']}
 

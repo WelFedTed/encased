@@ -11,8 +11,8 @@ body:
     id: group
     attributes:
       label: Case group code
-      description: The code from the fit finder, e.g. APP-1030.
-      placeholder: APP-1030
+      description: The code from the fit finder, e.g. C-APP-1030.
+      placeholder: C-APP-1030
     validations:
       required: true
   - type: textarea

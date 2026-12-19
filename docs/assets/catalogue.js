@@ -30,7 +30,7 @@ window.Encased = (() => {
   // Model numbers compare without spaces or punctuation, except commas (so iPhone1,2 is not iPhone12)
   const codeKey = s => String(s).toLowerCase().replace(/[^a-z0-9,]/g, '');
   const month = r => { const [y, m] = r.split('-'); return m ? `${MON[+m - 1]} ${y}` : y; };
-  const linkCodes = html => html.replace(/\b([A-Z]{3}-\d{4})\b/g, '<a href="./?q=$1" data-code="$1">$1</a>');
+  const linkCodes = html => html.replace(/\b(C-[A-Z]{3}-\d{4})\b/g, '<a href="./?q=$1" data-code="$1">$1</a>');
 
   function highlight(text, ts) {
     if (!ts.length) return esc(text);
@@ -120,7 +120,7 @@ window.Encased = (() => {
     if (ch === 3) return CODE_SCORE[3];
     const all = ts.every(t => g.hay.includes(t) || g.hayC.includes(t));
     if (!all && !g.hayC.includes(qc)) return CODE_SCORE[ch] || mixedScore(g, ws);
-    if (norm(g.id) === qn) return 1000;
+    if (norm(g.id) === qn || norm(g.id.slice(2)) === qn) return 1000;  // old codes, printed before the C- prefix, still find their group
     let best = 1;
     const starts = ts.map(t => new RegExp('(^| )' + t));
     g.mnorm.forEach((mn, i) => {
