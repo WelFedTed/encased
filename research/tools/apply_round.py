@@ -1,7 +1,7 @@
 import json, os, sys, importlib
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'rounds')); R=importlib.import_module(sys.argv[1]).R
-names=set(l.rstrip('\n') for l in open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'names.txt')))
-f=json.load(open('build/fits.json'))
+names=set(l.rstrip('\n') for l in open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'names.txt'), encoding='utf-8'))
+f=json.load(open('build/fits.json',encoding='utf-8'))
 keys={frozenset(e['models']):e for e in f}
 bad=[]; add=[]; up=0
 for ms,w,src,note in R:
@@ -19,4 +19,4 @@ for ms,w,src,note in R:
   if w: e['weak']=True
   e['sources']=src; e['note']=note; f.append(e); add.append(e)
 print('missing',bad); print('added',len(add),'strong',sum(1 for e in add if not e.get('weak')),'upgraded',up)
-open('build/fits.json','w').write('[\n'+',\n'.join(json.dumps(e,ensure_ascii=False) for e in f)+'\n]\n')
+open('build/fits.json','w',encoding='utf-8',newline='\n').write('[\n'+',\n'.join(json.dumps(e,ensure_ascii=False) for e in f)+'\n]\n')

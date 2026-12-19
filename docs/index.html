@@ -222,7 +222,7 @@ if (SORTS[params.get('sort')]) $('sort').value = params.get('sort');
 if (params.get('mno') === '0') $('mnos').checked = false;
 
 // The parts of a note that warn about the fit, and the rest (who sells what), as [warnings, evidence]
-const WARN = /\btest\b|cases also fit|these cases also fit|cases that fit both|plain camera cutout|\bmeasure|check (fit|front|the variant|model)|don't confuse|not the global|foldable|universal round|two screens|both screens|top screen|rest match|^sellers confirm|curved screen|^curved|mostly UV|UV glass|approximate|notch|punch hole|^buy |^caveat|\bdiffer(s|ent)?\b(?! sku)|glass does not swap|(does|do|should|will|would|did|can)(n't| not) (fit|swap|be used|cover|fully)|won't|not compatible|only compatible|not fit\b|not the same|(don't|do not|not to) (assume|swap|use)|can block|^not |not for\b|glass will not|their own|needs its own|smaller/i;
+const WARN = /\btest\b|cases also fit|these cases also fit|cases that fit (both|all of)|plain camera cutout|\bmeasure|check (fit|front|the variant|model)|don't confuse|not the global|foldable|universal round|two screens|both screens|top screen|rest match|^sellers confirm|curved screen|^curved|mostly UV|UV glass|approximate|notch|punch hole|^buy |^caveat|\bdiffer(s|ent)?\b(?! sku)|glass does not swap|(does|do|should|will|would|did|can)(n't| not) (fit|swap|be used|cover|fully)|won't|not compatible|only compatible|not fit\b|not the same|(don't|do not|not to) (assume|swap|use)|can block|^not |not for\b|glass will not|their own|needs its own|smaller/i;
 function splitNote(note) {
   const parts = note ? note.split(/\. (?=[A-Z0-9])/) : [];
   const pick = f => parts.filter(f).join('. ');

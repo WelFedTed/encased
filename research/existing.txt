@@ -76,7 +76,6 @@ Galaxy A16 | Galaxy A16 5G | Galaxy A17
 T-Mobile REVVL 6 Pro | T-Mobile REVVL 6x Pro
 WEAK Galaxy S24 | Galaxy S25
 iPad (5th gen) | iPad (6th gen)
-WEAK iPad (5th gen) | iPad (6th gen) | iPad Air | iPad Air 2 | iPad Pro 9.7
 iPad Air (3rd gen) | iPad Pro 10.5
 iPad 2 | iPad (3rd gen) | iPad (4th gen)
 iPad mini (1st gen) | iPad mini 2 | iPad mini 3
@@ -145,7 +144,6 @@ Pixel 10 | Pixel 10 Pro | Pixel 11 | Pixel 11 Pro
 Pixel 10 Pro XL | Pixel 11 Pro XL
 Moto G Stylus (2026) | Moto G Stylus 5G (2025)
 Moto G Play (2026) | Moto G (2026) | Moto G (2025)
-WEAK iPad Air (4th gen) | iPad Pro 11 (1st gen)
 MacBook Pro (14-inch, 2021) | MacBook Pro (14-inch, M6)
 WEAK iPhone 6 | iPhone 6s | iPhone 7 | iPhone 8 | iPhone SE (2nd gen) | iPhone SE (3rd gen)
 Galaxy Note20 Ultra | Galaxy Note20 Ultra 5G
@@ -164,8 +162,6 @@ Huawei Band 8 | Huawei Band 9
 Fitbit Alta | Fitbit Alta HR
 WEAK Fitbit Versa | Fitbit Versa Lite
 WEAK Garmin Forerunner 245 | Garmin Forerunner 245 Music
-WEAK iPad Air (4th gen) | iPad Air 11 (M2) | iPad Pro 11 (1st gen) | iPad Pro 11 (4th gen)
-WEAK iPad Air 13 (M2) | iPad Pro 12.9 (3rd gen)
 WEAK Galaxy Tab S7 | Galaxy Tab S9
 WEAK Apple Watch SE 3 44mm | Apple Watch Series 9 45mm
 ONEWAY iPhone 11 | iPhone XR
@@ -480,6 +476,13 @@ WEAK Galaxy M56 | Galaxy F56
 WEAK Galaxy M02 | Galaxy A02
 WEAK Galaxy Tab S11 | Galaxy Tab S9 | Galaxy Tab S10 FE | Galaxy Tab S9 FE | Galaxy Tab S10 Lite
 WEAK Galaxy Tab Active Pro | Galaxy Tab Active4 Pro
-WEAK iPad Pro 12.9 (4th gen) | iPad Air 13 (M2) | iPad Air 13 (M3) | iPad Air 13 (M4)
 WEAK Apple Watch Series 4 44mm | Apple Watch Series 5 44mm | Apple Watch Series 6 44mm | Apple Watch SE (1st gen) 44mm | Apple Watch SE (2nd gen) 44mm | Apple Watch SE 3 44mm | Apple Watch Series 7 45mm | Apple Watch Series 8 45mm | Apple Watch Series 9 45mm
 WEAK Apple Watch Series 4 40mm | Apple Watch Series 5 40mm | Apple Watch Series 6 40mm | Apple Watch SE (1st gen) 40mm | Apple Watch SE (2nd gen) 40mm | Apple Watch SE 3 40mm | Apple Watch Series 7 41mm | Apple Watch Series 8 41mm | Apple Watch Series 9 41mm
+Apple Watch Series 7 41mm | Apple Watch Series 8 41mm | Apple Watch Series 9 41mm
+WEAK iPhone 13 Pro | iPhone 14 Pro | iPhone 15 Pro
+WEAK Apple Watch Series 10 46mm | Apple Watch Series 12 46mm
+BOTH iPad Air | iPad Air 2 | iPad Pro 9.7 | iPad (5th gen) | iPad (6th gen)
+BOTH iPad Pro 10.5 | iPad Air (3rd gen) | iPad (7th gen) | iPad (8th gen) | iPad (9th gen)
+BOTH iPad mini (1st gen) | iPad mini 2 | iPad mini 3 | iPad mini 4 | iPad mini (5th gen)
+BOTH iPad Pro 11 (1st gen) | iPad Pro 11 (2nd gen) | iPad Pro 11 (3rd gen) | iPad Pro 11 (4th gen) | iPad Air (4th gen) | iPad Air (5th gen) | iPad Air 11 (M2) | iPad Air 11 (M3) | iPad Air 11 (M4)
+BOTH iPad Pro 12.9 (3rd gen) | iPad Pro 12.9 (4th gen) | iPad Pro 12.9 (5th gen) | iPad Pro 12.9 (6th gen) | iPad Air 13 (M2) | iPad Air 13 (M3) | iPad Air 13 (M4)

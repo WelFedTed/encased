@@ -10,7 +10,7 @@
 - **Works offline:** once opened, the site and catalogue are cached.
 - **Data downloads:** case groups, models and brands as CSV or JSON in [`docs/data/`](docs/data).
 
-The catalogue has 12,992 case groups covering 13,432 models from 157 brands: phones (including flip and feature phones), tablets, e-readers, wearables, handheld consoles, MacBooks and earbuds.
+The catalogue has 12,995 case groups covering 13,432 models from 157 brands: phones (including flip and feature phones), tablets, e-readers, wearables, handheld consoles, MacBooks and earbuds.
 
 ## Codes
 
@@ -43,7 +43,7 @@ Only when a case maker or seller lists them together. Every model starts in a ca
 
 - **`same`:** the models take one case. Their groups are merged.
 - **`oneway`:** one model's cases also fit another, but not the other way round (usually a bigger camera bump), e.g. `"cases": ["iPhone 11"], "also": ["iPhone XR"]`. The `also` models keep a group of their own and are also listed in the `cases` models' group, so they show up in two groups.
-- **`both`:** an extra group for cases that fit all the listed models, when other cases fit one only (e.g. the 12 mini and 13 mini: plain camera cutouts fit both, lens-hole cutouts don't). Each model keeps its own group too.
+- **`both`:** an extra group for cases that fit all the listed models, when other cases fit one only (e.g. the 12 mini and 13 mini: plain camera cutouts fit both, lens-hole cutouts don't; or multi-fit iPad folios). Each model keeps its own group too.
 - **`"weak": true`:** thin evidence, such as one listing that disagrees with the rest. Its note and sources are shown, but it doesn't merge groups.
 
 Research notes, the queue of models still to check and the helper scripts are in [`research/`](research/queue.md).

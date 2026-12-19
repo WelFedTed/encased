@@ -121,8 +121,9 @@ home = {m: g for g in groups if not g.get('_both') for m in g['models']}
 for g in groups:
     if not g.pop('_both', None): continue
     g['also'] = [[m, home[m]['id']] for m in g['models']]
-    for m in g['models']:
-        o = home[m]; o['note'] = '. '.join(filter(None, [f"Cases that fit both the {' and the '.join(g['models'])} are in {g['id']}", o['note']]))
+    which = f"both the {' and the '.join(g['models'])}" if len(g['models']) == 2 else f"all of the {', '.join(g['models'])}"
+    for o in {id(home[m]): home[m] for m in g['models']}.values():  # once per group, though it may hold several of them
+        o['note'] = '. '.join(filter(None, [f"Cases that fit {which} are in {g['id']}", o['note']]))
 for f in fits:
     if f['fit'] != 'oneway': continue
     g = home[f['cases'][0]]
