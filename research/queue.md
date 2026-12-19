@@ -57,3 +57,10 @@ Still to do:
 - Techsuit and Avizar (Digitec, Galaxus) name twin models in titles across many fitted lines: good second sources for Honor, Xiaomi and Oppo.
 - ESR sweep (Dec 2026): every product title in esrtech.com's sitemap read (2,627 products). Pairs it names on cases: iPhone 14/13, AirPods 5/4, AirPods Pro 2/1, iPad mini 6/7, iPad Air 5/4, Watch 11/10, all already grouped. It sells iPhone 17 Pro and 18 Pro cases separately. Its site has no older Galaxy, Huawei, Kindle or Pixel cases, and searches for those found no ESR listing naming two models.
 - iPhone 18 Pro / 18 Pro Max cases fit the 17 Pro / 17 Pro Max one way only (Macworld asked case makers).
+
+## Round 17: whole shop lists
+- Read the public product sitemaps of homescreen.pl, MyTrendyPhone (UK), Vopmart and Giztop (about 120,000 products) with `research/tools/shop_match.py`. Every same-size pair they name is now a group or a weak note, apart from those below.
+- Left weak on purpose: Zenfone 9 / 10 (Asus sells its own separately), Galaxy A13 5G / A04s (Samsung and OtterBox sell separately), Galaxy S24 / S25 and S24+ / S25+ (Samsung sells separately), Galaxy A26 with A17 / A18 (Tech-Protect also sells an A26-only case), Redmi K80 / Poco F7 Pro (one Nillkin line).
+- Skipped: Nothing Phone (3a) / (3a) Pro (different cameras), Galaxy A12 / M12 (0.8 mm thickness difference), iPhone 13 / 13 Pro.
+- Missing from the catalogue: Galaxy Buds4 and Buds4 Pro (many shared cases), Oppo Reno14 FS (shares cases with Reno14 F).
+- The matcher drops pairs whose sizes differ by more than 0.8 x 0.6 x 0.9 mm, so one-way fits are not covered by it.
