@@ -193,7 +193,7 @@ Nokia X10 | Nokia X20
 Nokia 2760 Flip | Nokia 2780 Flip
 WEAK Nokia C12 | Nokia C12 Pro
 WEAK T-Mobile REVVL 6 | T-Mobile REVVL 6x
-WEAK Galaxy A13 5G | Galaxy A04s
+Galaxy A13 5G | Galaxy A04s
 Galaxy A12 | Galaxy A12 Nacho
 WEAK Galaxy A02 | Galaxy A02s
 TCL 30E | TCL 30 SE | TCL 305
@@ -502,7 +502,7 @@ Huawei P40 lite 5G | Huawei nova 7 SE
 vivo Y52 5G | vivo Y72 5G
 vivo V21 | vivo V21 5G
 Oppo A16s | Oppo A54s
-WEAK Oppo A16 | Oppo A16s | Oppo A54s
+Oppo A16 | Oppo A16s | Oppo A54s
 Oppo A36 | Oppo A76 | Oppo A96 | Oppo K10 | Realme 9i
 Oppo Reno Ace | Realme X2 Pro
 OnePlus Nord CE4 Lite | Oppo K12x (China)
@@ -596,7 +596,7 @@ Honor 600 Lite | Honor X80i
 Moto G13 | Moto G23 | Moto G53
 WEAK OnePlus Nord N200 5G | Oppo A93 5G
 WEAK Realme C30 | Realme C33 | Realme Narzo 50i Prime
-WEAK Galaxy M13 | Galaxy M23
+Galaxy M13 | Galaxy M23
 WEAK vivo Y02 | vivo Y16
 WEAK vivo V20 SE | vivo Y70
 WEAK Poco C65 | Redmi 13C | Redmi 13C 5G
@@ -617,7 +617,7 @@ WEAK Pixel 10 Pro XL | Pixel 11 Pro XL | Pixel 9 Pro XL
 WEAK Oppo A5 | Oppo A5 4G | Oppo A5 5G
 Galaxy Z Fold7 | Galaxy Z Fold8 Ultra
 WEAK Galaxy S24+ | Galaxy S25+
-WEAK Galaxy A07 | Galaxy A08
+Galaxy A07 | Galaxy A08
 Honor 90 Lite | Honor X50i
 WEAK Realme C53 | Realme Narzo N53
 WEAK Huawei nova 11 Pro | Huawei nova 11 Ultra
@@ -751,13 +751,12 @@ Poco X3 | Poco X3 Pro
 WEAK Redmi Note 14 Pro 5G | Redmi Note 14 Pro+ 5G | Poco X7
 WEAK Poco M8 Pro | Redmi Note 15 Pro 5G
 WEAK Oppo A91 | Oppo Reno3 | Oppo F15
-WEAK Moto E15 | Moto G05 | Moto G15 | Moto G15 Power | Moto G17 | Moto G17 Power
-WEAK Redmi 12 | Redmi 12 5G
+Moto E15 | Moto G05 | Moto G15 | Moto G15 Power | Moto G17 | Moto G17 Power
 WEAK ZTE Blade A35 | ZTE Blade A55
 WEAK Nokia 3.4 | Nokia 5.4
-WEAK TCL 30 | TCL 30 5G | TCL 30+
+TCL 30 | TCL 30 5G | TCL 30+
 WEAK Redmi A1 | Redmi A1+ | Redmi A2
-WEAK Galaxy M55 | Galaxy F55 | Galaxy M55s
+Galaxy M55 | Galaxy F55 | Galaxy M55s
 Redmi K30 | Redmi K30 5G | Poco X2
 vivo Y15 | vivo Y17
 vivo Y11 (2019) | vivo Y12 | vivo U10
@@ -775,3 +774,25 @@ WEAK Galaxy F17 | Galaxy M17 | Galaxy A17 | Galaxy A18
 WEAK vivo V5 | vivo V5s
 WEAK vivo V9 | vivo V9 Youth
 WEAK Lenovo Idea Tab 11 | Moto Pad (2026)
+Galaxy F17 | Galaxy M17 | Galaxy A17
+Redmi 12 | Redmi 12 5G | Poco M6 Pro 5G
+Oppo F19 | Oppo F19s
+OnePlus Nord 6 | OnePlus Nord CE6
+Redmi 9 Prime | Poco M2 | Poco M2 Reloaded
+Realme 7i | Realme C17
+Realme C12 | Realme Narzo 20
+Realme C25 | Realme C25s
+WEAK Realme C12 | Realme Narzo 20 | Realme C25 | Realme C25s
+Realme C61 | Realme C63 | Realme Note 60x
+WEAK Realme C61 | Realme C63 | Realme Note 60x | Realme Note 60
+vivo Y1s | vivo Y90 | vivo Y91i | vivo Y91i (India)
+WEAK Realme 14x | Realme C75
+WEAK Realme 7 | Realme Narzo 20 Pro
+WEAK Realme 8 5G | Realme 8s 5G
+WEAK Oppo A16K | Oppo A16e
+WEAK vivo T1 5G | vivo Y75 5G
+WEAK vivo V21e | vivo Y73
+WEAK Xperia 10 VII | Xperia 10 VIII
+WEAK Alcatel 1S (2021) | Alcatel 3L (2021)
+WEAK OnePlus Nord N30 SE | Oppo A79
+WEAK Redmi 17C 4G | Redmi 14C | Poco C75

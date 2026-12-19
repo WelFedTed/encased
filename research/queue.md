@@ -80,7 +80,7 @@ Still to do:
 - gsm-hoesjes.nl disallows crawling, so it was not read.
 - Left weak: Redmi Note 14 Pro / Pro+ and Note 15 Pro 5G / Poco M8 Pro (other makers sell them separately); Honor 9X / P Smart Z (fingerprint reader on the side against the back).
 - Honor X40 with X9a / Magic5 Lite: the Digitec Imak page timed out, so its model list still needs checking.
-- Catalogue gaps seen: Galaxy A07 5G, Redmi Note 17 Pro+, Oppo Reno13 FS.
+- Catalogue gaps seen: Redmi Note 17 Pro+, Oppo Reno13 FS. (The Galaxy A07 5G is already there, as "Galaxy A07".)
 
 ## Round 20: Indian and US case shops
 - Read casekaro.com (25 of 30+ product files), kapaver.com, mybat.com, case-mate, speck, tech21, panzerglass, thinborne, cellet, procase, fintie and more of lux-case.co.uk, one request every 12 seconds. None refused.
@@ -88,3 +88,9 @@ Still to do:
 - Galaxy Z Fold7 / Fold8 Ultra is now merged: tech21, Dux Ducis and Bizon each sell one case for both, and the sizes are identical.
 - Still weak with one seller: TCL 50 XL / 60 XE NxtPaper (Walmart and Newegg also list one case but block reading), Galaxy F17 with M17 / A17 / A18, Galaxy M55s, vivo V5 / V5s, vivo V9 / V9 Youth, Lenovo Idea Tab 11 / Moto Pad (2026).
 - Useful next: Flipkart search and store pages name several models per case and can be read; the rest of casekaro; teknikproffset.se, mobilcovers.dk and 1001coques.fr.
+
+## Round 21: more Danish, Swedish, French and Indian listings
+- Finished mobilcovers.dk, 1001coques.fr, zagg, dbramante and geckocovers, and read 45 files each of casekaro.com and 38 of teknikproffset.se, one request every 12 seconds. None refused.
+- Flipkart search pages (https://www.flipkart.com/q/<phone>-back-cover) often name every model a case fits, robots.txt allows them, and they read well at one every 8 seconds. Good for finding a second seller on Indian pairs.
+- Weak with one seller: Realme 7 / Narzo 20 Pro, Realme 8 5G / 8s 5G, Realme 14x / C75, Oppo A16K / A16e, vivo T1 5G / Y75 5G, vivo V21e / Y73, Xperia 10 VII / VIII, Alcatel 1S / 3L (2021), OnePlus Nord N30 SE / Oppo A79.
+- Redmi 17C 4G has no size in the catalogue, so it can't be compared with the 14C and Poco C75.
