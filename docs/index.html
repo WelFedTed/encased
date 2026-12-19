@@ -67,6 +67,7 @@ main.band{padding-top:36px}
 .models small{font:500 13px var(--mono);color:var(--mute);white-space:nowrap}
 .models mark{background:var(--mark);color:inherit;border-radius:2px}
 .models small.mno{margin-left:6px;white-space:normal}
+.models small.guest{display:block;font-family:var(--sans);letter-spacing:0;margin-top:2px}
 .models .size{display:block;margin-top:1px;font-size:12px;font-weight:500;white-space:normal}
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0;padding:0 18px}
 .tags .badge{font-size:12px;padding:3px 9px}
@@ -221,7 +222,7 @@ if (SORTS[params.get('sort')]) $('sort').value = params.get('sort');
 if (params.get('mno') === '0') $('mnos').checked = false;
 
 // The parts of a note that warn about the fit, and the rest (who sells what), as [warnings, evidence]
-const WARN = /\btest\b|cases also fit|\bmeasure|check (fit|front|the variant|model)|don't confuse|not the global|foldable|universal round|two screens|both screens|top screen|rest match|^sellers confirm|curved screen|^curved|mostly UV|UV glass|approximate|notch|punch hole|^buy |^caveat|\bdiffer(s|ent)?\b(?! sku)|glass does not swap|(does|do|should|will|would|did|can)(n't| not) (fit|swap|be used|cover|fully)|won't|not compatible|only compatible|not fit\b|not the same|(don't|do not|not to) (assume|swap|use)|can block|^not |not for\b|glass will not|their own|needs its own|smaller/i;
+const WARN = /\btest\b|cases also fit|these cases also fit|\bmeasure|check (fit|front|the variant|model)|don't confuse|not the global|foldable|universal round|two screens|both screens|top screen|rest match|^sellers confirm|curved screen|^curved|mostly UV|UV glass|approximate|notch|punch hole|^buy |^caveat|\bdiffer(s|ent)?\b(?! sku)|glass does not swap|(does|do|should|will|would|did|can)(n't| not) (fit|swap|be used|cover|fully)|won't|not compatible|only compatible|not fit\b|not the same|(don't|do not|not to) (assume|swap|use)|can block|^not |not for\b|glass will not|their own|needs its own|smaller/i;
 function splitNote(note) {
   const parts = note ? note.split(/\. (?=[A-Z0-9])/) : [];
   const pick = f => parts.filter(f).join('. ');
@@ -232,7 +233,7 @@ function cardHtml(g, terms, q = '') {
   const hits = q ? Encased.codeMatches(g, q) : [];
   const mno = h => h.slice(0, 4).map(c => Encased.highlight(c, terms)).join(', ') + (h.length > 4 ? ` +${h.length - 4} more` : '');
   const size = (sc, dm) => sc || dm ? `<small class="size">${Encased.esc([sc, dm && dm.replace(/ x /g, ' × ')].filter(Boolean).join(' · '))}</small>` : '';
-  const ms = g.models.map(([m, r, , sc, dm], i) => `<li><span>${Encased.highlight(m, terms)}${hits[i] && hits[i].length ? ` <small class="mno">Model no. ${mno(hits[i])}</small>` : ''}${size(sc, dm)}</span>${r && !r.startsWith('1900') ? `<small>${Encased.month(r)}</small>` : ''}</li>`).join('');
+  const ms = g.models.map(([m, r, , sc, dm], i) => `<li><span>${Encased.highlight(m, terms)}${hits[i] && hits[i].length ? ` <small class="mno">Model no. ${mno(hits[i])}</small>` : ''}${size(sc, dm)}${g.also[m] ? `<small class="guest">Its own cases don't fit the others: see ${Encased.linkCodes(g.also[m])}</small>` : ''}</span>${r && !r.startsWith('1900') ? `<small>${Encased.month(r)}</small>` : ''}</li>`).join('');
   const tags = g.tags.length ? `<p class="tags">${g.tags.map(t => `<span class="badge warn">${Encased.esc((Encased.TAGS[t] || [t])[0])}</span>`).join('')}</p>` : '';
   const report = `<p class="cnote rep"><a href="${Encased.reportUrl(g)}" target="_blank" rel="noopener">Report a fit or a mistake</a></p>`;
   // Sources and what they say are folded away; fitting warnings in the note stay in view

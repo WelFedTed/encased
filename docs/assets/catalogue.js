@@ -46,8 +46,9 @@ window.Encased = (() => {
     for (const [c, n, note] of d.brands) { brandNames[c] = n; brandNotes[c] = note || ''; }
     let modelCount = 0;
     const used = new Set();
-    const groups = d.groups.map(([id, brands, dev, check, note, models, sources = [], tags = []]) => {
-      modelCount += models.length;
+    const groups = d.groups.map(([id, brands, dev, check, note, models, sources = [], tags = [], also = []]) => {
+      // also: one-way guests [[model, its own group]], counted once, in their own group
+      modelCount += models.length - also.length;
       brands.forEach(b => used.add(b));
       const brandName = brands.map(b => brandNames[b] || b).join(' + ');
       const hay = norm(id + ' ' + brandName + ' ' + models.map(m => m[0]).join(' '));
@@ -55,7 +56,7 @@ window.Encased = (() => {
       // Model numbers (e.g. A2221, SM-S938B/DS, iPhone12,1): compact full form and the part before / or (
       const codes = models.map(m => (m[2] || '').split(', ').filter(Boolean));
       const ccodes = codes.map(list => list.map(c => [codeKey(c), codeKey(c.split(/[\/(]/)[0])]));
-      return {id, brands, dev, check, note, models, sources, tags, brandName, hay, hayC: hay.replace(/ /g, ''), codes, ccodes,
+      return {id, brands, dev, check, note, models, sources, tags, also: Object.fromEntries(also), brandName, hay, hayC: hay.replace(/ /g, ''), codes, ccodes,
         mnorm: models.map(m => norm(m[0])), mcomp: models.map(m => compact(m[0])), earliest: dates[0] || '', latest: dates[dates.length - 1] || ''};
     });
     const brandOrder = d.brands.map(b => b[0]).filter(c => used.has(c))

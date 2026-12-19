@@ -36,24 +36,26 @@ real = lambda d: d['groups']
 # Codes gained their C- prefix on 19 Dec 2026: older catalogues are read with it, so the prefix alone isn't a renumbering
 for g in old['groups']:
     if not g['id'].startswith('C-'): g['id'] = 'C-' + g['id']
-O = {m: g for g in real(old) for m in g['models']}
-N = {m: g for g in real(new) for m in g['models']}
+# One-way guests (a model listed in a second group) are left out when matching models to their own group
+own = lambda g: [m for m in g['models'] if m not in {x for x, _ in g.get('also', [])}]
+O = {m: g for g in real(old) for m in own(g)}
+N = {m: g for g in real(new) for m in own(g)}
 
 changes = []
 for g in real(new):
-    olds = list(dict.fromkeys(O[m]['id'] for m in g['models'] if m in O))
-    added = [m for m in g['models'] if m not in O]
+    olds = list(dict.fromkeys(O[m]['id'] for m in own(g) if m in O))
+    added = [m for m in own(g) if m not in O]
     kinds = []
     if not olds:
         kinds.append('new')
     else:
-        prev = next(O[m] for m in g['models'] if m in O)  # the old group of this group's first known model
+        prev = next(O[m] for m in own(g) if m in O)  # the old group of this group's first known model
         same = len(olds) == 1 and set(prev['models']) == set(g['models'])
         if len(olds) > 1: kinds.append('merged')
         elif not same: kinds.append('split' if not added and len(g['models']) < len(prev['models']) else 'models changed')
         if olds != [g['id']]: kinds.append('renumbered' if same else 'new code' if g['id'] not in olds else None)
         kinds = [k for k in kinds if k]
-        checks = {O[m]['check'] for m in g['models'] if m in O}
+        checks = {O[m]['check'] for m in own(g) if m in O}
         if g['check'] == 'Shared' and checks != {'Shared'}: kinds.append('shared')
         if added: kinds.append('models added')
     if not kinds: continue

@@ -18,7 +18,8 @@ groups, brands = d['groups'], d['brands']
 
 # Compact form, trailing empty fields dropped:
 # brands [[code, name, notes]]
-# groups [[id, brand codes, device, check, note, models, sources, fit tags]]
+# groups [[id, brand codes, device, check, note, models, sources, fit tags, guests]]
+#   guests  [[model name, its own group]]: one-way fits, listed here and in a group of their own
 #   models  [[name, released, model numbers, screen size, body dimensions, tempered.info glass group]]
 #   sources [[name, url]]
 def trim(a):
@@ -35,7 +36,7 @@ site = dict(
     built=datetime.date.today().isoformat(),
     brands=brands,
     groups=[trim([g['id'], g['brands'], g['device'], g['check'], g.get('note', ''), [trim(list(m)) for m in rows(g)],
-                  g.get('sources', []), g.get('tags', [])]) for g in groups],
+                  g.get('sources', []), g.get('tags', []), g.get('also', [])]) for g in groups],
 )
 with open(os.path.join(OUT, 'catalogue.json'), 'w', encoding='utf-8', newline='\n') as f:
     json.dump(site, f, ensure_ascii=False, separators=(',', ':'))
@@ -54,4 +55,4 @@ write_csv('case-groups.csv', ['Group', 'Brand', 'Device', 'Fit', 'Fits models', 
 write_csv('models.csv', ['Model', 'Group', 'Brand', 'Device', 'Released', 'Model numbers', 'Screen', 'Body (mm)', 'Glass group (tempered.info)'],
           [[m, g['id'], g['brand'], g['device'], r, c, sc, dm.replace(' mm', ''), gl] for g in groups for m, r, c, sc, dm, gl in rows(g)])
 write_csv('brands.csv', ['Code', 'Brand', 'Notes'], brands)
-print(len(groups), 'groups,', sum(len(g['models']) for g in groups), 'models,', len(brands), 'brands ->', OUT)
+print(len(groups), 'groups,', sum(len(g['models']) - len(g.get('also', [])) for g in groups), 'models,', len(brands), 'brands ->', OUT)

@@ -42,7 +42,7 @@ Only when a case maker or seller lists them together. Every model starts in a ca
 ```
 
 - **`same`:** the models take one case. Their groups are merged.
-- **`oneway`:** one model's cases also fit another, but not the other way round (usually a bigger camera bump), e.g. `"cases": ["iPhone 11"], "also": ["iPhone XR"]`. The groups stay separate, and the note shows on the `also` model's card.
+- **`oneway`:** one model's cases also fit another, but not the other way round (usually a bigger camera bump), e.g. `"cases": ["iPhone 11"], "also": ["iPhone XR"]`. The `also` models keep a group of their own and are also listed in the `cases` models' group, so they show up in two groups.
 - **`"weak": true`:** thin evidence, such as one listing that disagrees with the rest. Its note and sources are shown, but it doesn't merge groups.
 
 Matching body sizes are never enough on their own: cameras, buttons and thickness change between near twins. Fixes are very welcome: use **Report a fit** on a result, or [open a fit report](https://github.com/WelFedTed/encased/issues/new?template=fit-report.yml).

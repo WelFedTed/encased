@@ -10,7 +10,8 @@ Sources, in order:
 Every model starts in a case group of its own. Models are merged only by a "same" finding in build/fits.json:
 a case maker or seller lists them together. A finding marked "weak" (one listing that disagrees with the rest)
 is shown as a note but doesn't merge anything. A "oneway" finding (the "cases" models' cases also fit the "also"
-models, but not the other way round, e.g. a bigger camera bump) never merges: its note shows on the "also" cards only.
+models, but not the other way round, e.g. a bigger camera bump) never merges: the "also" models keep their own group
+and are also listed, as guests, in the "cases" models' group.
 """
 import json, os, re, sys, collections
 
@@ -78,8 +79,8 @@ for ids in members.values():
     ids.sort(key=lambda i: (models[i][3] or '9999', models[i][1]))
     ms = [models[i] for i in ids]
     names = {m[1] for m in ms}
-    # A one-way fit (bigger model's cases also fit the smaller one) only notes the smaller model's card
-    found = [f for f in fits if names & set(f['also'] if f['fit'] == 'oneway' else f['models'])]
+    # A one-way fit's note and sources go on the group of the models whose cases fit both (see guests below)
+    found = [f for f in fits if names & set(f['cases'] if f['fit'] == 'oneway' else f['models'])]
     note = '. '.join(dict.fromkeys(f['note'] for f in found if f.get('note')))
     srcs = [[s['name'], s['url']] for f in found for s in f['sources']]
     srcs = [list(x) for x in dict.fromkeys(map(tuple, srcs))]
@@ -100,6 +101,19 @@ for g in groups:
     g['id'] = f"C-{g['brand']}-{CATBASE[g['device']] + count[k]:04d}"
     if count[k] > 999: sys.exit(f'More than 999 {g["device"]} groups for {g["brand"]}')
     g['brand'] = brands[g['brand']][1]
+
+# One-way fits: the "also" models keep their own group and are listed as guests in the group whose cases also fit them
+home = {m: g for g in groups for m in g['models']}
+for f in fits:
+    if f['fit'] != 'oneway': continue
+    g = home[f['cases'][0]]
+    for m in f['also']:
+        own = home[m]; i = own['models'].index(m)
+        for k2 in ('models', 'released', 'codes', 'screens', 'dims', 'glass'): g[k2].append(own[k2][i])
+        g.setdefault('also', []).append([m, own['id']])
+        own['note'] = '. '.join(filter(None, [f"{' and '.join(f['cases'])} cases also fit the {m}: see {g['id']}", own['note']]))
+    g['check'] = 'Shared'
+for g in groups:
     for k2 in ('codes', 'screens', 'dims', 'glass', 'sources', 'tags', 'note'):
         if not any(g[k2]) if isinstance(g[k2], list) else not g[k2]: del g[k2]
 groups.sort(key=lambda g: g['id'])
