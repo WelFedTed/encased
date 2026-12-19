@@ -172,9 +172,8 @@ Nothing Phone (2a) | Nothing Phone (2a) Plus
 OnePlus Nord CE 3 Lite | OnePlus Nord N30
 OnePlus 3 | OnePlus 3T
 WEAK OnePlus 10R | OnePlus Ace
-WEAK OnePlus 12R | OnePlus Ace 3
+OnePlus 12R | OnePlus Ace 3
 WEAK OnePlus 11R | OnePlus Ace 2
-WEAK OnePlus 13R | OnePlus Ace 5
 WEAK Asus Zenfone 9 | Asus Zenfone 10
 WEAK Asus Zenfone 7 | Asus Zenfone 7 Pro
 WEAK Motorola Edge+ 5G UW (2022) | Motorola Edge 30 Pro
@@ -347,7 +346,7 @@ WEAK Anbernic RG353V | Anbernic RG353VS
 WEAK Anbernic RG35XX | Anbernic RG35XX Plus
 WEAK Amazfit GTR 3 | Amazfit GTR 3 Pro
 nubia Red Magic 8 Pro | nubia Red Magic 8S Pro
-WEAK nubia Red Magic 9 Pro | nubia Red Magic 9S Pro
+nubia Red Magic 9 Pro | nubia Red Magic 9S Pro
 nubia Red Magic 10 Pro | nubia Red Magic 10S Pro
 nubia Red Magic 11 Pro | nubia RedMagic 11S Pro
 WEAK nubia Red Magic 6 | nubia Red Magic 6 Pro | nubia Red Magic 6s Pro
@@ -498,7 +497,7 @@ HTC Desire 530 | HTC Desire 630
 HTC Desire 10 Lifestyle | HTC Desire 825
 LG K10 (2018) | LG K11 Plus
 WEAK LG K10 (2018) | LG K11 Plus | LG K30
-WEAK LG Stylo 2 | LG Stylus 2 | LG Stylus 2 Plus
+WEAK LG Stylo 2 | LG Stylus 2
 Lenovo K6 | Lenovo K6 Power
 Honor 20 | Honor 20S | Huawei nova 5T
 Honor 20 lite | Honor 20i | Huawei Enjoy 9s
@@ -533,3 +532,10 @@ WEAK Moto X Force | Motorola Droid Turbo 2
 WEAK Huawei P smart 2021 | Huawei Y7a
 WEAK Huawei P smart Pro 2019 | Huawei Y9s
 WEAK OnePlus Nord N20 SE | OnePlus Nord N300 | Oppo A57 4G | Oppo A57s | Oppo A57e | Oppo A77 4G | Oppo A77s
+Motorola Edge (2021) | Motorola Edge 5G UW (2021)
+OnePlus 13R | OnePlus Ace 5 | OnePlus Ace 5 Pro
+Xiaomi Mi 11 Lite | Xiaomi Mi 11 Lite 5G
+WEAK Xiaomi Mi 11 Lite | Xiaomi Mi 11 Lite 5G | Xiaomi 11 Lite 5G NE
+WEAK LG G7 ThinQ | LG G7 One | LG G7 Fit
+WEAK Infinix Note 12 5G | Infinix Note 12 Pro 5G
+WEAK Realme C55 | Realme Narzo N55

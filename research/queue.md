@@ -51,3 +51,5 @@ Still to do:
 - OnePlus 6T / 6T McLaren, 7 Pro 5G / 7T Pro 5G McLaren.
 - Weak notes that a second maker would upgrade: see `research/existing.txt` lines starting `WEAK`.
 - Good sources: Cadorabo titles on Digitec, Galaxus, Elkjøp, Elgiganten, Gigantti, MediaMarkt CH and Prisma. eBay, CDW, Newegg, Walmart and Digitec pages refuse plain downloads, so those are read from search results.
+- Round 15 covered Infinix, Tecno, Red Magic, OnePlus R / Ace and Edge 2021. Not recorded, no listing confirmed: Tecno Camon 20 / 20 Pro, Moto G 5G / One 5G Ace, Nord 2 / Nord 2T, Realme C53 / Narzo N53 (marketplace sellers only). The OnePlus 8 5G UW (Verizon) has its buttons moved, so ordinary OnePlus 8 cases don't fit; a seller listing naming the T-Mobile and unlocked models together is still needed. Xperia 10 V cases don't fit the 10 VI.
+- Next searches (Nillkin, Dux Ducis): 11R / Ace 2, Poco X7 Pro / Redmi Turbo 4, Poco F7 Pro / Redmi K80, Poco F5 Pro / Redmi K60, Poco X4 GT / Redmi Note 11T Pro, Poco F4 GT / Redmi K50 Gaming, Redmi 12C / Poco C55, Honor X9b / Magic6 Lite, Reno5 / Find X3 Lite, Nord CE4 / Oppo K12.
