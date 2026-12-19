@@ -81,3 +81,10 @@ Still to do:
 - Left weak: Redmi Note 14 Pro / Pro+ and Note 15 Pro 5G / Poco M8 Pro (other makers sell them separately); Honor 9X / P Smart Z (fingerprint reader on the side against the back).
 - Honor X40 with X9a / Magic5 Lite: the Digitec Imak page timed out, so its model list still needs checking.
 - Catalogue gaps seen: Galaxy A07 5G, Redmi Note 17 Pro+, Oppo Reno13 FS.
+
+## Round 20: Indian and US case shops
+- Read casekaro.com (25 of 30+ product files), kapaver.com, mybat.com, case-mate, speck, tech21, panzerglass, thinborne, cellet, procase, fintie and more of lux-case.co.uk, one request every 12 seconds. None refused.
+- Casekaro and Hello Swanky share designs, so they count as one seller. Oppo A7 / A5s / A12 stays weak for that reason.
+- Galaxy Z Fold7 / Fold8 Ultra is now merged: tech21, Dux Ducis and Bizon each sell one case for both, and the sizes are identical.
+- Still weak with one seller: TCL 50 XL / 60 XE NxtPaper (Walmart and Newegg also list one case but block reading), Galaxy F17 with M17 / A17 / A18, Galaxy M55s, vivo V5 / V5s, vivo V9 / V9 Youth, Lenovo Idea Tab 11 / Moto Pad (2026).
+- Useful next: Flipkart search and store pages name several models per case and can be read; the rest of casekaro; teknikproffset.se, mobilcovers.dk and 1001coques.fr.
