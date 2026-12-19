@@ -64,3 +64,9 @@ Still to do:
 - Skipped: Nothing Phone (3a) / (3a) Pro (different cameras), Galaxy A12 / M12 (0.8 mm thickness difference), iPhone 13 / 13 Pro.
 - Missing from the catalogue: Galaxy Buds4 and Buds4 Pro (many shared cases), Oppo Reno14 FS (shares cases with Reno14 F).
 - The matcher drops pairs whose sizes differ by more than 0.8 x 0.6 x 0.9 mm, so one-way fits are not covered by it.
+
+## Round 18: case makers and two more shops
+- Read the public product sitemaps of Spigen, Ringke, OtterBox, UAG, Poetic, Supcase, i-Blason, TUDIA, Incipio, Nillkin, Dux Ducis, Puro, Hurtel and GSMpunt, pooled with round 17 (about 267,000 listings). b2b.hurtel.com disallows crawling, so it was not read.
+- Left weak because major makers sell the models separately: Pixel 9 with 10 and 11, Galaxy Z Fold7 / Fold8 Ultra, Galaxy A26 with A16 / A17 / A18.
+- About 45 weak notes rest on one Dux Ducis line each. A second maker would upgrade them.
+- Razr 70+ is sold as the Razr+ 2026 in other regions (TechRadar), but no case listing names it yet.
