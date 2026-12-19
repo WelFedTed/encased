@@ -518,3 +518,18 @@ Redmi 10C | Poco C40
 Redmi Note 11 Pro | Redmi Note 11 Pro 5G
 Redmi A3 | Redmi A3x
 WEAK Redmi A1 | Redmi A2
+Redmi 9C | Redmi 10A
+Redmi Note 10 Pro | Redmi Note 10 Pro Max
+Honor 9S | Huawei Y5p
+Huawei nova 5 | Huawei nova 5 Pro
+Huawei P20 lite (2019) | Huawei nova 5i
+Huawei P40 Pro | Huawei P40 Pro+
+LG K52 | LG K62 | LG Q52
+Realme 8i | Realme Narzo 50
+Realme C30 | Realme Narzo 50i Prime
+Oppo Reno10 | Oppo Reno10 Pro
+Moto Z3 | Moto Z3 Play
+WEAK Moto X Force | Motorola Droid Turbo 2
+WEAK Huawei P smart 2021 | Huawei Y7a
+WEAK Huawei P smart Pro 2019 | Huawei Y9s
+WEAK OnePlus Nord N20 SE | OnePlus Nord N300 | Oppo A57 4G | Oppo A57s | Oppo A57e | Oppo A77 4G | Oppo A77s

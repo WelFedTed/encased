@@ -44,8 +44,9 @@ Done in round 13: G4 / G4 Plus, G6 Play / E5, Desire 530 / 630, Desire 10 Lifest
 
 Still to do:
 
-- Huawei Mate / P series and Honor numbered 2015-2026. Google Pixel 1-5, Pixel Tablet, Pixel Fold. Sony Xperia 1 / 5 / 10 (II-VII), Asus Zenfone 6-11.
-- Motorola: X Force / Droid Turbo 2, Maxx / DROID Turbo, E6 Plus / E6s (2020; only a per-model listing so far), G9 (India) with G9 Play / E7 Plus.
+- Round 14 swept the same-size pairs from 2018 on for Huawei, LG, Motorola, OnePlus, Oppo, Realme and Redmi where a seller names both. Pixel 9 / 10 checked and kept apart: the camera bar differs.
+- Huawei Mate series and Honor numbered 2015-2026. Google Pixel 1-5, Pixel Tablet, Pixel Fold. Sony Xperia 1 / 5 / 10 (II-VII), Asus Zenfone 6-11.
+- Motorola: Maxx / DROID Turbo, E6 Plus / E6s (2020; only a per-model listing so far), G9 (India) with G9 Play / E7 Plus.
 - LG Stylus 3 / Stylo 3 Plus, G Stylo / G4 Stylus, HTC Desire 626 family, One (M8) variants, Xperia Z3+ / Z3+ dual (cases say Z3+ / Z4 only).
 - OnePlus 6T / 6T McLaren, 7 Pro 5G / 7T Pro 5G McLaren.
 - Weak notes that a second maker would upgrade: see `research/existing.txt` lines starting `WEAK`.
