@@ -24,18 +24,15 @@ Web search was capped at about 200 calls per turn and fetches at about 100 an ho
 
 ## Queue
 
-### Next up (Apple; the cloud sweep ran out of searches)
+### Apple (swept in round 11)
 
-- iPhone one-way and shared fits not yet recorded: 14 Pro / 15 Pro, 14 Pro Max / 15 Pro Max, 15 Pro / 16 Pro, 15 / 16 / 16 Plus, 16 / 17, 17 Air, iPhone 5c, 13 vs 14 direction (the agood guide says 13 cases fit the 14 but not the reverse; OtterBox sells one 13/14/15 case).
-- iPad: Air 13 (M2-M4) as one-way guests of iPad Pro 12.9 (4th gen)? (only ZUGU so far, weak), iPad 10th gen vs Air, iPad mini (A20 Pro) vs mini 6/A17 Pro.
-- Apple Watch: Series 10 vs 11, Ultra generations. 40/41 and 44/45 stay weak unless a hard case lists both sizes.
-- AirPods 3 vs 4, MacBook Pro 14 M1 Pro vs later.
+- Nothing solid found for: 14 to 17 Pro / Pro Max across generations, 15 / 16 Plus, 16 / 17, AirPods 3 vs 4 (ESR says no), iPad mini (A20 Pro) vs A17 Pro. Recheck only with new sources.
 
-### Samsung (left from round 10)
+### Samsung (swept in round 12)
 
-- Galaxy S6-S10, Note 3-9, A 2014-2018, S22 5G / S23, S24 / S25 (weak, could upgrade), S24 FE / S25 FE, Z Fold / Fold 5G.
-- Watch6 / Watch7: Spigen uses a dropdown; user reports say 4/5/6 cases fit the 7 poorly. No group yet.
-- Watch Ultra 47mm vs Ultra 2: separate cases (only bands shared). No group.
+- Unbranded listings only, not recorded: A32 5G / M32 5G (Walmart), M23 / F23 (Walmart), M06 / F06 5G (RUNICHA, Flipkart).
+- Nothing found for: J7 Pro / J7 (2017), J2 Prime / Grand Prime Plus, J6 / On6, M14 / F14, M36 / F36, S22 / S23, S24 FE / S25 FE, Flip7 / Flip8, Watch6 / Watch7.
+- Cadorabo (Digitec, Galaxus) names twin models in its titles across several fitted lines, so it is a good second source. Its belt-clip, outdoor, shoulder-bag and necklace products don't count, and check the sizes: it also names the Nokia 3 and 3.1 together, which differ by 3 mm.
 
 ### Nintendo (round 10 found nothing to merge)
 

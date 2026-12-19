@@ -1,0 +1,20 @@
+def S(n,u): return {"name":n,"url":u}
+D="https://www.digitec.ch/en/s1/product/"
+R=[
+(["Galaxy A60","Galaxy M40"],0,[S("Digitec (Cadorabo Candy)",D+"cadorabo-tpu-candy-cover-samsung-galaxy-a60-samsung-galaxy-m40-mobile-phone-covers-17982550"),S("Digitec (Cadorabo Liquid Silicone)",D+"cadorabo-tpu-liquid-silicone-case-cover-samsung-galaxy-a60-samsung-galaxy-m40-mobile-phone-covers-17982465"),S("Digitec (SBS)",D+"sbs-cover-samsung-galaxy-a60-mobile-phone-covers-46167014")],"Cadorabo and SBS each sell one case for the A60 and M40"),
+(["Galaxy A11","Galaxy M11"],0,[S("Digitec (Cadorabo TPU Fluid)",D+"cadorabo-case-for-samsung-galaxy-a11-m11-in-tpu-fluid-lm162-style-samsung-galaxy-a11-samsung-galaxy--23579817"),S("Digitec (Cadorabo Hybrid Matt)",D+"cadorabo-hybrid-matt-cover-samsung-galaxy-m11-samsung-galaxy-a11-mobile-phone-covers-17985831")],"Several Cadorabo cases name both the A11 and M11"),
+(["Galaxy S5","Galaxy S5 Neo"],0,[S("Digitec (Cadorabo Book)",D+"cadorabo-case-for-samsung-galaxy-s5-s5-neo-book-cover-samsung-galaxy-s5-samsung-galaxy-s5-neo-mobile-49091523"),S("Galaxus (Cadorabo TPU Frosted)","https://www.galaxus.de/en/s1/product/cadorabo-tpu-frosted-cover-galaxy-s5-s5-neo-mobile-phone-covers-17976455"),S("Digitec (Mobilize Jelly Shell)",None)],"Cadorabo and Mobilize each sell one case for the S5 and S5 Neo"),
+(["I9300 Galaxy S III","I9300I Galaxy S3 Neo"],0,[S("Digitec (Cadorabo Book)",D+"cadorabo-case-for-samsung-galaxy-s3-s3-neo-book-cover-galaxy-s3-mobile-phone-covers-54215159"),S("Digitec (Cadorabo Flip)",D+"cadorabo-flip-with-card-pocket-cover-samsung-galaxy-s3-samsung-galaxy-s3-neo-mobile-phone-covers-17960852")],"Several Cadorabo cases name both the S3 and S3 Neo"),
+(["Galaxy Z Flip","Galaxy Z Flip 5G"],0,[S("homescreen.pl (Samsung Clear Cover)","https://homescreen.pl/en/samsung-galaxy-z-flip-ef-qf707ct-transparent-clear-cover.html"),S("Nakedcellphone (Newegg)",None),S("SamMobile case guide","https://www.sammobile.com/samsung/galaxy-z-flip/best-cases/")],"Samsung's Clear Cover and Nakedcellphone's case are each listed for the Z Flip and Z Flip 5G"),
+(["Galaxy A70","Galaxy A70s"],0,[S("Galaxus (Cadorabo Matt Metallic)","https://www.galaxus.ch/de/s1/product/cadorabo-tpu-matt-metallic-cover-galaxy-a70-galaxy-a70s-smartphone-huelle-17984805"),S("Galaxus (Cadorabo Book Luxury)","https://www.galaxus.de/de/s1/product/cadorabo-book-luxury-cover-cubot-p20-smartphone-huelle-17959944")],"Several Cadorabo cases name both the A70 and A70s"),
+(["Galaxy A10s","Galaxy M01s"],0,[S("Digitec (Cadorabo Liquid Silicone)",D+"cadorabo-tpu-liquid-silicone-case-cover-samsung-galaxy-a10s-mobile-phone-covers-17978105"),S("Galaxus (Cadorabo X-Wallet)","https://www.galaxus.it/en/s1/product/cadorabo-x-wallet-faux-leather-suit-cover-samsung-galaxy-m40s-mobile-phone-covers-21504414")],"Several Cadorabo cases name both the A10s and M01s"),
+(["Galaxy A22","Galaxy M22","Galaxy M32"],0,[S("Galaxus (Zanaé wallet)","https://www.galaxus.de/en/s1/product/zanae-portemonnaie-etui-galaxy-m22m32a22-samsung-galaxy-a22-samsung-galaxy-m22-samsung-galaxy-m32-mo-60679383"),S("Cadorabo (Galaxus)",None)],"Cadorabo and Zanaé each sell one case for the 4G A22, M22 and M32"),
+(["Galaxy A01 Core","Galaxy M01 Core"],1,[S("Lux-Case (Bofink Combat)","https://lux-case.co.uk/products/bofink-combat-samsung-galaxy-m01-core-a01-core-case-green")],"Only one small brand names both"),
+(["Galaxy A22 5G","Galaxy F42 5G"],1,[S("Newegg (Samsung Soft Clear Cover)","https://www.newegg.com/p/0S9-001M-03H29")],"One listing of Samsung's clear cover names both; other makers name only the A22 5G"),
+(["Galaxy A17","Galaxy A17 4G","Galaxy M17"],1,[S("PanzerGlass (CARE X-Ray)","https://panzerglass.com/products/care-by-panzerglass%c2%ae-x-ray-case-samsung-galaxy-m17-5g-a17-4g-a17-5g")],"Only PanzerGlass adds the M17 to its A17 case"),
+]
+# None = keep the link already recorded for that source in fits.json
+import json,io
+_old={s['name']:s['url'] for e in json.load(open('build/fits.json',encoding='utf-8')) if 'Galaxy' in str(e['models']) for s in e['sources']}
+for r in R:
+  for s in r[2]: s['url']=s['url'] or _old[s['name']]

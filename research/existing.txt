@@ -150,7 +150,7 @@ Galaxy Note20 Ultra | Galaxy Note20 Ultra 5G
 Galaxy Note20 | Galaxy Note20 5G
 Galaxy Note7 | Galaxy Note FE
 WEAK Galaxy S5 mini | Galaxy S5 mini Duos
-WEAK I9300 Galaxy S III | I9300I Galaxy S3 Neo
+I9300 Galaxy S III | I9300I Galaxy S3 Neo
 WEAK Galaxy S5 | Galaxy S5 Neo | Galaxy S5 Plus
 WEAK I8190 Galaxy S III mini | I8200 Galaxy S III mini VE
 Galaxy Watch 46mm | Gear S3 frontier | Gear S3 classic
@@ -441,10 +441,10 @@ WEAK OnePlus 7 Pro | OnePlus 7T Pro
 WEAK OnePlus 8T | OnePlus 9R
 Galaxy Tab A 9.7 | Galaxy Tab A 9.7 & S Pen
 WEAK Galaxy Tab A 8.0 (2015) | Galaxy Tab A 8.0 & S Pen (2015)
-WEAK Galaxy Z Flip | Galaxy Z Flip 5G
-WEAK Galaxy A70 | Galaxy A70s
+Galaxy Z Flip | Galaxy Z Flip 5G
+Galaxy A70 | Galaxy A70s
 WEAK Galaxy A10 | Galaxy M10
-WEAK Galaxy A10s | Galaxy M01s
+Galaxy A10s | Galaxy M01s
 WEAK Galaxy Z Flip3 5G | Galaxy Z Flip4
 Redmi Note 7 | Redmi Note 7 Pro | Redmi Note 7S
 Redmi Note 4 | Redmi Note 4X
@@ -466,7 +466,7 @@ Galaxy XCover6 Pro | Galaxy XCover7 Pro
 Galaxy XCover 4 | Galaxy XCover 4s
 Galaxy M21 | Galaxy M30s
 Galaxy Watch4 40mm | Galaxy Watch5 40mm | Galaxy Watch FE 40mm
-WEAK Galaxy A22 | Galaxy M22 | Galaxy M32
+Galaxy A22 | Galaxy M22 | Galaxy M32
 WEAK Galaxy M13 | Galaxy F13
 WEAK Galaxy M54 | Galaxy F54
 WEAK Galaxy A04e | Galaxy M04 | Galaxy F04
@@ -486,3 +486,8 @@ BOTH iPad Pro 10.5 | iPad Air (3rd gen) | iPad (7th gen) | iPad (8th gen) | iPad
 BOTH iPad mini (1st gen) | iPad mini 2 | iPad mini 3 | iPad mini 4 | iPad mini (5th gen)
 BOTH iPad Pro 11 (1st gen) | iPad Pro 11 (2nd gen) | iPad Pro 11 (3rd gen) | iPad Pro 11 (4th gen) | iPad Air (4th gen) | iPad Air (5th gen) | iPad Air 11 (M2) | iPad Air 11 (M3) | iPad Air 11 (M4)
 BOTH iPad Pro 12.9 (3rd gen) | iPad Pro 12.9 (4th gen) | iPad Pro 12.9 (5th gen) | iPad Pro 12.9 (6th gen) | iPad Air 13 (M2) | iPad Air 13 (M3) | iPad Air 13 (M4)
+Galaxy A60 | Galaxy M40
+Galaxy A11 | Galaxy M11
+WEAK Galaxy A01 Core | Galaxy M01 Core
+WEAK Galaxy A22 5G | Galaxy F42 5G
+WEAK Galaxy A17 | Galaxy A17 4G | Galaxy M17
