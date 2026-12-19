@@ -173,7 +173,7 @@ OnePlus Nord CE 3 Lite | OnePlus Nord N30
 OnePlus 3 | OnePlus 3T
 WEAK OnePlus 10R | OnePlus Ace
 OnePlus 12R | OnePlus Ace 3
-WEAK OnePlus 11R | OnePlus Ace 2
+OnePlus 11R | OnePlus Ace 2
 WEAK Asus Zenfone 9 | Asus Zenfone 10
 WEAK Asus Zenfone 7 | Asus Zenfone 7 Pro
 WEAK Motorola Edge+ 5G UW (2022) | Motorola Edge 30 Pro
@@ -295,13 +295,13 @@ Redmi 13C | Poco C65
 Redmi 14C | Poco C75
 Redmi Note 10 5G | Poco M3 Pro 5G
 Redmi 9T | Poco M3
-WEAK Redmi 12C | Poco C55
-WEAK Redmi 13 | Poco M6 4G
+Redmi 12C | Poco C55
+Redmi 13 | Poco M6 4G
 WEAK Redmi Note 11E | Redmi 10 5G | Poco M4 5G
 WEAK Poco F4 GT | Redmi K50 Gaming
 WEAK Redmi Turbo 4 | Poco X7 Pro
 WEAK Redmi K80 | Poco F7 Pro
-WEAK Poco X4 GT | Redmi Note 11T Pro | Redmi Note 11T Pro+
+Poco X4 GT | Redmi Note 11T Pro | Redmi Note 11T Pro+
 WEAK Poco F5 Pro | Redmi K60 | Redmi K60 Pro
 OnePlus 10T | OnePlus Ace Pro
 Realme X2 | Realme XT
@@ -310,7 +310,7 @@ Realme 11 Pro | Realme 11 Pro+
 WEAK Realme 11 Pro | Realme 11 Pro+ | Realme Narzo 60 Pro
 Realme 12 Pro | Realme 12 Pro+
 Realme 9 Pro | OnePlus Nord CE 2 Lite 5G
-WEAK Realme 9 Pro | Realme 9 5G | Realme V25 | Realme Q5 | OnePlus Nord CE 2 Lite 5G
+Realme 9 Pro | Realme 9 5G | Realme V25 | Realme Q5 | OnePlus Nord CE 2 Lite 5G
 Realme 8 | Realme 8 Pro
 Realme GT2 | Realme GT Neo2 | Realme GT Neo 3T
 Realme GT 5G | Realme GT Neo2T | Realme Q3 Pro 5G
@@ -327,11 +327,10 @@ Honor X7 | Honor Play 30 Plus
 Oppo Reno12 F | Oppo Reno12 F 4G
 OnePlus Nord 3 | OnePlus Ace 2V
 WEAK OnePlus Nord CE4 | Oppo K12
-WEAK Oppo A93 5G | OnePlus Nord N200 5G
 WEAK Realme 12 | Realme 12x
-WEAK Oppo A5 (2020) | Oppo A9 (2020)
+Oppo A5 (2020) | Oppo A9 (2020)
 WEAK vivo Y11 (2019) | vivo Y12 | vivo Y15 | vivo Y17
-WEAK Honor X9a | Honor Magic5 Lite
+Honor X9a | Honor Magic5 Lite
 WEAK Honor X9b | Honor Magic6 Lite
 WEAK Realme 7 (Asia) | Realme Narzo 20 Pro
 WEAK Realme C11 (2021) | Realme C20
@@ -516,7 +515,7 @@ Realme 8 5G | Realme V13 5G | Realme Q3 5G | Realme Q3i 5G | Realme Narzo 30 5G
 Redmi 10C | Poco C40
 Redmi Note 11 Pro | Redmi Note 11 Pro 5G
 Redmi A3 | Redmi A3x
-WEAK Redmi A1 | Redmi A2
+Redmi A1 | Redmi A2
 Redmi 9C | Redmi 10A
 Redmi Note 10 Pro | Redmi Note 10 Pro Max
 Honor 9S | Huawei Y5p
@@ -535,7 +534,18 @@ WEAK OnePlus Nord N20 SE | OnePlus Nord N300 | Oppo A57 4G | Oppo A57s | Oppo A5
 Motorola Edge (2021) | Motorola Edge 5G UW (2021)
 OnePlus 13R | OnePlus Ace 5 | OnePlus Ace 5 Pro
 Xiaomi Mi 11 Lite | Xiaomi Mi 11 Lite 5G
-WEAK Xiaomi Mi 11 Lite | Xiaomi Mi 11 Lite 5G | Xiaomi 11 Lite 5G NE
+Xiaomi Mi 11 Lite | Xiaomi Mi 11 Lite 5G | Xiaomi 11 Lite 5G NE
 WEAK LG G7 ThinQ | LG G7 One | LG G7 Fit
 WEAK Infinix Note 12 5G | Infinix Note 12 Pro 5G
 WEAK Realme C55 | Realme Narzo N55
+WEAK Honor X9a | Honor Magic5 Lite | Honor X40
+Honor 200 Smart | Honor X7c
+Honor X7b | Honor X7b 5G | Honor 90 Smart
+Honor X70 | Honor X9d | Honor Magic8 Lite
+Honor X6 | Honor X8 5G | Honor 70 Lite
+WEAK Oppo A54 5G | Oppo A74 5G | Oppo A93 5G | OnePlus Nord N200 5G
+WEAK Oppo A1 Pro | Oppo Reno8 T 5G
+WEAK Oppo A17 | Oppo A17k
+WEAK Redmi K90 | Poco F8 Pro
+WEAK Redmi A5 | Poco C71
+WEAK Redmi 15C | Poco C85
