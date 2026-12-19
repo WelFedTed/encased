@@ -1,0 +1,485 @@
+iPhone 13 | iPhone 14
+Galaxy A15 | Galaxy A15 5G
+Pixel 9 | Pixel 9 Pro
+iPad (7th gen) | iPad (8th gen) | iPad (9th gen)
+iPad Air (4th gen) | iPad Air (5th gen) | iPad Air 11 (M2) | iPad Air 11 (M3) | iPad Air 11 (M4)
+Apple Watch Series 4 44mm | Apple Watch Series 5 44mm | Apple Watch Series 6 44mm | Apple Watch SE (1st gen) 44mm | Apple Watch SE (2nd gen) 44mm | Apple Watch SE 3 44mm
+MacBook Air (M2, 2022) | MacBook Air (13-inch, M3, 2024) | MacBook Air (13-inch, M4, 2025) | MacBook Air (13-inch, M5)
+AirPods (1st gen) | AirPods (2nd gen)
+Galaxy Buds Live | Galaxy Buds Pro | Galaxy Buds2 | Galaxy Buds2 Pro | Galaxy Buds FE | Galaxy Buds Core
+iPhone 7 | iPhone 8 | iPhone SE (2nd gen) | iPhone SE (3rd gen)
+iPhone 7 Plus | iPhone 8 Plus
+iPhone 6 | iPhone 6s
+iPhone 6 Plus | iPhone 6s Plus
+iPhone 5 | iPhone 5s | iPhone SE (1st gen)
+iPhone X | iPhone XS
+iPhone 12 | iPhone 12 Pro
+iPhone 16e | iPhone 17e
+Galaxy A16 | Galaxy A16 5G
+Galaxy A52 | Galaxy A52 5G | Galaxy A52s 5G
+Galaxy Z Flip6 | Galaxy Z Flip7 FE
+iPad Pro 11 (2nd gen) | iPad Pro 11 (3rd gen) | iPad Pro 11 (4th gen)
+ONEWAY iPad Pro 11 (2nd gen) | iPad Pro 11 (3rd gen) | iPad Pro 11 (4th gen) | iPad Pro 11 (1st gen)
+iPad Pro 12.9 (4th gen) | iPad Pro 12.9 (5th gen) | iPad Pro 12.9 (6th gen)
+ONEWAY iPad Pro 12.9 (4th gen) | iPad Pro 12.9 (5th gen) | iPad Pro 12.9 (6th gen) | iPad Pro 12.9 (3rd gen)
+iPad Pro 11 (M4) | iPad Pro 11 (M5)
+iPad Pro 13 (M4) | iPad Pro 13 (M5)
+iPad (10th gen) | iPad (A16)
+iPad mini (6th gen) | iPad mini (A17 Pro)
+iPad Air 13 (M2) | iPad Air 13 (M3) | iPad Air 13 (M4)
+Galaxy Tab S7 | Galaxy Tab S8
+Galaxy Tab S7+ | Galaxy Tab S8+ | Galaxy Tab S7 FE
+Galaxy Tab S9+ | Galaxy Tab S10+
+Galaxy Tab S8 Ultra | Galaxy Tab S9 Ultra | Galaxy Tab S10 Ultra
+Galaxy Tab S11 Ultra | Galaxy Tab S12 Ultra
+Galaxy Tab S9 FE | Galaxy Tab S10 FE
+Apple Watch Series 7 45mm | Apple Watch Series 8 45mm | Apple Watch Series 9 45mm
+Apple Watch Series 4 40mm | Apple Watch Series 5 40mm | Apple Watch Series 6 40mm | Apple Watch SE (1st gen) 40mm | Apple Watch SE (2nd gen) 40mm | Apple Watch SE 3 40mm
+Apple Watch Series 10 46mm | Apple Watch Series 11 46mm
+Apple Watch Series 10 42mm | Apple Watch Series 11 42mm
+Apple Watch Ultra 49mm | Apple Watch Ultra 2 49mm | Apple Watch Ultra 3 49mm | Apple Watch Ultra 4 49mm
+Galaxy Watch4 44mm | Galaxy Watch5 44mm
+Galaxy Watch4 40mm | Galaxy Watch5 40mm
+Galaxy Watch8 44mm | Galaxy Watch9 44mm
+Galaxy Watch8 40mm | Galaxy Watch9 40mm
+Pixel Watch 41mm | Pixel Watch 2 41mm | Pixel Watch 3 41mm
+Pixel Watch 4 41mm | Pixel Watch 5 41mm
+Pixel Watch 4 45mm | Pixel Watch 5 45mm
+MacBook Air (Retina, 13-inch, 2018) | MacBook Air (Retina, 13-inch, 2019) | MacBook Air (Retina, 13-inch, 2020) | MacBook Air (M1, 2020)
+MacBook Air (15-inch, M2, 2023) | MacBook Air (15-inch, M3, 2024) | MacBook Air (15-inch, M4, 2025) | MacBook Air (15-inch, M5)
+MacBook Pro (13-inch, 2016, Two Thunderbolt 3 ports) | MacBook Pro (13-inch, 2016, Four Thunderbolt 3 ports) | MacBook Pro (13-inch, 2017, Two Thunderbolt 3 ports) | MacBook Pro (13-inch, 2017, Four Thunderbolt 3 ports) | MacBook Pro (13-inch, 2018, Four Thunderbolt 3 ports) | MacBook Pro (13-inch, 2019, Four Thunderbolt 3 ports) | MacBook Pro (13-inch, 2019, Two Thunderbolt 3 ports) | MacBook Pro (13-inch, 2020, Two Thunderbolt 3 ports) | MacBook Pro (13-inch, 2020, Four Thunderbolt 3 ports) | MacBook Pro (13-inch, M1, 2020) | MacBook Pro (13-inch, M2, 2022)
+MacBook Pro (15-inch, 2016) | MacBook Pro (15-inch, 2017) | MacBook Pro (15-inch, 2018) | MacBook Pro (15-inch, 2019)
+MacBook Pro (14-inch, 2021) | MacBook Pro (14-inch, 2023) | MacBook Pro (14-inch, Nov 2023, M3) | MacBook Pro (14-inch, Nov 2023, M3 Pro or M3 Max) | MacBook Pro (14-inch, 2024, M4) | MacBook Pro (14-inch, 2024, M4 Pro or M4 Max) | MacBook Pro (14-inch, M5) | MacBook Pro (14-inch, M5 Pro or M5 Max)
+MacBook Pro (16-inch, 2021) | MacBook Pro (16-inch, 2023) | MacBook Pro (16-inch, Nov 2023) | MacBook Pro (16-inch, 2024) | MacBook Pro (16-inch, M5 Pro or M5 Max)
+AirPods Pro (2nd gen, Lightning) | AirPods Pro (2nd gen, USB-C)
+AirPods 4 | AirPods 4 with Active Noise Cancellation | AirPods 5
+Galaxy Buds3 | Galaxy Buds3 Pro | Galaxy Buds3 FE
+WEAK Apple Watch Series 4 44mm | Apple Watch Series 7 45mm | Apple Watch Series 8 45mm | Apple Watch Series 9 45mm
+WEAK Apple Watch Series 4 40mm | Apple Watch Series 7 41mm | Apple Watch Series 8 41mm | Apple Watch Series 9 41mm
+Galaxy A14 | Galaxy A14 5G
+Galaxy S20 FE | Galaxy S20 FE 5G
+Pixel 10 | Pixel 10 Pro
+Galaxy Tab A9+ | Galaxy Tab A11+
+Steam Deck (LCD) | Steam Deck OLED
+iPod touch (5th gen) | iPod touch (6th gen) | iPod touch (7th gen)
+Fitbit Sense | Fitbit Versa 3
+Fitbit Versa 4 | Fitbit Sense 2
+Kindle Paperwhite (5th gen) | Kindle Paperwhite Signature Edition (5th gen) | Kindle Paperwhite Kids (5th gen)
+Kindle Paperwhite (12th gen) | Kindle Paperwhite Signature Edition (12th gen) | Kindle Colorsoft
+Kindle Scribe (1st gen) | Kindle Scribe (2024)
+iPhone 13 | iPhone 14 | iPhone 15
+ONEWAY iPhone 13 | iPhone 14 | iPhone 15 | iPhone 16e | iPhone 17e
+iPhone 14 Plus | iPhone 15 Plus
+ONEWAY iPhone 13 Pro Max | iPhone 12 Pro Max
+AirPods Pro (1st gen) | AirPods Pro (2nd gen, Lightning) | AirPods Pro (2nd gen, USB-C)
+Galaxy A16 | Galaxy A16 5G | Galaxy A17
+T-Mobile REVVL 6 Pro | T-Mobile REVVL 6x Pro
+WEAK Galaxy S24 | Galaxy S25
+iPad (5th gen) | iPad (6th gen)
+WEAK iPad (5th gen) | iPad (6th gen) | iPad Air | iPad Air 2 | iPad Pro 9.7
+iPad Air (3rd gen) | iPad Pro 10.5
+iPad 2 | iPad (3rd gen) | iPad (4th gen)
+iPad mini (1st gen) | iPad mini 2 | iPad mini 3
+iPad mini 4 | iPad mini (5th gen)
+Galaxy Tab S6 Lite (2020) | Galaxy Tab S6 Lite (2022) | Galaxy Tab S6 Lite (2024)
+Galaxy Tab A7 10.4 (2020) | Galaxy Tab A7 10.4 (2022)
+Galaxy Tab S9 | Galaxy Tab S10 FE | Galaxy Tab S9 FE
+Galaxy Tab S9+ | Galaxy Tab S10+ | Galaxy Tab S9 FE+
+Galaxy Tab Active4 Pro | Galaxy Tab Active5 Pro
+Amazon Fire HD 8 (2020) | Amazon Fire HD 8 Plus (2020) | Amazon Fire HD 8 (2022) | Amazon Fire HD 8 Plus (2022)
+Amazon Fire HD 10 (2021) | Amazon Fire HD 10 Plus (2021)
+Amazon Fire HD 10 (2017) | Amazon Fire HD 10 (2019)
+Kindle Paperwhite (1st gen) | Kindle Paperwhite (2nd gen) | Kindle Paperwhite (3rd gen)
+WEAK Kindle Oasis (2nd gen) | Kindle Oasis (3rd gen)
+Kindle (11th gen) | Kindle (11th gen, 2024)
+Kobo Clara BW | Kobo Clara Colour
+Surface Go | Surface Go 2 | Surface Go 3 | Surface Go 4
+Surface Pro 4 | Surface Pro 5 | Surface Pro 6 | Surface Pro 7 | Surface Pro 7+
+Surface Pro 8 | Surface Pro 9 | Surface Pro 10 | Surface Pro 11
+iPhone 3G | iPhone 3GS
+iPhone 4 | iPhone 4S
+iPod touch (2nd gen) | iPod touch (3rd gen)
+Galaxy S20 | Galaxy S20 5G
+Galaxy S20+ | Galaxy S20+ 5G
+Galaxy S20 Ultra | Galaxy S20 Ultra 5G
+Galaxy Note10 | Galaxy Note10 5G
+Galaxy Note10+ | Galaxy Note10+ 5G
+Galaxy S5 | Galaxy S5 Neo
+LG V60 ThinQ 5G | LG V60 ThinQ 5G UW
+LG Velvet 5G | LG Velvet 5G UW
+Huawei P30 Pro | Huawei P30 Pro New Edition
+Redmi Note 9S | Redmi Note 9 Pro | Redmi Note 9 Pro Max
+Poco X3 NFC | Poco X3 Pro
+Poco F3 | Redmi K40 | Redmi K40 Pro | Redmi K40 Pro+ | Xiaomi Mi 11i | Xiaomi Mi 11X
+Redmi Note 10 | Redmi Note 10S
+Redmi Note 11 | Redmi Note 11S
+Beats Studio Buds | Beats Studio Buds +
+Galaxy Buds | Galaxy Buds+
+WEAK Pixel Buds (2nd gen) | Pixel Buds A-Series
+Apple Watch (1st gen) 42mm | Apple Watch Series 1 42mm | Apple Watch Series 2 42mm | Apple Watch Series 3 42mm
+Apple Watch Series 1 38mm | Apple Watch Series 2 38mm | Apple Watch Series 3 38mm
+WEAK Fitbit Charge 5 | Fitbit Charge 6
+WEAK Fitbit Charge 3 | Fitbit Charge 4
+WEAK Fitbit Inspire HR | Fitbit Inspire 2 | Fitbit Inspire 3
+WEAK Amazfit GTR 2 | Amazfit GTR 2e
+Galaxy A50 | Galaxy A30s | Galaxy A50s
+Galaxy A20 | Galaxy A30 | Galaxy M10s
+Galaxy A23 | Galaxy A23 5G
+Galaxy M12 | Galaxy M12 (India) | Galaxy F12
+Galaxy M62 | Galaxy F62
+Galaxy M42 5G | Galaxy A42 5G
+Galaxy M31 | Galaxy M31 Prime | Galaxy F41
+Galaxy M16 | Galaxy F16
+Galaxy M17e | Galaxy F70e | Galaxy A07
+Galaxy A16 | Galaxy A16 5G | Galaxy A17 | Galaxy A17 4G | Galaxy A18
+Galaxy A36 | Galaxy A37
+WEAK Galaxy A36 | Galaxy A56
+Galaxy S25 FE | Galaxy S26 FE
+Motorola Razr Ultra 2025 | Motorola Razr 60 Ultra
+WEAK Motorola Razr 2024 | Motorola Razr 2025 | Motorola Razr 2026
+WEAK Moto G Play (2023) | Motorola G Pure
+WEAK TCL 30 XE 5G | TCL 30 V 5G
+iPhone 17 Pro | iPhone 18 Pro
+iPhone 17 Pro Max | iPhone 18 Pro Max
+Pixel 10 | Pixel 10 Pro | Pixel 11 | Pixel 11 Pro
+Pixel 10 Pro XL | Pixel 11 Pro XL
+Moto G Stylus (2026) | Moto G Stylus 5G (2025)
+Moto G Play (2026) | Moto G (2026) | Moto G (2025)
+WEAK iPad Air (4th gen) | iPad Pro 11 (1st gen)
+MacBook Pro (14-inch, 2021) | MacBook Pro (14-inch, M6)
+WEAK iPhone 6 | iPhone 6s | iPhone 7 | iPhone 8 | iPhone SE (2nd gen) | iPhone SE (3rd gen)
+Galaxy Note20 Ultra | Galaxy Note20 Ultra 5G
+Galaxy Note20 | Galaxy Note20 5G
+Galaxy Note7 | Galaxy Note FE
+WEAK Galaxy S5 mini | Galaxy S5 mini Duos
+WEAK I9300 Galaxy S III | I9300I Galaxy S3 Neo
+WEAK Galaxy S5 | Galaxy S5 Neo | Galaxy S5 Plus
+WEAK I8190 Galaxy S III mini | I8200 Galaxy S III mini VE
+Galaxy Watch 46mm | Gear S3 frontier | Gear S3 classic
+Garmin Venu Sq | Garmin Venu Sq Music | Garmin Venu Sq 2 | Garmin Venu Sq 2 Music
+Xiaomi Smart Band 8 | Xiaomi Smart Band 9
+Xiaomi Mi Band 4 | Xiaomi Mi Band 5 | Xiaomi Mi Smart Band 6
+WEAK Xiaomi Mi Band 3 | Xiaomi Mi Band 4
+Huawei Band 8 | Huawei Band 9
+Fitbit Alta | Fitbit Alta HR
+WEAK Fitbit Versa | Fitbit Versa Lite
+WEAK Garmin Forerunner 245 | Garmin Forerunner 245 Music
+WEAK iPad Air (4th gen) | iPad Air 11 (M2) | iPad Pro 11 (1st gen) | iPad Pro 11 (4th gen)
+WEAK iPad Air 13 (M2) | iPad Pro 12.9 (3rd gen)
+WEAK Galaxy Tab S7 | Galaxy Tab S9
+WEAK Apple Watch SE 3 44mm | Apple Watch Series 9 45mm
+ONEWAY iPhone 11 | iPhone XR
+Asus ROG Phone 8 | Asus ROG Phone 8 Pro
+Asus ROG Phone 9 | Asus ROG Phone 9 Pro
+Xperia 10 III | Xperia 10 III Lite
+Nothing Phone (2a) | Nothing Phone (2a) Plus
+OnePlus Nord CE 3 Lite | OnePlus Nord N30
+OnePlus 3 | OnePlus 3T
+WEAK OnePlus 10R | OnePlus Ace
+WEAK OnePlus 12R | OnePlus Ace 3
+WEAK OnePlus 11R | OnePlus Ace 2
+WEAK OnePlus 13R | OnePlus Ace 5
+WEAK Asus Zenfone 9 | Asus Zenfone 10
+WEAK Asus Zenfone 7 | Asus Zenfone 7 Pro
+WEAK Motorola Edge+ 5G UW (2022) | Motorola Edge 30 Pro
+Moto G10 | Moto G20 | Moto G30
+Moto G31 | Moto G41
+Moto G9 Play | Moto E7 Plus
+Moto G22 | Moto E32 | Moto E32s
+Moto G13 | Moto G23
+Moto E20 | Moto E30 | Moto E40
+Moto G04 | Moto G04s | Moto G24 | Moto G24 Power | Moto E14
+Moto G52 | Moto G82
+WEAK Moto E7 Power | Moto E7i Power
+Moto E22 | Moto E22i
+Moto G Play (2023) | Motorola G Pure | Moto G Power (2022)
+Nokia G10 | Nokia G20
+Nokia G11 | Nokia G21
+Nokia X10 | Nokia X20
+Nokia 2760 Flip | Nokia 2780 Flip
+WEAK Nokia C12 | Nokia C12 Pro
+WEAK T-Mobile REVVL 6 | T-Mobile REVVL 6x
+WEAK Galaxy A13 5G | Galaxy A04s
+Galaxy A12 | Galaxy A12 Nacho
+WEAK Galaxy A02 | Galaxy A02s
+TCL 30E | TCL 30 SE | TCL 305
+Galaxy Tab S9 FE | Galaxy Tab S10 Lite
+Galaxy Tab A11 | Galaxy Tab A9
+WEAK Galaxy Tab A 8.0 (2017) | Galaxy Tab A 8.0 (2018)
+iPad Pro 12.9 (1st gen) | iPad Pro 12.9 (2nd gen)
+WEAK Amazon Fire HD 8 | Amazon Fire HD 8 (2017)
+WEAK Amazon Fire 7 | Amazon Fire 7 (2017)
+Lenovo Tab P11 | Lenovo Tab P11 Plus
+WEAK Lenovo Tab P11 | Lenovo Tab P11 5G
+Lenovo Tab M8 (HD) | Lenovo Tab M8 (FHD) | Lenovo Tab M8 (3rd Gen) | Lenovo Tab M8 (4th Gen)
+Lenovo Tab M7 | Lenovo Tab M7 (3rd Gen)
+Lenovo Tab M11 | Lenovo Tab K11
+WEAK Lenovo Legion Y700 (2023) | Lenovo Legion Y700 (2025)
+Xiaomi Pad 5 | Xiaomi Pad 5 Pro
+Xiaomi Pad 6 | Xiaomi Pad 6 Pro
+Xiaomi Pad 7 | Xiaomi Pad 7 Pro
+Xiaomi Pad 8 | Xiaomi Pad 8 Pro
+Redmi Pad Pro | Redmi Pad Pro 5G | Poco Pad | Poco Pad 5G
+Redmi Pad 2 Pro | Poco Pad M1
+OnePlus Pad 2 | OnePlus Pad Pro | Oppo Pad 3 Pro
+WEAK OnePlus Pad 3 | OnePlus Pad 2 Pro | Oppo Pad 4 Pro
+WEAK OnePlus Pad Go | Oppo Pad Air2
+OnePlus Pad Lite | Oppo Pad SE
+WEAK Huawei MatePad 11 (2021) | Huawei MatePad 11 (2023)
+Huawei MatePad Pro 11 (2022) | Huawei MatePad Pro 11 (2024)
+Huawei MatePad Air | Huawei MatePad 11.5 S
+Huawei MatePad 11.5 (2025) | Huawei MatePad 11.5 (2026)
+Galaxy M34 5G | Galaxy F34
+WEAK Galaxy M55 | Galaxy F55
+WEAK Galaxy A27 | Galaxy M47 | Galaxy F70 Pro
+WEAK Galaxy M15 | Galaxy F15
+Moto G7 Play | T-Mobile Revvlry
+WEAK Moto G7 | Moto G7 Plus | T-Mobile Revvlry+
+Motorola Edge 20 Lite | Motorola Edge 20 Fusion
+Moto G200 5G | Motorola Edge S30
+Motorola Edge+ (2023) | Motorola Edge 40 Pro | Moto X40
+Motorola Razr+ 2024 | Motorola Razr 50 Ultra
+WEAK Moto G60 | Moto G40 Fusion
+WEAK Motorola Edge 30 Ultra | Moto X30 Pro
+Kindle Scribe (3rd gen) | Kindle Scribe Colorsoft | Kindle Scribe (no front light)
+Galaxy Tab Active5 | Galaxy Tab Active3
+Surface Pro | Surface Pro 2
+WEAK Surface RT | Surface 2
+WEAK Amazon Kindle Fire HDX 8.9 | Amazon Fire HDX 8.9 (2014)
+WEAK Kobo Libra H2O | Kobo Libra 2 | Kobo Libra Colour
+Galaxy Tab 4 10.1 | Galaxy Tab 4 10.1 3G | Galaxy Tab 4 10.1 LTE | Galaxy Tab 4 10.1 (2015)
+WEAK Galaxy Tab 3 10.1 P5200 | Galaxy Tab 3 10.1 P5210 | Galaxy Tab 3 10.1 P5220
+WEAK Galaxy Tab 4 8.0 | Galaxy Tab 4 8.0 3G | Galaxy Tab 4 8.0 LTE
+WEAK Galaxy Tab 4 7.0 | Galaxy Tab 4 7.0 3G | Galaxy Tab 4 7.0 LTE
+WEAK Galaxy Tab S 10.5 | Galaxy Tab S 10.5 LTE
+Garmin fenix 7 | Garmin fenix 7 Pro
+Garmin fenix 7X | Garmin fenix 7X Pro
+WEAK Garmin fenix 7X | Garmin fenix 7X Pro | Garmin epix Pro (Gen 2) 51mm
+WEAK Garmin fenix 7 | Garmin fenix 7 Pro | Garmin epix Pro (Gen 2) 47mm
+WEAK Garmin fenix 7S | Garmin fenix 7S Pro | Garmin epix Pro (Gen 2) 42mm
+WEAK Garmin Venu 2 | Garmin vivoactive 4
+WEAK Huawei Watch GT 4 46mm | Huawei Watch GT 5 46mm | Huawei Watch GT 5 Pro 46mm
+WEAK Huawei Watch Fit 3 | Huawei Watch Fit 4 | Huawei Watch Fit 4 Pro
+WEAK Amazfit GTS 2 | Amazfit GTS 2e
+WEAK Xiaomi Smart Band 8 | Xiaomi Smart Band 9 | Xiaomi Smart Band 10
+Asus ROG Phone 6 | Asus ROG Phone 6 Pro | Asus ROG Phone 6D | Asus ROG Phone 6D Ultimate | Asus ROG Phone 6 Batman Edition | Asus ROG Phone 6 Diablo Immortal Edition
+Asus ROG Phone 5 | Asus ROG Phone 5 Pro | Asus ROG Phone 5 Ultimate | Asus ROG Phone 5s | Asus ROG Phone 5s Pro
+Asus ROG Phone 7 | Asus ROG Phone 7 Ultimate
+Asus Zenfone 5 ZE620KL | Asus Zenfone 5z ZS620KL
+LG V30 | LG V30S ThinQ | LG V35 ThinQ
+LG G7 ThinQ | LG G7 One
+Huawei P smart 2019 | Honor 10 Lite
+Huawei P30 lite | Huawei P30 lite New Edition
+Xperia XZ | Xperia XZs
+WEAK Huawei P Smart Z | Huawei Y9 Prime (2019) | Honor 9X
+WEAK Huawei P40 lite | Huawei nova 6 SE | Huawei nova 7i
+WEAK Huawei P30 lite | Huawei nova 4e
+WEAK LG G8X ThinQ | LG V50S ThinQ 5G
+WEAK LG Q Stylus | LG Q Stylo 4
+Redmi K20 | Redmi K20 Pro | Xiaomi Mi 9T | Xiaomi Mi 9T Pro
+Redmi K30 | Poco X2
+Redmi K30 Pro | Poco F2 Pro
+Xiaomi Mi 10T 5G | Xiaomi Mi 10T Pro 5G | Redmi K30S
+Xiaomi Mi 10T Lite 5G | Xiaomi Mi 10i 5G
+Xiaomi 11T | Xiaomi 11T Pro
+Xiaomi 12T | Xiaomi 12T Pro | Redmi K50 Ultra
+Xiaomi 13T | Xiaomi 13T Pro
+Poco F4 | Redmi K40S
+Redmi Note 11T 5G | Poco M4 Pro 5G
+Redmi Note 11 Pro+ 5G | Xiaomi 11i | Xiaomi 11i HyperCharge 5G
+Redmi Note 12 | Poco X5
+Redmi Note 12 Pro | Poco X5 Pro
+Poco F5 | Redmi Note 12 Turbo
+Poco F6 | Redmi Turbo 3
+Redmi K70 | Redmi K70 Pro | Poco F6 Pro
+Redmi K70E | Poco X6 Pro
+Redmi Note 13 Pro | Poco X6
+Redmi Note 13 Pro 4G | Poco M6 Pro 4G
+Redmi Note 14 Pro 5G | Poco X7
+Redmi 13C | Poco C65
+Redmi 14C | Poco C75
+Redmi Note 10 5G | Poco M3 Pro 5G
+Redmi 9T | Poco M3
+WEAK Redmi 12C | Poco C55
+WEAK Redmi 13 | Poco M6 4G
+WEAK Redmi Note 11E | Redmi 10 5G | Poco M4 5G
+WEAK Poco F4 GT | Redmi K50 Gaming
+WEAK Redmi Turbo 4 | Poco X7 Pro
+WEAK Redmi K80 | Poco F7 Pro
+WEAK Poco X4 GT | Redmi Note 11T Pro | Redmi Note 11T Pro+
+WEAK Poco F5 Pro | Redmi K60 | Redmi K60 Pro
+OnePlus 10T | OnePlus Ace Pro
+Realme X2 | Realme XT
+Honor Magic7 Lite | Honor X9c
+Realme 11 Pro | Realme 11 Pro+
+WEAK Realme 11 Pro | Realme 11 Pro+ | Realme Narzo 60 Pro
+Realme 12 Pro | Realme 12 Pro+
+Realme 9 Pro | OnePlus Nord CE 2 Lite 5G
+WEAK Realme 9 Pro | Realme 9 5G | Realme V25 | Realme Q5 | OnePlus Nord CE 2 Lite 5G
+Realme 8 | Realme 8 Pro
+Realme GT2 | Realme GT Neo2 | Realme GT Neo 3T
+Realme GT 5G | Realme GT Neo2T | Realme Q3 Pro 5G
+Oppo A54 5G | Oppo A74 5G
+Oppo Find X5 Lite | Oppo Reno7 5G
+WEAK Oppo Reno7 Z 5G | Oppo Reno7 Lite | Oppo Reno8 Lite
+Oppo A57 | Oppo A77 | Realme V23
+vivo Y21 (2021) | vivo Y21s | vivo Y33s
+vivo Y20 | vivo Y20s | vivo Y11s
+Realme C21Y | Realme C25Y
+Realme GT 6 | Realme GT 6T | Realme GT Neo6 | Realme GT Neo6 SE
+Oppo Reno15 F | Oppo Reno15 FS
+Honor X7 | Honor Play 30 Plus
+Oppo Reno12 F | Oppo Reno12 F 4G
+OnePlus Nord 3 | OnePlus Ace 2V
+WEAK OnePlus Nord CE4 | Oppo K12
+WEAK Oppo A93 5G | OnePlus Nord N200 5G
+WEAK Realme 12 | Realme 12x
+WEAK Oppo A5 (2020) | Oppo A9 (2020)
+WEAK vivo Y11 (2019) | vivo Y12 | vivo Y15 | vivo Y17
+WEAK Honor X9a | Honor Magic5 Lite
+WEAK Honor X9b | Honor Magic6 Lite
+WEAK Realme 7 (Asia) | Realme Narzo 20 Pro
+WEAK Realme C11 (2021) | Realme C20
+WEAK iPod classic | iPod (5th gen, video)
+WEAK Galaxy Grand I9080 | Galaxy Grand I9082 | Galaxy Grand Neo
+WEAK Galaxy J7 Prime | Galaxy On7 (2016) | Galaxy J7 Prime 2
+WEAK Galaxy J4+ | Galaxy J6+
+Retroid Pocket 5 | Retroid Pocket G2
+Retroid Pocket 4 | Retroid Pocket 4 Pro
+WEAK Retroid Pocket 3 | Retroid Pocket 3+
+WEAK Anbernic RG353V | Anbernic RG353VS
+WEAK Anbernic RG35XX | Anbernic RG35XX Plus
+WEAK Amazfit GTR 3 | Amazfit GTR 3 Pro
+nubia Red Magic 8 Pro | nubia Red Magic 8S Pro
+WEAK nubia Red Magic 9 Pro | nubia Red Magic 9S Pro
+nubia Red Magic 10 Pro | nubia Red Magic 10S Pro
+nubia Red Magic 11 Pro | nubia RedMagic 11S Pro
+WEAK nubia Red Magic 6 | nubia Red Magic 6 Pro | nubia Red Magic 6s Pro
+WEAK nubia Red Magic 7 | nubia Red Magic 7S
+WEAK Infinix Hot 40 | Infinix Hot 40 Pro | Tecno Spark 20 Pro
+WEAK Infinix Hot 40i | Infinix Smart 8
+WEAK Infinix Smart 8 HD | Infinix Smart 8 Pro
+WEAK Infinix Note 40 Pro | Infinix Note 40 Pro+
+WEAK ZTE Blade A72 | ZTE Blade V40 Vita
+WEAK Blackview BV4900 | Blackview BV4900 Pro | Blackview BV4900s
+WEAK Ulefone Power Armor 18 | Ulefone Power Armor 18T
+HMD Pulse | HMD Pulse+ | HMD Pulse Pro
+Fairphone 3 | Fairphone 3+
+Fairphone 6 | Fairphone 6+
+Nokia 6.2 | Nokia 7.2
+Nokia Lumia 630 | Nokia Lumia 635
+Nokia Lumia 930 | Nokia Lumia Icon
+BlackBerry Curve 8520 | BlackBerry Curve 8530 | BlackBerry Curve 3G 9300 | BlackBerry Curve 3G 9330
+BlackBerry Curve 8300 | BlackBerry Curve 8310 | BlackBerry Curve 8320 | BlackBerry Curve 8330
+BlackBerry Bold 9700 | BlackBerry Bold 9780
+BlackBerry Bold Touch 9900 | BlackBerry Bold Touch 9930
+BlackBerry Torch 9800 | BlackBerry Torch 9810
+BlackBerry Torch 9850 | BlackBerry Torch 9860
+BlackBerry Curve 9350 | BlackBerry Curve 9360 | BlackBerry Curve 9370
+WEAK BlackBerry Storm2 9520 | BlackBerry Storm2 9550
+WEAK BlackBerry Tour 9630 | BlackBerry Bold 9650
+WEAK BlackBerry Curve 9220 | BlackBerry Curve 9320
+WEAK BlackBerry Pearl 8120 | BlackBerry Pearl 8130
+WEAK BlackBerry 8800 | BlackBerry 8830 World Edition
+WEAK Nokia G42 | Nokia G310
+WEAK Nokia 8.3 5G | Nokia 8 V 5G UW
+WEAK Nokia C10 | Nokia C20
+Huawei nova 5T | Honor 20
+Honor 50 | Huawei nova 9
+Honor 50 Lite | Huawei nova 8i
+Huawei P40 lite E | Huawei Y7p
+Huawei Y5 (2019) | Honor 8S
+Huawei Y6 (2019) | Huawei Y6 Pro (2019) | Huawei Y6s (2019)
+Huawei Y7 (2019) | Huawei Y7 Prime (2019)
+Huawei Y6 (2018) | Huawei Y6 Prime (2018) | Honor 7A
+Huawei Y7 (2018) | Honor 7C
+Huawei Y5 Prime (2018) | Honor 7S
+vivo Y16 | vivo Y02s
+vivo Y35 | vivo Y22 | vivo Y22s
+vivo Y91 | vivo Y93 | vivo Y95
+WEAK Honor X9 | Honor X9 5G | Honor X30 | Honor Magic4 Lite
+WEAK vivo iQOO Z7 Pro | vivo T2 Pro
+WEAK vivo iQOO Z7 | vivo iQOO Z7s
+WEAK Huawei Y6p | Honor 9A
+WEAK vivo Y15s | vivo Y01
+WEAK Honor V30 | Honor V30 Pro
+Lenovo Tab 4 10 | Lenovo Tab 4 10 Plus
+WEAK Lenovo Tab 4 10 Plus | Lenovo moto tab
+WEAK OnePlus Pad | Oppo Pad 2
+WEAK Honor Pad X9 | Honor Pad X8 Pro
+WEAK Huawei MatePad Pro 10.8 (2019) | Huawei MatePad Pro 10.8 (2021)
+WEAK Lenovo Tab P11 Pro Gen 2 | Lenovo Pad Pro 2022
+WEAK Galaxy Tab S6 | Galaxy Tab S6 5G
+WEAK Galaxy Tab 2 10.1 P5100 | Galaxy Tab 2 10.1 P5110
+WEAK Galaxy Tab 2 7.0 P3100 | Galaxy Tab 2 7.0 P3110
+Boox Note Air6 C | Boox Note Air5 C
+WEAK Boox Go 7 | Boox Go Color 7 | Boox Go Color 7 Gen II | Boox Page
+WEAK Boox Go 10.3 | Boox Go 10.3 Gen II | Boox Go 10.3 Gen II Lumi
+WEAK Boox Palma | Boox Palma 2
+WEAK Boox Note Max | Boox Tab X C
+ONEWAY iPhone 11 Pro Max | iPhone XS Max
+ONEWAY iPhone 11 Pro | iPhone X | iPhone XS
+ONEWAY iPhone 7 | iPhone 8 | iPhone SE (2nd gen) | iPhone SE (3rd gen) | iPhone 6 | iPhone 6s
+ONEWAY iPhone 7 Plus | iPhone 8 Plus | iPhone 6 Plus | iPhone 6s Plus
+BOTH iPhone 12 mini | iPhone 13 mini
+LG Aristo 2 | LG K8 (2018) | LG Zone 4
+WEAK LG Harmony | LG K20 plus
+WEAK Moto X Play | Motorola Droid Maxx 2
+WEAK Moto G8 Play | Motorola One Macro
+WEAK Motorola One 5G | Moto G 5G Plus
+WEAK Moto G Stylus | Moto G Pro
+WEAK Xperia Z5 | Xperia Z5 Dual
+Oppo A15 | Oppo A15s
+Oppo A52 | Oppo A72
+WEAK Oppo A52 | Oppo A72 | Oppo A92
+Oppo A53 | Oppo A33 (2020)
+WEAK Oppo A53 | Oppo A33 (2020) | Oppo A32
+WEAK Oppo Reno4 Lite | Oppo A93 | Oppo Reno4 F | Oppo F17 Pro
+WEAK Oppo A31 | Oppo A8
+WEAK Oppo A5s (AX5s) | Oppo A7 | Oppo A12
+WEAK Oppo Reno5 5G | Oppo Find X3 Lite
+WEAK Oppo Find X3 Neo | Oppo Reno5 Pro+ 5G
+WEAK Oppo Reno5 Lite | Oppo Reno5 F | Oppo A94 | Oppo F19 Pro
+WEAK Oppo A94 5G | Oppo F19 Pro+ 5G | Oppo Reno5 Z
+WEAK OnePlus 7 Pro | OnePlus 7T Pro
+WEAK OnePlus 8T | OnePlus 9R
+Galaxy Tab A 9.7 | Galaxy Tab A 9.7 & S Pen
+WEAK Galaxy Tab A 8.0 (2015) | Galaxy Tab A 8.0 & S Pen (2015)
+WEAK Galaxy Z Flip | Galaxy Z Flip 5G
+WEAK Galaxy A70 | Galaxy A70s
+WEAK Galaxy A10 | Galaxy M10
+WEAK Galaxy A10s | Galaxy M01s
+WEAK Galaxy Z Flip3 5G | Galaxy Z Flip4
+Redmi Note 7 | Redmi Note 7 Pro | Redmi Note 7S
+Redmi Note 4 | Redmi Note 4X
+Redmi Note 8 | Redmi Note 8 2021
+Redmi Note 9 5G | Redmi Note 9T
+Poco M2 Pro | Redmi Note 9 Pro (India) | Redmi Note 9 Pro Max | Redmi Note 9S | Redmi Note 9 Pro
+Redmi 9 | Redmi 9 Prime | Poco M2
+Xiaomi Mi 10 5G | Xiaomi Mi 10 Pro 5G
+Xiaomi Mi Note 10 | Xiaomi Mi Note 10 Pro
+WEAK Xiaomi Mi Note 10 | Xiaomi Mi CC9 Pro
+Xiaomi Mi 8 Pro | Xiaomi Mi 8 Explorer
+Redmi K30 | Redmi K30i 5G
+WEAK Redmi 9A | Redmi 9AT | Redmi 9i | Redmi 9A Sport | Redmi 9i Sport
+WEAK Redmi 8 | Redmi 8A
+WEAK Redmi 7 | Redmi Y3
+WEAK Redmi 3 | Redmi 3s | Redmi 3 Pro
+WEAK Xiaomi Mi A3 | Xiaomi Mi CC9e
+Galaxy XCover6 Pro | Galaxy XCover7 Pro
+Galaxy XCover 4 | Galaxy XCover 4s
+Galaxy M21 | Galaxy M30s
+Galaxy Watch4 40mm | Galaxy Watch5 40mm | Galaxy Watch FE 40mm
+WEAK Galaxy A22 | Galaxy M22 | Galaxy M32
+WEAK Galaxy M13 | Galaxy F13
+WEAK Galaxy M54 | Galaxy F54
+WEAK Galaxy A04e | Galaxy M04 | Galaxy F04
+WEAK Galaxy A05 | Galaxy F05 | Galaxy M05
+WEAK Galaxy A06 | Galaxy A06 5G
+WEAK Galaxy M56 | Galaxy F56
+WEAK Galaxy M02 | Galaxy A02
+WEAK Galaxy Tab S11 | Galaxy Tab S9 | Galaxy Tab S10 FE | Galaxy Tab S9 FE | Galaxy Tab S10 Lite
+WEAK Galaxy Tab Active Pro | Galaxy Tab Active4 Pro
+WEAK iPad Pro 12.9 (4th gen) | iPad Air 13 (M2) | iPad Air 13 (M3) | iPad Air 13 (M4)
+WEAK Apple Watch Series 4 44mm | Apple Watch Series 5 44mm | Apple Watch Series 6 44mm | Apple Watch SE (1st gen) 44mm | Apple Watch SE (2nd gen) 44mm | Apple Watch SE 3 44mm | Apple Watch Series 7 45mm | Apple Watch Series 8 45mm | Apple Watch Series 9 45mm
+WEAK Apple Watch Series 4 40mm | Apple Watch Series 5 40mm | Apple Watch Series 6 40mm | Apple Watch SE (1st gen) 40mm | Apple Watch SE (2nd gen) 40mm | Apple Watch SE 3 40mm | Apple Watch Series 7 41mm | Apple Watch Series 8 41mm | Apple Watch Series 9 41mm
