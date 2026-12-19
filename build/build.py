@@ -133,6 +133,12 @@ for f in fits:
         g.setdefault('also', []).append([m, own['id']])
         own['note'] = '. '.join(filter(None, [f"{' and '.join(f['cases'])} cases also fit the {m}: see {g['id']}", own['note']]))
     g['check'] = 'Shared'
+# List every member oldest first, guests included. Done after numbering, so it never changes a code
+for g in groups:
+    cols = ('models', 'released', 'codes', 'screens', 'dims', 'glass')
+    order = sorted(range(len(g['models'])), key=lambda i: (g['released'][i] or '9999', g['models'][i]))
+    for k2 in cols: g[k2] = [g[k2][i] for i in order]
+    if 'also' in g: g['also'].sort(key=lambda a: g['models'].index(a[0]))
 for g in groups:
     for k2 in ('codes', 'screens', 'dims', 'glass', 'sources', 'tags', 'note'):
         if not any(g[k2]) if isinstance(g[k2], list) else not g[k2]: del g[k2]
