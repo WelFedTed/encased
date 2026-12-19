@@ -107,6 +107,11 @@ for f in fits:
 
 # Number oldest first within each brand and device type
 groups.sort(key=lambda g: (g['brand'], CATBASE[g['device']], min(r or '9999' for r in g['released']), g['models'][0]))
+# Hand-picked exceptions to that order: the groups these two models belong to trade places
+SWAP = [('iPhone 6 Plus', 'iPhone 7')]  # keeps the two Plus groups (6 Plus to 8 Plus) next to each other
+for a, b in SWAP:
+    i, j = (next(n for n, g in enumerate(groups) if not g.get('_both') and m in g['models']) for m in (a, b))
+    groups[i], groups[j] = groups[j], groups[i]
 count = collections.Counter()
 for g in groups:
     k = (g['brand'], g['device'])
