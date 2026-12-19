@@ -138,8 +138,8 @@ Motorola Razr Ultra 2025 | Motorola Razr 60 Ultra
 WEAK Motorola Razr 2024 | Motorola Razr 2025 | Motorola Razr 2026
 WEAK Moto G Play (2023) | Motorola G Pure
 WEAK TCL 30 XE 5G | TCL 30 V 5G
-iPhone 17 Pro | iPhone 18 Pro
-iPhone 17 Pro Max | iPhone 18 Pro Max
+ONEWAY iPhone 18 Pro | iPhone 17 Pro
+ONEWAY iPhone 18 Pro Max | iPhone 17 Pro Max
 Pixel 10 | Pixel 10 Pro | Pixel 11 | Pixel 11 Pro
 Pixel 10 Pro XL | Pixel 11 Pro XL
 Moto G Stylus (2026) | Moto G Stylus 5G (2025)
