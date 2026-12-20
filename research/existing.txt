@@ -348,9 +348,8 @@ nubia Red Magic 11 Pro | nubia RedMagic 11S Pro
 WEAK nubia Red Magic 6 | nubia Red Magic 6 Pro | nubia Red Magic 6s Pro
 WEAK nubia Red Magic 7 | nubia Red Magic 7S
 WEAK Infinix Hot 40 | Infinix Hot 40 Pro | Tecno Spark 20 Pro
-WEAK Infinix Hot 40i | Infinix Smart 8
 WEAK Infinix Smart 8 HD | Infinix Smart 8 Pro
-WEAK Infinix Note 40 Pro | Infinix Note 40 Pro+
+Infinix Note 40 Pro | Infinix Note 40 Pro+
 WEAK ZTE Blade A72 | ZTE Blade V40 Vita
 WEAK Blackview BV4900 | Blackview BV4900 Pro | Blackview BV4900s
 WEAK Ulefone Power Armor 18 | Ulefone Power Armor 18T
@@ -784,7 +783,6 @@ Realme C25 | Realme C25s
 Realme C61 | Realme C63 | Realme Note 60x
 WEAK Realme C61 | Realme C63 | Realme Note 60x | Realme Note 60
 vivo Y1s | vivo Y90 | vivo Y91i | vivo Y91i (India)
-WEAK Realme 14x | Realme C75
 WEAK Realme 7 | Realme Narzo 20 Pro
 WEAK Realme 8 5G | Realme 8s 5G
 WEAK Oppo A16K | Oppo A16e
@@ -827,4 +825,35 @@ Moto E32 | Moto E22s
 Realme P4 Power | Realme Narzo Power
 OnePlus Nord N30 SE | Oppo A79 | Oppo A2
 WEAK vivo Y75 5G | vivo T1 5G | vivo Y55 5G | vivo iQOO Z6
-WEAK Redmi 14C 5G | Redmi A4 5G | Redmi A4 | Poco M7 | Poco C75 5G
+Redmi A7 Pro 4G | Poco C85x | Redmi A7 Pro
+Redmi 12 | Poco M6 Pro 5G | Redmi 12 5G | Poco M6 Pro
+Redmi Note 9 Pro Max | Redmi Note 9 Pro | Poco M2 Pro | Redmi Note 10 Lite
+Galaxy A02s | Galaxy M02s | Galaxy F02s | Galaxy A03s
+Poco F3 | Xiaomi Mi 11X | Xiaomi Mi 11X Pro
+Galaxy F07 | Galaxy M07
+Redmi 14C | Redmi 14R | Poco C75 | Redmi A4 5G | Redmi A4 | Poco C75 5G | Redmi 14C 5G | Poco M7
+Realme 14x | Realme P3x | Realme C75 | Realme C73 | Realme Narzo 80 Lite 5G | Realme P3 Lite
+Infinix Smart 8 | Infinix Hot 40i | Tecno Spark 20 | Tecno Spark 20C | Tecno Spark Go 2024 | Infinix Smart 8 HD
+Infinix GT 30 Pro | Infinix GT 30
+vivo Y75 5G | vivo T1 5G | vivo iQOO Z6
+Galaxy M30s | Galaxy M21 | Galaxy M21 2021
+Realme 15T | Realme Narzo 90
+Oppo A12 | Oppo A11k
+Oppo F31 | Oppo F33
+Oppo A6s | Oppo A6t | Oppo A6x | Oppo A6x 4G | Oppo A6x 5G | Oppo K14x
+Moto G34 | Moto G45
+Realme C83 | Realme P4 Lite
+Oppo K13 Turbo | Oppo K13 Turbo Pro
+Tecno Spark 50 | Tecno Pop X
+OnePlus 6T | OnePlus 7
+vivo T5x | vivo Y51 Pro | vivo iQOO Z11x | vivo Y31t
+Oppo A3 | Oppo A3x | Oppo A3x 4G
+vivo Y20 | vivo Y20i | vivo Y11s | vivo Y20s | vivo Y12s | vivo Y20g | vivo Y20a | vivo Y20t
+Realme P4R | Realme 16x
+Realme X3 SuperZoom | Realme X3
+Realme 12 | Realme 12x | Realme Narzo 70x | Realme C65 5G
+vivo T4x | vivo iQOO Z10x | vivo Y31 Pro
+Redmi A7 Pro | Poco C85x | Poco C81
+WEAK Galaxy A07 4G | Galaxy M07 | Galaxy F07
+WEAK Realme 14x | Realme P3x | Realme Narzo 80x | Realme C75
+WEAK Redmi 13C | Redmi 13C 5G | Poco C65 | Poco M6

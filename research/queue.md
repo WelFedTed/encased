@@ -100,3 +100,10 @@ Still to do:
 - Watch for 4G and 5G names: titles for the Redmi 13C 5G, Redmi Note 11T 5G, Honor Play 40C and iQOO Z10R can look like the Redmi 13C, Redmi Note 11, Honor Play 40 and iQOO Z10. Those were dropped.
 - Weak with three sellers: Redmi 14C 5G / A4 5G / Poco M7 / Poco C75 5G, and vivo T1 5G / Y75 5G with Y55 5G / iQOO Z6.
 - About 1,700 phones have a same-size twin. The rest are being read in batches.
+
+## Round 23: 329 more Flipkart search pages
+- Same rule as round 22: four sellers for every pair, and matching sizes. One page gave a server error, none refused.
+- Dropped as misread names: Redmi Note 11 with Poco M4 Pro (titles mean the 11T 5G), Redmi Note 14 with 14 5G (titles mean the 14 SE), Redmi Note 15 Pro with 15 Pro 5G, Honor Play 40 (40C), iQOO Z10 (Z10R), vivo Y28 (Y28s and Y28e).
+- Weak: Galaxy A07 4G with M07 / F07, because sellers write only "A07" and that may be the thicker 5G model. Realme Narzo 80x with 14x / P3x / C75. Redmi 13C / C65 with 13C 5G / Poco M6, one seller only.
+- Oppo A7 is still left out of the A12 / A11k group.
+- Possibly missing from the catalogue, seen in titles: Redmi Note 14 SE, vivo Y28e.
