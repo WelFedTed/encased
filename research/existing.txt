@@ -996,3 +996,8 @@ Huawei MediaPad T1 7.0 | Huawei MediaPad T2 7.0
 Huawei MediaPad M2 7.0 | Huawei MediaPad T2 7.0 Pro
 Honor Pad V9 | Honor Pad GT
 Honor Pad 10 | Honor Pad 20
+TCL Tab 10L Gen2 | TCL Tab 10L Gen 3
+TCL Tab 11 FE | TCL Tab 11 Gen 2 | TCL NxtPaper 11 Gen 2
+Doogee T20 Ultra | Doogee T40 Pro
+Doogee T30 Ultra | Doogee T40
+WEAK OnePlus Pad 3 | OnePlus Pad 4
