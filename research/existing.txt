@@ -348,7 +348,7 @@ WEAK nubia Red Magic 7 | nubia Red Magic 7S
 Infinix Hot 40 | Infinix Hot 40 Pro | Tecno Spark 20 Pro
 Infinix Note 40 Pro | Infinix Note 40 Pro+
 ZTE Blade A72 | ZTE Blade V40 Vita
-WEAK Blackview BV4900 | Blackview BV4900 Pro | Blackview BV4900s
+Blackview BV4900 | Blackview BV4900 Pro | Blackview BV4900s
 HMD Pulse | HMD Pulse+ | HMD Pulse Pro
 Fairphone 3 | Fairphone 3+
 Fairphone 6 | Fairphone 6+
@@ -741,7 +741,6 @@ Realme 12+ | Realme P1 | Realme Narzo 70 | Realme Narzo 70 Pro
 Realme 11 | Realme 11x | Realme C67 | Realme Narzo 60x
 Realme GT 7 | Realme GT 7T
 Realme 5 | Realme 5i | Realme 5s
-WEAK TCL 50 XL NxtPaper | TCL 60 XE NxtPaper
 WEAK Galaxy F17 | Galaxy M17 | Galaxy A17 | Galaxy A18
 vivo V5 | vivo V5s
 vivo V9 | vivo V9 Youth
@@ -897,3 +896,4 @@ Redmi 3 | Redmi 3s | Redmi 3s Prime
 BlackBerry Pearl 8110 | BlackBerry Pearl 8120 | BlackBerry Pearl 8130
 BlackBerry 8800 | BlackBerry 8820 | BlackBerry 8830 World Edition
 Ulefone Power Armor 18 | Ulefone Power Armor 18T | Ulefone Power Armor 18 Ultra | Ulefone Power Armor 18T Ultra | Ulefone Power Armor 19 | Ulefone Power Armor 19T
+TCL 50 XL | TCL 50 XL NxtPaper | TCL 60 XE NxtPaper
