@@ -760,27 +760,26 @@ C-ASU-2025,Asus,Tablet,Single,Asus Memo Pad 8 ME581CL,2014-06,,,
 C-ASU-2026,Asus,Tablet,Single,Asus Transformer Pad TF103C,2014-06,,,
 C-ASU-2027,Asus,Tablet,Single,Asus Transformer Pad TF303CL,2014-06,,,
 C-ASU-2028,Asus,Tablet,Single,Asus Fonepad 7 FE375CXG,2014-09,,,
-C-ASU-2029,Asus,Tablet,Single,Asus Memo Pad 7 ME572C,2014-09,,,
-C-ASU-2030,Asus,Tablet,Single,Asus Memo Pad 7 ME572CL,2014-09,,,
-C-ASU-2031,Asus,Tablet,Single,Asus Memo Pad 10 ME103K,2014-10,,,
-C-ASU-2032,Asus,Tablet,Single,Asus Fonepad 7 FE171CG,2015-01,,,
-C-ASU-2033,Asus,Tablet,Single,Asus Fonepad 7 FE375CL,2015-02,,,
-C-ASU-2034,Asus,Tablet,Shared,Asus Zenpad 10 Z300C; Asus Zenpad 10 Z300M,2015-06,"Many makers sell one case for both, and the sizes are identical",,https://www.amazon.com/MoKo-ASUS-ZenPad-Case-Multi-Angle/dp/B00ZZLZ99G https://www.amazon.com/ZenPad-Leather-2-Folding-Z300CNL-Z300CNG/dp/B01304HN0W https://www.amazon.com/ASUS-ZenPad-10-LiuShan-10-1-Inch/dp/B07CK7LX9G https://www.amazon.com/ZZOUGYY-Lightweight-Leather-Z301MFL-KST-Brown/dp/B0C9Q4ZNZK
-C-ASU-2035,Asus,Tablet,Shared,Asus Zenpad 8.0 Z380C; Asus Zenpad 8.0 Z380KL; Asus Zenpad 8.0 Z380M,2015-06,"Many makers sell one case for all three, and the sizes are identical",,https://www.amazon.com/MingShore-Silicone-Rugged-ZenPad-Tablet/dp/B0746H1S2C https://www.amazon.com/ASUS-Z380C-ProCase-lightweight-Navy/dp/B013KW701Q https://www.amazon.com/Asng-ASUS-ZenPad-Z380M-Case/dp/B07C155XKR https://www.amazon.co.uk/MoKo-ASUS-ZenPad-8-0-Case-Black/dp/B00ZZOKX3U
-C-ASU-2036,Asus,Tablet,Single,Asus Zenpad C 7.0,2015-06,,,
-C-ASU-2037,Asus,Tablet,Single,Asus Zenpad C 7.0 Z170MG,2015-06,,,
-C-ASU-2038,Asus,Tablet,Single,Asus Zenpad S 8.0 Z580C,2015-06,,,
-C-ASU-2039,Asus,Tablet,Single,Asus Zenpad S 8.0 Z580CA,2015-06,,,
-C-ASU-2040,Asus,Tablet,Single,Asus Zenpad 7.0 Z370CG,2015-08,,,
-C-ASU-2041,Asus,Tablet,Single,Asus Zenpad Z8,2016-06,,,
-C-ASU-2042,Asus,Tablet,Single,Asus Zenpad 3S 10 Z500M,2016-07,,,
-C-ASU-2043,Asus,Tablet,Single,Asus Zenpad Z10 ZT500KL,2016-10,,,
-C-ASU-2044,Asus,Tablet,Single,Asus Zenfone Go ZB690KG,2016-12,,,
-C-ASU-2045,Asus,Tablet,Single,Asus Zenpad 3 8.0 Z581KL,2016-12,,,
-C-ASU-2046,Asus,Tablet,Single,Asus Zenpad 3S 10 Z500KL,2017-01,,,
-C-ASU-2047,Asus,Tablet,Single,Asus Zenpad 3s 8.0 Z582KL,2017-05,,,
-C-ASU-2048,Asus,Tablet,Single,Asus Zenpad Z8s ZT582KL,2017-08,,,
-C-ASU-2049,Asus,Tablet,Single,Asus Pad (T3201),2026-07,,,
+C-ASU-2029,Asus,Tablet,Shared,Asus Memo Pad 7 ME572C; Asus Memo Pad 7 ME572CL,2014-09,"Two makers sell one case for both, and the sizes are identical",,https://www.amazon.com/Fintie-ASUS-ME572C-ME572CL-Shell/product-reviews/B00QUUCZSE https://amazon.co.uk/Mama-Mouth-Bluetooth-case-Coustom-Romovable-Purple/dp/B00WHF2IME
+C-ASU-2030,Asus,Tablet,Single,Asus Memo Pad 10 ME103K,2014-10,,,
+C-ASU-2031,Asus,Tablet,Single,Asus Fonepad 7 FE171CG,2015-01,,,
+C-ASU-2032,Asus,Tablet,Single,Asus Fonepad 7 FE375CL,2015-02,,,
+C-ASU-2033,Asus,Tablet,Shared,Asus Zenpad 10 Z300C; Asus Zenpad 10 Z300M,2015-06,"Many makers sell one case for both, and the sizes are identical",,https://www.amazon.com/MoKo-ASUS-ZenPad-Case-Multi-Angle/dp/B00ZZLZ99G https://www.amazon.com/ZenPad-Leather-2-Folding-Z300CNL-Z300CNG/dp/B01304HN0W https://www.amazon.com/ASUS-ZenPad-10-LiuShan-10-1-Inch/dp/B07CK7LX9G https://www.amazon.com/ZZOUGYY-Lightweight-Leather-Z301MFL-KST-Brown/dp/B0C9Q4ZNZK
+C-ASU-2034,Asus,Tablet,Shared,Asus Zenpad 8.0 Z380C; Asus Zenpad 8.0 Z380KL; Asus Zenpad 8.0 Z380M,2015-06,"Many makers sell one case for all three, and the sizes are identical",,https://www.amazon.com/MingShore-Silicone-Rugged-ZenPad-Tablet/dp/B0746H1S2C https://www.amazon.com/ASUS-Z380C-ProCase-lightweight-Navy/dp/B013KW701Q https://www.amazon.com/Asng-ASUS-ZenPad-Z380M-Case/dp/B07C155XKR https://www.amazon.co.uk/MoKo-ASUS-ZenPad-8-0-Case-Black/dp/B00ZZOKX3U
+C-ASU-2035,Asus,Tablet,Single,Asus Zenpad C 7.0,2015-06,,,
+C-ASU-2036,Asus,Tablet,Single,Asus Zenpad C 7.0 Z170MG,2015-06,,,
+C-ASU-2037,Asus,Tablet,Single,Asus Zenpad S 8.0 Z580C,2015-06,,,
+C-ASU-2038,Asus,Tablet,Single,Asus Zenpad S 8.0 Z580CA,2015-06,,,
+C-ASU-2039,Asus,Tablet,Single,Asus Zenpad 7.0 Z370CG,2015-08,,,
+C-ASU-2040,Asus,Tablet,Single,Asus Zenpad Z8,2016-06,,,
+C-ASU-2041,Asus,Tablet,Single,Asus Zenpad 3S 10 Z500M,2016-07,,,
+C-ASU-2042,Asus,Tablet,Single,Asus Zenpad Z10 ZT500KL,2016-10,,,
+C-ASU-2043,Asus,Tablet,Single,Asus Zenfone Go ZB690KG,2016-12,,,
+C-ASU-2044,Asus,Tablet,Single,Asus Zenpad 3 8.0 Z581KL,2016-12,,,
+C-ASU-2045,Asus,Tablet,Single,Asus Zenpad 3S 10 Z500KL,2017-01,,,
+C-ASU-2046,Asus,Tablet,Single,Asus Zenpad 3s 8.0 Z582KL,2017-05,,,
+C-ASU-2047,Asus,Tablet,Single,Asus Zenpad Z8s ZT582KL,2017-08,,,
+C-ASU-2048,Asus,Tablet,Single,Asus Pad (T3201),2026-07,,,
 C-ASU-3001,Asus,Wearable,Single,Asus Zenwatch WI500Q,2014-09,,,
 C-ASU-3002,Asus,Wearable,Single,Asus Zenwatch 2 WI501Q,2015-09,,,
 C-ASU-3003,Asus,Wearable,Single,Asus Zenwatch 2 WI502Q,2015-09,,,
@@ -1432,14 +1431,14 @@ C-BOX-2005,Onyx Boox,Tablet,Single,Boox Poke,2018-11,,,
 C-BOX-2006,Onyx Boox,Tablet,Single,Boox Note Pro,2019-02,,,
 C-BOX-2007,Onyx Boox,Tablet,Single,Boox Max3,2019-05,,,
 C-BOX-2008,Onyx Boox,Tablet,Single,Boox Nova Pro,2019-09,,,
-C-BOX-2009,Onyx Boox,Tablet,Single,Boox Note2,2019-10,,,
+C-BOX-2009,Onyx Boox,Tablet,Single,Boox Note2,2019-10,One maker lists one case for both; other listings use a per-model size choice,,https://www.amazon.com/Onyx-Boox-Note-Pro-10-3/dp/B0CCHDD1WC
 C-BOX-2010,Onyx Boox,Tablet,Single,Boox Nova2,2019-11,,,
 C-BOX-2011,Onyx Boox,Tablet,Shared,Boox Poke2; Boox Poke3,2020-02,"Several makers sell one case for both, and the sizes are identical",,https://www.amazon.com/Onyx-Boox-Poke-Lite-Anti-Scratch/dp/B0F1LL5SQG https://www.amazon.com/BOZHUORUI-Case-Onyx-Poke-eReader/dp/B0B6T5C7WK https://www.amazon.com/BoxWave-Case-Compatible-Onyx-Poke2/dp/B09ZDJV6KG
 C-BOX-2012,Onyx Boox,Tablet,Single,Boox Poke2 Color,2020-02,,,
 C-BOX-2013,Onyx Boox,Tablet,Single,Boox Max Lumi,2020-04,One listing names one cover for both,,https://www.amazon.com/Onyx-Boox-Lumi-13-3-inch/dp/B0CCH8633K
 C-BOX-2014,Onyx Boox,Tablet,Shared,Boox Note Air; Boox Note Air2; Boox Note Air2 Plus,2020-09,"Several makers sell one fitted case for all three, and the sizes are identical",,https://www.amazon.com/INSOLKIDON-Compatible-Coverage-Shockproof-Lightweight/dp/B0CND55FVH https://www.amazon.com/Lightweight-Protective-Anti-Scratch-Shockproof-Pencil/dp/B0F1MDFRLJ https://www.amazon.com/NET-CASE-Multi-Viewing-Adjustable-Folding-Holder-Black/dp/B0B1CSYKF2
 C-BOX-2015,Onyx Boox,Tablet,Single,Boox Nova3,2020-11,,,
-C-BOX-2016,Onyx Boox,Tablet,Single,Boox Note3,2021-01,,,
+C-BOX-2016,Onyx Boox,Tablet,Single,Boox Note3,2021-01,One maker lists one case for both; other listings use a per-model size choice,,https://www.amazon.com/Onyx-Boox-Note-Pro-10-3/dp/B0CCHDD1WC
 C-BOX-2017,Onyx Boox,Tablet,Single,Boox Nova3 Color,2021-04,,,
 C-BOX-2018,Onyx Boox,Tablet,Single,Boox Leaf,2021-07,,,
 C-BOX-2019,Onyx Boox,Tablet,Shared,Boox Nova Air; Boox Nova Air C,2021-07,"Several makers sell one fitted case for both, and the sizes are identical",,https://www.amazon.com/Onyx-Boox-Nova-Air-7-8/dp/B0F1MNCR96 https://www.amazon.com/Onyx-Boox-Nova-7-8-inch/dp/B0CCF3PZ4H https://www.amazon.com/Nova-Air-Reader-Protective-Lightweight/dp/B0FQ5PFJYM
@@ -1447,25 +1446,24 @@ C-BOX-2020,Onyx Boox,Tablet,Single,Boox Max Lumi2,2021-11,One listing names one 
 C-BOX-2021,Onyx Boox,Tablet,Single,Boox Leaf2,2022-05,,,
 C-BOX-2022,Onyx Boox,Tablet,Shared,Boox Tab Ultra; Boox Tab Ultra C; Boox Tab Ultra C Pro,2022-09,Many makers sell one fitted case for all three,,https://www.amazon.com/BOZHUORUI-Stand-Case-Boox-Ultra/dp/B0CPJ2G6HG https://www.amazon.com/GOVTVA-Clear-Case-Tablet-Ultra/dp/B0D8ZRQ65G https://www.amazon.com/Ultra-Magnetic-Detachable-Kickstand-Cover/dp/B0DWKHW2FB https://www.amazon.com/LiuShan-Compatible-Rotation-Case%EF%BC%8C360-Degree/dp/B0CPLPN94N https://www.amazon.com/Bige-Leather-2-Folding-ePaper-Tablets/dp/B0BYJMGJX5
 C-BOX-2023,Onyx Boox,Tablet,Single,Boox Page,2022-11,Only BOOX's Go 7 Series case names all four,,https://shop.boox.com/collections/accessories/products/go7series-magnetic-case
-C-BOX-2024,Onyx Boox,Tablet,Single,Boox Poke5,2023-01,,,
+C-BOX-2024,Onyx Boox,Tablet,Shared,Boox Poke5; Boox Go 6,2023-01,"Many makers sell one case for both, and the sizes are identical",,https://www.amazon.com/LaoShuSheng-Clear-Case-Onyx-Reader/dp/B0DFQJG4FJ https://www.amazon.com/SZLONKOU-Boox-Poke-Generation-Transparent/dp/B0DNCZJJ3G https://www.amazon.com/Compatible-eReader-Lightweight-Magnetic-Protective/dp/B0FQNR57YL https://www.amazon.com/LiuShan-Compatible-Degree-Rotation-Tablet/dp/B0D48K93JJ
 C-BOX-2025,Onyx Boox,Tablet,Single,Boox Tab Mini C,2023-05,,,
 C-BOX-2026,Onyx Boox,Tablet,Shared,Boox Palma; Boox Palma 2,2023-07,"Two makers sell one case for both, and the sizes are identical",,https://www.amazon.com/Vane-Oak-Magnetic-Detachable-Leather/dp/B0GL8F5T4G https://www.amazon.com/Magnetic-Detachable-Compatible-Function-OrangePink/dp/B0DYY3PD6N
 C-BOX-2027,Onyx Boox,Tablet,Shared,Boox Note Air3; Boox Note Air3 C; Boox Note Air4 C,2023-08,"Many makers sell one case for all three, and the sizes are identical",,https://www.amazon.com/NET-CASE-Upgraded-Design-Degree-Rotating/dp/B0CNP6MMV7 https://www.amazon.com/Xuanbeier-Tablet-Protection-Tri-Fold-Transparent/dp/B0CRKJ5S78 https://www.amazon.com/CoBak-Released-Tablet-ePaper-Built/dp/B0D632XFMN https://www.amazon.com/BOZHUORUI-Stand-Case-Boox-Note/dp/B0CPJ4Q54T
 C-BOX-2028,Onyx Boox,Tablet,Single,Boox Tab X,2023-11,,,
 C-BOX-2029,Onyx Boox,Tablet,Single,Boox Go 10.3,2024-02,Only BOOX's Go 10.3 Series case names all three,,https://shop.boox.com/collections/accessories/products/go103series-magnetic-case
-C-BOX-2030,Onyx Boox,Tablet,Single,Boox Go 6,2024-02,,,
-C-BOX-2031,Onyx Boox,Tablet,Single,Boox Note Max,2024-03,Only one BOOX keyboard cover names the Note Max and Tab X C,,https://shop.boox.com/collections/accessories/products/note-max-magnetic-keyboard-cover
-C-BOX-2032,Onyx Boox,Tablet,Shared,Boox Go 7; Boox Go Color 7; Boox Go Color 7 Gen II,2024-04,"Only BOOX's Go 7 Series case names all four. Many makers, and Boox itself, sell one case for the Go 7 and both Go Color 7 generations, and the sizes are identical",,https://shop.boox.com/collections/accessories/products/go7series-magnetic-case https://www.amazon.com/BOZHUORUI-Magnetic-Tablet-Color-Reader/dp/B0D1QCQ7Y5 https://www.amazon.com/Color-Magnetic-Closure-Sleep-Shockproof/dp/B0H2HB928M https://www.amazon.com/clp/B0F99YYZ2J https://www.amazon.com/Color-Magnetic-Detachable-Kickstand-Cover/dp/B0DDT88NLN https://www.amazon.com/clp/B0FF8YBBW3
-C-BOX-2033,Onyx Boox,Tablet,Single,Boox Go 7 (2025),2025-04,,measure,
-C-BOX-2034,Onyx Boox,Tablet,Single,Boox Tab X C,2025-04,Only one BOOX keyboard cover names the Note Max and Tab X C,,https://shop.boox.com/collections/accessories/products/note-max-magnetic-keyboard-cover
-C-BOX-2035,Onyx Boox,Tablet,Shared,Boox Note Air5 C; Boox Note Air6 C,2025-09,"BOOX sells two cover lines, each one SKU for the Note Air6 C and Note Air5 C",,https://shop.boox.com/collections/accessories/products/note-air6-c-magnetic-protective-case https://shop.boox.com/collections/accessories/products/magnetic-keyboard-cover-for-note-air-6-c
-C-BOX-2036,Onyx Boox,Tablet,Single,Boox Palma 2 Pro,2025-09,,,
-C-BOX-2037,Onyx Boox,Tablet,Single,Boox Go 10.3 Gen II,2026-03,Only BOOX's Go 10.3 Series case names all three,,https://shop.boox.com/collections/accessories/products/go103series-magnetic-case
-C-BOX-2038,Onyx Boox,Tablet,Single,Boox Go 10.3 Gen II Lumi,2026-03,Only BOOX's Go 10.3 Series case names all three,measure,https://shop.boox.com/collections/accessories/products/go103series-magnetic-case
-C-BOX-2039,Onyx Boox,Tablet,Single,Boox Go 6 Gen II,2026-06,,,
-C-BOX-2040,Onyx Boox,Tablet,Single,Boox Note Mini C,2026-09,,,
-C-BOX-2041,Onyx Boox,Tablet,Single,Boox Palma 3,2026-10,,,
-C-BOX-2042,Onyx Boox,Tablet,Single,Boox Picco,2026-10,,,
+C-BOX-2030,Onyx Boox,Tablet,Single,Boox Note Max,2024-03,Only one BOOX keyboard cover names the Note Max and Tab X C,,https://shop.boox.com/collections/accessories/products/note-max-magnetic-keyboard-cover
+C-BOX-2031,Onyx Boox,Tablet,Shared,Boox Go 7; Boox Go Color 7; Boox Go Color 7 Gen II,2024-04,"Only BOOX's Go 7 Series case names all four. Many makers, and Boox itself, sell one case for the Go 7 and both Go Color 7 generations, and the sizes are identical",,https://shop.boox.com/collections/accessories/products/go7series-magnetic-case https://www.amazon.com/BOZHUORUI-Magnetic-Tablet-Color-Reader/dp/B0D1QCQ7Y5 https://www.amazon.com/Color-Magnetic-Closure-Sleep-Shockproof/dp/B0H2HB928M https://www.amazon.com/clp/B0F99YYZ2J https://www.amazon.com/Color-Magnetic-Detachable-Kickstand-Cover/dp/B0DDT88NLN https://www.amazon.com/clp/B0FF8YBBW3
+C-BOX-2032,Onyx Boox,Tablet,Single,Boox Go 7 (2025),2025-04,,measure,
+C-BOX-2033,Onyx Boox,Tablet,Single,Boox Tab X C,2025-04,Only one BOOX keyboard cover names the Note Max and Tab X C,,https://shop.boox.com/collections/accessories/products/note-max-magnetic-keyboard-cover
+C-BOX-2034,Onyx Boox,Tablet,Shared,Boox Note Air5 C; Boox Note Air6 C,2025-09,"BOOX sells two cover lines, each one SKU for the Note Air6 C and Note Air5 C",,https://shop.boox.com/collections/accessories/products/note-air6-c-magnetic-protective-case https://shop.boox.com/collections/accessories/products/magnetic-keyboard-cover-for-note-air-6-c
+C-BOX-2035,Onyx Boox,Tablet,Single,Boox Palma 2 Pro,2025-09,,,
+C-BOX-2036,Onyx Boox,Tablet,Single,Boox Go 10.3 Gen II,2026-03,Only BOOX's Go 10.3 Series case names all three,,https://shop.boox.com/collections/accessories/products/go103series-magnetic-case
+C-BOX-2037,Onyx Boox,Tablet,Single,Boox Go 10.3 Gen II Lumi,2026-03,Only BOOX's Go 10.3 Series case names all three,measure,https://shop.boox.com/collections/accessories/products/go103series-magnetic-case
+C-BOX-2038,Onyx Boox,Tablet,Single,Boox Go 6 Gen II,2026-06,,,
+C-BOX-2039,Onyx Boox,Tablet,Single,Boox Note Mini C,2026-09,,,
+C-BOX-2040,Onyx Boox,Tablet,Single,Boox Palma 3,2026-10,,,
+C-BOX-2041,Onyx Boox,Tablet,Single,Boox Picco,2026-10,,,
 C-BQX-1001,BQ,Phone,Single,BQ Aquaris E5s,2015-06,,,
 C-BQX-1002,BQ,Phone,Single,BQ Aquaris M4.5,2015-06,,,
 C-BQX-1003,BQ,Phone,Single,BQ Aquaris M5,2015-06,,,
@@ -3029,9 +3027,9 @@ C-HON-2026,Honor,Tablet,Single,Honor MagicPad 3,2025-07,,,
 C-HON-2027,Honor,Tablet,Single,Honor Pad GT2 Pro,2025-07,,,
 C-HON-2028,Honor,Tablet,Single,Honor Pad X7,2025-07,,,
 C-HON-2029,Honor,Tablet,Single,Honor MagicPad3 Pro 13.3,2025-10,,,
-C-HON-2030,Honor,Tablet,Single,Honor MagicPad4,2026-02,,,
+C-HON-2030,Honor,Tablet,Single,Honor MagicPad4,2026-02,One listing names one case for both,,https://www.amazon.co.uk/CXTCASE-MagicPad-MagicPad4-Business-Protective/dp/B0GZ22NMK3
 C-HON-2031,Honor,Tablet,Single,Honor Pad X8b,2026-02,,,
-C-HON-2032,Honor,Tablet,Single,Honor MagicPad 3 Pro 12.3,2026-04,,,
+C-HON-2032,Honor,Tablet,Single,Honor MagicPad 3 Pro 12.3,2026-04,One listing names one case for both,,https://www.amazon.co.uk/CXTCASE-MagicPad-MagicPad4-Business-Protective/dp/B0GZ22NMK3
 C-HON-2033,Honor,Tablet,Single,Honor Pad 10 Pro,2026-04,,,
 C-HON-2034,Honor,Tablet,Single,Honor Tablet X10 Mini,2026-10,,measure,
 C-HON-2035,Honor,Tablet,Single,Honor Win Tablet,2026-10,,,
@@ -4801,26 +4799,25 @@ C-LEN-2074,Lenovo,Tablet,Single,Lenovo Yoga Tab Plus,2024-09,,,
 C-LEN-2075,Lenovo,Tablet,Single,Lenovo Idea Tab Pro,2025-01,,,
 C-LEN-2076,Lenovo,Tablet,Single,Moto Pad 60 Pro,2025-04,,,
 C-LEN-2077,Lenovo,Tablet,Single,Lenovo Legion Y700 (Gen 4),2025-05,,,
-C-LEN-2078,Lenovo,Tablet,Single,Lenovo Idea Tab 11,2025-06,Only ProCase so far,,https://procase.com/products/tempered-glass-screen-protector-for-lenovo-tab-m11-tab-k11-lte-2024-procase
+C-LEN-2078,Lenovo,Tablet,Shared,Lenovo Idea Tab 11; Lenovo Idea Tab; Moto Pad 60 Neo,2025-06,"Only ProCase so far. Two makers sell one case for the Lenovo Idea Tab 11 and Moto Pad 60 Neo, and the sizes are identical",,https://procase.com/products/tempered-glass-screen-protector-for-lenovo-tab-m11-tab-k11-lte-2024-procase https://www.amazon.com/Caweet-Case-Lenovo-Idea-2025/dp/B0H1RCBT6P https://www.amazon.com/ALILANG-TB330FU-TB330XU-Shockproof-Case-Black/dp/B0CX8RPRLC
 C-LEN-2079,Lenovo,Tablet,Single,Lenovo Tab,2025-08,,,
-C-LEN-2080,Lenovo,Tablet,Single,Lenovo Idea Tab,2025-09,,,
-C-LEN-2081,Lenovo,Tablet,Single,Lenovo Idea Tab Plus,2025-09,,,
-C-LEN-2082,Lenovo,Tablet,Single,Lenovo Legion Tab Gen 3,2025-09,,measure,
-C-LEN-2083,Lenovo,Tablet,Single,Lenovo Yoga Tab,2025-09,,,
-C-LEN-2084,Lenovo,Tablet,Single,Lenovo Yoga Tab (2025),2025-09,,measure,
-C-LEN-2085,Lenovo,Tablet,Single,Moto Pad 60 Lite,2025-09,,,
-C-LEN-2086,Lenovo,Tablet,Single,Lenovo Idea Tab Pro Gen 2,2026-03,"Rotating cases list both; the second listing's maker isn't named, so this stays a note",,https://www.amazon.com/Kitzomi-Moto-Pad-Lenovo-Idea/dp/B0H8SKCPGC https://www.amazon.com/Moto-Pad-Pro-Lenovo-Idea/dp/B0H8SVSQGD
-C-LEN-2087,Lenovo,Tablet,Single,"Lenovo Legion Tab (8.8"", 5)",2026-03,,measure,
-C-LEN-2088,Lenovo,Tablet,Single,Lenovo Legion Y700 (Gen 5),2026-03,,measure,
-C-LEN-2089,Lenovo,Tablet,Single,Lenovo ThinkTab X11 Gen 1,2026-03,,,
-C-LEN-2090,Lenovo,Tablet,Single,Lenovo Legion Y900 11,2026-05,,measure,
-C-LEN-2091,Lenovo,Tablet,Single,Lenovo Legion Y900 13,2026-05,,measure,
-C-LEN-2092,Lenovo,Tablet,Single,Lenovo Tab Plus Gen 2,2026-06,,,
-C-LEN-2093,Lenovo,Tablet,Single,Moto Pad 70 Pro,2026-06,"Rotating cases list both; the second listing's maker isn't named, so this stays a note",,https://www.amazon.com/Kitzomi-Moto-Pad-Lenovo-Idea/dp/B0H8SKCPGC https://www.amazon.com/Moto-Pad-Pro-Lenovo-Idea/dp/B0H8SVSQGD
-C-LEN-2094,Lenovo,Tablet,Single,Lenovo Legion Y700 Infinite,2026-08,,measure,
-C-LEN-2095,Lenovo,Tablet,Single,Lenovo ThinkTab 11S,2026-08,,measure,
-C-LEN-2096,Lenovo,Tablet,Single,Lenovo Yoga Tab Gen 2,2026-11,,,
-C-LEN-2097,Lenovo,Tablet,Single,Lenovo Yoga Tab Plus Gen 2,2026-11,,,
+C-LEN-2080,Lenovo,Tablet,Single,Lenovo Idea Tab Plus,2025-09,,,
+C-LEN-2081,Lenovo,Tablet,Single,Lenovo Legion Tab Gen 3,2025-09,,measure,
+C-LEN-2082,Lenovo,Tablet,Single,Lenovo Yoga Tab,2025-09,,,
+C-LEN-2083,Lenovo,Tablet,Single,Lenovo Yoga Tab (2025),2025-09,,measure,
+C-LEN-2084,Lenovo,Tablet,Single,Moto Pad 60 Lite,2025-09,,,
+C-LEN-2085,Lenovo,Tablet,Single,Lenovo Idea Tab Pro Gen 2,2026-03,"Rotating cases list both; the second listing's maker isn't named, so this stays a note",,https://www.amazon.com/Kitzomi-Moto-Pad-Lenovo-Idea/dp/B0H8SKCPGC https://www.amazon.com/Moto-Pad-Pro-Lenovo-Idea/dp/B0H8SVSQGD
+C-LEN-2086,Lenovo,Tablet,Single,"Lenovo Legion Tab (8.8"", 5)",2026-03,,measure,
+C-LEN-2087,Lenovo,Tablet,Single,Lenovo Legion Y700 (Gen 5),2026-03,,measure,
+C-LEN-2088,Lenovo,Tablet,Single,Lenovo ThinkTab X11 Gen 1,2026-03,,,
+C-LEN-2089,Lenovo,Tablet,Single,Lenovo Legion Y900 11,2026-05,,measure,
+C-LEN-2090,Lenovo,Tablet,Single,Lenovo Legion Y900 13,2026-05,,measure,
+C-LEN-2091,Lenovo,Tablet,Single,Lenovo Tab Plus Gen 2,2026-06,,,
+C-LEN-2092,Lenovo,Tablet,Single,Moto Pad 70 Pro,2026-06,"Rotating cases list both; the second listing's maker isn't named, so this stays a note",,https://www.amazon.com/Kitzomi-Moto-Pad-Lenovo-Idea/dp/B0H8SKCPGC https://www.amazon.com/Moto-Pad-Pro-Lenovo-Idea/dp/B0H8SVSQGD
+C-LEN-2093,Lenovo,Tablet,Single,Lenovo Legion Y700 Infinite,2026-08,,measure,
+C-LEN-2094,Lenovo,Tablet,Single,Lenovo ThinkTab 11S,2026-08,,measure,
+C-LEN-2095,Lenovo,Tablet,Single,Lenovo Yoga Tab Gen 2,2026-11,,,
+C-LEN-2096,Lenovo,Tablet,Single,Lenovo Yoga Tab Plus Gen 2,2026-11,,,
 C-LEN-4001,Lenovo,Handheld,Single,Legion Go,2023-10,,,
 C-LEN-4002,Lenovo,Handheld,Single,Legion Go S,2025-01,,,
 C-LEN-4003,Lenovo,Handheld,Single,Legion Go S (SteamOS),2025-05,,,
@@ -6048,8 +6045,7 @@ C-MOT-2009,Motorola,Tablet,Single,Motorola XOOM 2 3G MZ616,2011-12,,,
 C-MOT-2010,Motorola,Tablet,Single,Motorola XOOM 2 Media Edition 3G MZ608,2011-12,,,
 C-MOT-2011,Motorola,Tablet,Single,Motorola Tab G20,2021-09,,,
 C-MOT-2012,Motorola,Tablet,Single,Moto Tab G62,2022-08,,,
-C-MOT-2013,Motorola,Tablet,Single,Moto Pad 60 Neo,2025-09,,,
-C-MOT-2014,Motorola,Tablet,Single,Moto Pad (2026),2026-04,Only ProCase so far,,https://procase.com/products/tempered-glass-screen-protector-for-lenovo-tab-m11-tab-k11-lte-2024-procase
+C-MOT-2013,Motorola,Tablet,Single,Moto Pad (2026),2026-04,Only ProCase so far,,https://procase.com/products/tempered-glass-screen-protector-for-lenovo-tab-m11-tab-k11-lte-2024-procase
 C-MOT-3001,Motorola,Wearable,Single,Moto 360 (1st gen),2014-09,,,
 C-MOT-3002,Motorola,Wearable,Single,Moto 360 42mm (2nd gen),2015-09,,,
 C-MOT-3003,Motorola,Wearable,Single,Moto 360 46mm (2nd gen),2015-09,,,
