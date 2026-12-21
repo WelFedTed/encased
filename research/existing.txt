@@ -332,7 +332,7 @@ WEAK Realme 7 (Asia) | Realme Narzo 20 Pro
 Realme C11 (2021) | Realme C20
 WEAK iPod classic | iPod (5th gen, video)
 WEAK Galaxy Grand I9080 | Galaxy Grand I9082 | Galaxy Grand Neo
-WEAK Galaxy J7 Prime | Galaxy On7 (2016) | Galaxy J7 Prime 2
+Galaxy J7 Prime | Galaxy On7 (2016) | Galaxy J7 Prime 2
 WEAK Galaxy J4+ | Galaxy J6+
 Retroid Pocket 5 | Retroid Pocket G2
 Retroid Pocket 4 | Retroid Pocket 4 Pro
@@ -344,7 +344,6 @@ nubia Red Magic 8 Pro | nubia Red Magic 8S Pro
 nubia Red Magic 9 Pro | nubia Red Magic 9S Pro
 nubia Red Magic 10 Pro | nubia Red Magic 10S Pro
 nubia Red Magic 11 Pro | nubia RedMagic 11S Pro
-WEAK nubia Red Magic 6 | nubia Red Magic 6 Pro | nubia Red Magic 6s Pro
 WEAK nubia Red Magic 7 | nubia Red Magic 7S
 Infinix Hot 40 | Infinix Hot 40 Pro | Tecno Spark 20 Pro
 Infinix Note 40 Pro | Infinix Note 40 Pro+
@@ -420,7 +419,7 @@ Oppo A52 | Oppo A72 | Oppo A92
 Oppo A53 | Oppo A33 (2020)
 Oppo Reno4 Lite | Oppo A93 | Oppo Reno4 F | Oppo F17 Pro
 Oppo A31 | Oppo A8
-WEAK Oppo A5s (AX5s) | Oppo A7 | Oppo A12
+Oppo A5s (AX5s) | Oppo A7 | Oppo A12
 Oppo Find X3 Neo | Oppo Reno5 Pro+ 5G
 Oppo Reno5 Lite | Oppo Reno5 F | Oppo A94 | Oppo F19 Pro
 Oppo A94 5G | Oppo F19 Pro+ 5G | Oppo Reno5 Z
@@ -765,7 +764,7 @@ Realme 8 5G | Realme 8s 5G
 Oppo A16K | Oppo A16e
 vivo T1 5G | vivo Y75 5G
 vivo V21e | vivo Y73
-WEAK Xperia 10 VII | Xperia 10 VIII
+Xperia 10 VII | Xperia 10 VIII
 Alcatel 1S (2021) | Alcatel 3L (2021)
 WEAK Redmi 17C 4G | Redmi 14C | Poco C75
 vivo Y200 Pro | vivo Y300 Plus
@@ -896,3 +895,4 @@ LG K10 (2018) | LG K30
 vivo V17 | vivo V19 (Indonesia)
 Oppo A5 4G | Oppo A5 5G
 Redmi K50 | Redmi K50 Pro | Redmi K60E
+nubia Red Magic 6 | nubia Red Magic 6 Pro | nubia Red Magic 6s | nubia Red Magic 6s Pro

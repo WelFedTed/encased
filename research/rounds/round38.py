@@ -1,0 +1,9 @@
+def S(n,u): return {"name":n,"url":u}
+# Amazon listings found through web search (Amazon's robots.txt blocks AI crawlers, so its pages were not read directly).
+A="https://www.amazon.com/"; U="https://www.amazon.co.uk/"; US="https://us.amazon.com/"; I="https://www.amazon.in/"
+R=[
+(["nubia Red Magic 6","nubia Red Magic 6 Pro","nubia Red Magic 6s","nubia Red Magic 6s Pro"],0,[S("Amazon (Cresee)",A+"Cresee-Compatible-Flexible-Anti-Scratches-Shockproof/dp/B091GSXZR5"),S("Amazon (Aikukiki)",A+"Aikukiki-ZTE-Nubia-Red-Magic/dp/B0D8L9B6HH"),S("Amazon (QCMM)",A+"QCMM-Red-Magic-Pro-Transparent/dp/B08ZKM8LSJ"),S("Amazon UK (GIOPUEY)",U+"GIOPUEY-Nubia-Red-Magic-Pro/dp/B08ZKH4147")],"Many makers sell one case for all four, and the sizes match within 0.2 mm"),
+(["Galaxy J7 Prime","Galaxy On7 (2016)","Galaxy J7 Prime 2"],0,[S("Amazon (MaiJin)",A+"Samsung-Galaxy-MaiJin-Rubber-Transparent/dp/B079LPFC7C"),S("Amazon (zaztify)",A+"zaztify-Samsung-Galaxy-J7-Prime/dp/B0C7TFCV2R"),S("Amazon (Asuwish)",A+"Asuwish-Tempered-Protector-SM-G610F-SM-G611F/dp/B09MVHTZ7D"),S("Amazon (Acouto)",A+"Acouto-Rugged-Phone-Case-Prime/dp/B0DWT6JQNZ")],"Many makers sell one case for all three, and the sizes are identical"),
+(["Oppo A5s (AX5s)","Oppo A7","Oppo A12"],0,[S("Amazon (BEENTRYS)",A+"BEENTRYS-A5S-A7-A12-Case-Rosegold/dp/B0F47CY3R2"),S("Amazon (YOUULAR)",A+"YOUULAR-Oppo-A5s-A12-A11K/dp/B0D1W32NDR"),S("Amazon (HAONANDE)",A+"HAONANDE-A5S-A7-A12-Shockproof/dp/B0DT6XLCVT"),S("Amazon (Zoeirc)",A+"Zoeirc-Wallet-Detachable-Shockproof-Protective/dp/B0DG1K8LJG")],"Many makers sell one case for all three, and the sizes match within 0.2 mm"),
+(["Xperia 10 VII","Xperia 10 VIII"],0,[S("Amazon (kwmobile)",A+"kwmobile-Case-Compatible-Sony-Xperia/dp/B0G6CMP7K8"),S("Amazon (QUIETIP)",A+"clp/B0FRYDSYTF"),S("Amazon (Folmeikat)",A+"Folmeikat-Compatible-10-Shock-Absorption-Protective/dp/B0H5JPXLM7")],"Three makers sell one case for both, and the sizes are identical"),
+]
