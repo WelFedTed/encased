@@ -413,7 +413,7 @@ WEAK LG Harmony | LG K20 plus
 Moto X Play | Motorola Droid Maxx 2
 Moto G8 Play | Motorola One Macro
 Moto G Stylus | Moto G Pro
-WEAK Xperia Z5 | Xperia Z5 Dual
+Xperia Z5 | Xperia Z5 Dual
 Oppo A15 | Oppo A15s
 Oppo A52 | Oppo A72
 Oppo A52 | Oppo A72 | Oppo A92
@@ -610,7 +610,7 @@ Galaxy Z Fold7 | Galaxy Z Fold8 Ultra
 WEAK Galaxy S24+ | Galaxy S25+
 Galaxy A07 | Galaxy A08
 Honor 90 Lite | Honor X50i
-WEAK Huawei nova 11 Pro | Huawei nova 11 Ultra
+Huawei nova 11 Pro | Huawei nova 11 Ultra
 Poco M6 | Redmi 13C 5G
 Poco C61 | Redmi A3
 WEAK OnePlus Ace 3V | OnePlus Nord CE4
@@ -623,11 +623,10 @@ WEAK Honor 600 Lite | Honor 600e | Honor X80i
 Poco X8 Pro Max | Redmi Turbo 5 Max
 WEAK Redmi 15a | Redmi R70m
 OnePlus Nord CE6 Lite | Realme P4x
-WEAK Redmi K50 | Redmi K50 Pro
 Huawei P60 | Huawei P60 Pro
 OnePlus Nord CE3 | Oppo K11
 Honor Magic6 Lite | Honor X50 | Honor X9b
-WEAK vivo iQOO Neo9 | vivo iQOO Neo9 Pro
+vivo iQOO Neo9 | vivo iQOO Neo9 Pro
 WEAK nubia Z70 Ultra | nubia Z70S Ultra
 WEAK vivo X9 | vivo X9s
 WEAK vivo Z1 | vivo Z1i
@@ -665,7 +664,7 @@ OnePlus Ace 5 Ultra | OnePlus Nord 5
 Redmi Turbo 4 Pro | Poco F7
 Honor 300 Pro | Honor 300 Ultra
 Motorola Razr 2024 | Motorola Razr 50 | Motorola Razr 2025 | Motorola Razr 60 | Motorola Razr 2026 | Motorola Razr 70
-WEAK vivo X100 Pro | vivo X100s Pro
+vivo X100 Pro | vivo X100s Pro
 WEAK vivo T5 Pro | vivo Y500 | vivo iQOO Z11
 WEAK Motorola Edge 70 Plus | Motorola Edge 70 Neo
 WEAK Oppo F35 Pro | Oppo K14 Plus
@@ -695,11 +694,11 @@ WEAK Oppo F17 | Oppo A73
 WEAK vivo V19 (Indonesia) | vivo V19 Neo | vivo V17
 Redmi 10X 5G | Redmi 10X Pro 5G
 Huawei P Smart S | Huawei Y8p
-WEAK Honor 30 Pro | Honor 30 Pro+
+Honor 30 Pro | Honor 30 Pro+
 WEAK Honor 9X | Honor 9X Pro
 Realme X | Oppo K3
 LG Q60 | LG K50
-WEAK Oppo Reno 5G | Oppo Reno 10x zoom
+Oppo Reno 5G | Oppo Reno 10x zoom
 Motorola Razr Ultra 2025 | Motorola Razr 60 Ultra | Motorola Razr Ultra 2026 | Motorola Razr 70 Ultra
 Motorola Razr+ 2024 | Motorola Razr+ 2025 | Motorola Razr+ 2026
 Moto G10 | Moto G10 Power | Moto G20 | Moto G30
@@ -749,7 +748,7 @@ Realme 5 | Realme 5i | Realme 5s
 WEAK TCL 50 XL NxtPaper | TCL 60 XE NxtPaper
 WEAK Galaxy F17 | Galaxy M17 | Galaxy A17 | Galaxy A18
 WEAK vivo V5 | vivo V5s
-WEAK vivo V9 | vivo V9 Youth
+vivo V9 | vivo V9 Youth
 WEAK Lenovo Idea Tab 11 | Moto Pad (2026)
 Galaxy F17 | Galaxy M17 | Galaxy A17
 Redmi 12 | Redmi 12 5G | Poco M6 Pro 5G
@@ -896,3 +895,4 @@ Infinix Smart 8 HD | Infinix Smart 8 | Infinix Smart 8 Pro | Infinix Smart 8 Plu
 LG K10 (2018) | LG K30
 vivo V17 | vivo V19 (Indonesia)
 Oppo A5 4G | Oppo A5 5G
+Redmi K50 | Redmi K50 Pro | Redmi K60E
