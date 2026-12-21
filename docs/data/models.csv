@@ -7256,9 +7256,8 @@ OnePlus Pad 2,C-ONE-2003,OnePlus,Tablet,2024-07,,12.1in,268.7 x 195.1 x 6.5,P-ON
 Oppo Pad 3 Pro,C-ONE-2003,OnePlus,Tablet,2024-10,OPD2401,12.1in,268.7 x 195.1 x 6.5,P-ONE-2003
 OnePlus Pad 3 (China),C-ONE-2004,OnePlus,Tablet,2024-12,OPD2407,11.61in,257.8 x 189.1 x 6.3,P-OPP-2003
 OnePlus Pad Go 2,C-ONE-2005,OnePlus,Tablet,2025-10,"OPD2504, OPD2505",12.1in,266 x 192.8 x 6.8,P-ONE-2004
-OnePlus Pad 4,C-ONE-2006,OnePlus,Tablet,2026-04,,13.2in,289.7 x 209.8 x 5.9,P-ONE-2005
-OnePlus Pad 3 Pro,C-ONE-2007,OnePlus,Tablet,2026-06,OPD2513,13.2in,289.7 x 209.8 x 5.9,P-ONE-2005
-OnePlus Pad Go 2r,C-ONE-2008,OnePlus,Tablet,2026-12,,12.61in,,P-ONE-2006
+OnePlus Pad 3 Pro,C-ONE-2006,OnePlus,Tablet,2026-06,OPD2513,13.2in,289.7 x 209.8 x 5.9,P-ONE-2005
+OnePlus Pad Go 2r,C-ONE-2007,OnePlus,Tablet,2026-12,,12.61in,,P-ONE-2006
 OnePlus Band,C-ONE-3001,OnePlus,Wearable,2021-01,,1.1in,40.4 x 17.6 x 11.95,P-ONE-3001
 OnePlus Watch,C-ONE-3002,OnePlus,Wearable,2021-03,,1.39in,46.4 x 46.4 x 10.9,P-ONE-3002
 OnePlus Nord Watch,C-ONE-3003,OnePlus,Wearable,2022-10,OPBBE221,1.78in,45.2 x 37.2 x 10.4,P-ONE-3003
@@ -7266,6 +7265,7 @@ OnePlus Watch 2,C-ONE-3004,OnePlus,Wearable,2024-02,,1.43in,47 x 46.6 x 12.1,P-O
 OnePlus Watch 2 (eSIM),C-ONE-3005,OnePlus,Wearable,2024-06,,1.43in,47.6 x 46.6 x 12.1,P-ONE-3004
 OnePlus Watch 2R,C-ONE-3006,OnePlus,Wearable,2024-07,,1.43in,47 x 46.6 x 12.1,P-ONE-3004
 OnePlus Watch 3,C-ONE-3007,OnePlus,Wearable,2025-02,OPWWE251,1.5in,47.6 x 46.6 x 11.8,P-OPP-3008
+Oppo Watch X2,C-ONE-3007,OnePlus,Wearable,2025-02,OPWWE251,1.5in,47.6 x 46.6 x 11.8,P-OPP-3008
 OnePlus Watch 3 43mm,C-ONE-3008,OnePlus,Wearable,2025-08,,1.32in,43.2 x 43.2 x 11,P-OPP-3009
 OnePlus Watch Lite,C-ONE-3009,OnePlus,Wearable,2025-12,,1.46in,45 x 45 x 8.9,P-OPP-3010
 OnePlus Watch 4,C-ONE-3010,OnePlus,Wearable,2026-04,,1.5in,47.4 x 47.4 x 11,P-OPP-3011
@@ -7722,6 +7722,7 @@ Oppo Pad 3,C-OPP-2003,Oppo,Tablet,2024-11,OPD2405,11.61in,257.8 x 189.1 x 6.3,P-
 Oppo Pad 4 Pro,C-OPP-2004,Oppo,Tablet,2025-04,OPD2409,13.2in,289.6 x 209.7 x 6,P-OPP-2004
 OnePlus Pad 2 Pro,C-OPP-2004,Oppo,Tablet,2025-05,OPD2413,13.2in,289.6 x 209.7 x 6,P-OPP-2004
 OnePlus Pad 3,C-OPP-2004,Oppo,Tablet,2025-06,OPD2415,13.2in,289.6 x 209.7 x 6,P-OPP-2004
+OnePlus Pad 4,C-OPP-2004,Oppo,Tablet,2026-04,,13.2in,289.7 x 209.8 x 5.9,P-ONE-2005
 Oppo Pad SE,C-OPP-2005,Oppo,Tablet,2025-05,OPD2417,11.0in,254.9 x 166.5 x 7.4,P-OPP-2005
 OnePlus Pad Lite,C-OPP-2005,Oppo,Tablet,2025-06,OPD2480,11.0in,254.9 x 166.5 x 7.4,P-OPP-2005
 Oppo Pad 5 (China),C-OPP-2006,Oppo,Tablet,2025-10,OPD2506,12.1in,266.9 x 193.4 x 6,P-OPP-2006
@@ -7739,13 +7740,12 @@ Oppo Watch 3 Pro,C-OPP-3006,Oppo,Wearable,2022-08,,1.91in,50.4 x 38.5 x 12.8,P-O
 Oppo Watch 4 Pro,C-OPP-3007,Oppo,Wearable,2023-08,,1.91in,50.1 x 38.3 x 12.9,P-OPP-3007
 Oppo Watch SE,C-OPP-3008,Oppo,Wearable,2023-08,,1.75in,43 x 37 x 11.7,P-OPP-3005
 Oppo Watch X,C-OPP-3009,Oppo,Wearable,2024-02,OWWE231,1.43in,47 x 46.6 x 12.1,P-ONE-3004
-Oppo Watch X2,C-OPP-3010,Oppo,Wearable,2025-02,OPWWE251,1.5in,47.6 x 46.6 x 11.8,P-OPP-3008
-Oppo Watch X2 Mini,C-OPP-3011,Oppo,Wearable,2025-04,,1.32in,43.2 x 43.2 x 11,P-OPP-3009
-Oppo Watch S,C-OPP-3012,Oppo,Wearable,2025-10,,1.46in,45 x 45 x 8.9,P-OPP-3010
-Oppo Watch X3,C-OPP-3013,Oppo,Wearable,2026-03,OWW261,1.5in,47.4 x 47.4 x 11,P-OPP-3011
-Oppo Watch X3 Mini,C-OPP-3014,Oppo,Wearable,2026-04,"OWW263, OWW264",1.32in,43.2 x 43.2 x 11.2,P-OPP-3012
-Oppo Watch S2,C-OPP-3015,Oppo,Wearable,2026-09,,1.46in,,P-OPP-3013
-Oppo Watch 5,C-OPP-3016,Oppo,Wearable,2026-11,,,,P-OPP-3014
+Oppo Watch X2 Mini,C-OPP-3010,Oppo,Wearable,2025-04,,1.32in,43.2 x 43.2 x 11,P-OPP-3009
+Oppo Watch S,C-OPP-3011,Oppo,Wearable,2025-10,,1.46in,45 x 45 x 8.9,P-OPP-3010
+Oppo Watch X3,C-OPP-3012,Oppo,Wearable,2026-03,OWW261,1.5in,47.4 x 47.4 x 11,P-OPP-3011
+Oppo Watch X3 Mini,C-OPP-3013,Oppo,Wearable,2026-04,"OWW263, OWW264",1.32in,43.2 x 43.2 x 11.2,P-OPP-3012
+Oppo Watch S2,C-OPP-3014,Oppo,Wearable,2026-09,,1.46in,,P-OPP-3013
+Oppo Watch 5,C-OPP-3015,Oppo,Wearable,2026-11,,,,P-OPP-3014
 Orange Atlanta,C-ORA-1001,Orange,Phone,2011-05,,2.4in,116 x 49 x 11.3,
 Orange Barcelona,C-ORA-1002,Orange,Phone,2011-05,,2.6in,115 x 63 x 9.9,P-ORA-1001
 Orange Rio II,C-ORA-1003,Orange,Phone,2011-05,,2.4in,110 x 61 x 12.5,
@@ -12795,47 +12795,47 @@ Xiaomi Mi Watch,C-XIA-3007,Xiaomi / Redmi / Poco,Wearable,2020-09,XMWT06,1.39in,
 Xiaomi Mi Watch Revolve,C-XIA-3008,Xiaomi / Redmi / Poco,Wearable,2020-09,XMWT06,1.39in,53.3 x 46.2 x 11.4,P-XIA-3005
 Xiaomi Mi Watch Color Sports,C-XIA-3009,Xiaomi / Redmi / Poco,Wearable,2020-10,XMWTCL01,1.39in,53.4 x 45.9 x 11.8,P-XIA-3009
 Redmi Watch,C-XIA-3010,Xiaomi / Redmi / Poco,Wearable,2020-11,REDMIWT01,1.4in,41 x 35 x 11.9,P-XIA-3010
-Xiaomi Mi Watch Lite,C-XIA-3011,Xiaomi / Redmi / Poco,Wearable,2020-12,,1.4in,41 x 35 x 11.9,P-XIA-3010
-Xiaomi Mi Watch Revolve Active,C-XIA-3012,Xiaomi / Redmi / Poco,Wearable,2021-06,XMWTCL02,1.39in,53.4 x 45.9 x 11.8,P-XIA-3009
-Xiaomi Watch Color 2,C-XIA-3013,Xiaomi / Redmi / Poco,Wearable,2021-09,M2106W1,1.43in,46.5 x 47.3 x 11,P-XIA-3012
-Redmi Smart Band Pro,C-XIA-3014,Xiaomi / Redmi / Poco,Wearable,2021-10,,1.47in,42.05 x 24.45 x 10.15,P-XIA-3014
-Redmi Watch 2,C-XIA-3015,Xiaomi / Redmi / Poco,Wearable,2021-10,M2102W1,1.6in,39.1 x 34.4 x 10,P-XIA-3013
-Redmi Watch 2 Lite,C-XIA-3016,Xiaomi / Redmi / Poco,Wearable,2021-11,,1.55in,41.2 x 35.3 x 10.7,P-XIA-3015
-Xiaomi Watch S1,C-XIA-3017,Xiaomi / Redmi / Poco,Wearable,2021-12,M2108W1,1.43in,46.5 x 46.5 x 11,P-XIA-3016
-Xiaomi Watch S1 Active,C-XIA-3018,Xiaomi / Redmi / Poco,Wearable,2022-03,,1.43in,46.5 x 47.3 x 11,P-XIA-3012
-Poco Watch,C-XIA-3019,Xiaomi / Redmi / Poco,Wearable,2022-04,,1.6in,39.1 x 34.4 x 10,P-XIA-3013
-Xiaomi Smart Band 7,C-XIA-3020,Xiaomi / Redmi / Poco,Wearable,2022-07,,1.62in,46.5 x 20.7 x 12.25,P-XIA-3017
-Xiaomi Smart Band 7 Pro,C-XIA-3021,Xiaomi / Redmi / Poco,Wearable,2022-07,,1.64in,44.7 x 28.8 x 11,P-XIA-3018
-Xiaomi Watch S1 Pro,C-XIA-3022,Xiaomi / Redmi / Poco,Wearable,2022-08,"M2135W1, M2134W1",1.47in,46 x 46 x 11.3,P-XIA-3019
-Redmi Watch 3,C-XIA-3023,Xiaomi / Redmi / Poco,Wearable,2022-12,M2215W1,1.75in,42.6 x 36.6 x 10,P-XIA-3021
-Xiaomi Watch S2,C-XIA-3024,Xiaomi / Redmi / Poco,Wearable,2022-12,,1.43in,46 x 46 x 10.7,P-XIA-3020
-Redmi Smart Band 2,C-XIA-3025,Xiaomi / Redmi / Poco,Wearable,2023-01,,1.47in,42.81 x 25.42 x 9.99,P-XIA-3022
-Xiaomi Smart Band 8,C-XIA-3026,Xiaomi / Redmi / Poco,Wearable,2023-04,,1.62in,48 x 22.5 x 10.99,P-XIA-3023
-Xiaomi Smart Band 9,C-XIA-3026,Xiaomi / Redmi / Poco,Wearable,2024-07,,1.62in,46.53 x 21.63 x 10.95,P-XIA-3031
-Redmi Watch 3 Active,C-XIA-3027,Xiaomi / Redmi / Poco,Wearable,2023-08,,1.83in,46.9 x 38.9 x 10.9,P-XIA-3024
-Xiaomi Watch 2 Pro,C-XIA-3028,Xiaomi / Redmi / Poco,Wearable,2023-09,M2233W1,1.43in,47.6 x 45.9 x 11.8,P-XIA-3025
-Xiaomi Smart Band 8 Pro,C-XIA-3029,Xiaomi / Redmi / Poco,Wearable,2023-10,,1.74in,46 x 33.35 x 9.99,P-XIA-3027
-Xiaomi Watch S3,C-XIA-3030,Xiaomi / Redmi / Poco,Wearable,2023-10,"M2313W1, M2311W1",1.43in,47 x 47 x 12,P-XIA-3026
-Redmi Watch 4,C-XIA-3031,Xiaomi / Redmi / Poco,Wearable,2023-11,M2314W1,1.97in,47.6 x 41.1 x 10.5,P-XIA-3028
-Xiaomi Watch 2,C-XIA-3032,Xiaomi / Redmi / Poco,Wearable,2024-02,M2320W1,1.43in,47.5 x 45.9 x 11.8,P-XIA-3029
-Xiaomi Watch S4 Sport,C-XIA-3033,Xiaomi / Redmi / Poco,Wearable,2024-07,M2312W1,1.43in,46.9 x 46.9 x 12.6,P-XIA-3030
-Redmi Watch 5 Active,C-XIA-3034,Xiaomi / Redmi / Poco,Wearable,2024-08,,2.0in,49.1 x 40.4 x 11.4,P-XIA-3032
-Redmi Watch 5 Lite,C-XIA-3034,Xiaomi / Redmi / Poco,Wearable,2024-09,M2352W1,1.96in,49.1 x 40.4 x 11.4,P-XIA-3033
-Xiaomi Smart Band 9 Pro,C-XIA-3035,Xiaomi / Redmi / Poco,Wearable,2024-10,,1.74in,43.27 x 32.49 x 10.8,P-XIA-3035
-Xiaomi Watch S4,C-XIA-3036,Xiaomi / Redmi / Poco,Wearable,2024-10,"M2424W1, M2425W1",1.43in,47.3 x 47.3 x 12,P-XIA-3034
-Redmi Watch 5,C-XIA-3037,Xiaomi / Redmi / Poco,Wearable,2024-11,"M2427W1, M2428W1",2.1in,47.5 x 41.1 x 11.3,P-XIA-3036
-Redmi Watch Move,C-XIA-3038,Xiaomi / Redmi / Poco,Wearable,2025-04,M2460W1,1.85in,45.5 x 38.9 x 10.8,P-XIA-3037
-Xiaomi Smart Band 10,C-XIA-3039,Xiaomi / Redmi / Poco,Wearable,2025-06,,1.72in,46.57 x 22.54 x 10.95,P-XIA-3038
-Xiaomi Watch S4 41mm,C-XIA-3040,Xiaomi / Redmi / Poco,Wearable,2025-06,M2502W1,1.32in,41.2 x 41.2 x 9.5,P-XIA-3039
-Redmi Watch 6,C-XIA-3041,Xiaomi / Redmi / Poco,Wearable,2025-10,M2523W1,2.1in,46.5 x 40 x 9.9,P-XIA-3041
-Xiaomi Smart Band 10 Pro,C-XIA-3042,Xiaomi / Redmi / Poco,Wearable,2025-10,,1.74in,42.83 x 32.16 x 9.7,P-XIA-3040
-Xiaomi Watch 5,C-XIA-3043,Xiaomi / Redmi / Poco,Wearable,2025-12,,1.54in,47 x 47 x 12.3,P-XIA-3042
-Xiaomi Watch S5 46mm,C-XIA-3044,Xiaomi / Redmi / Poco,Wearable,2026-06,"M2530W1, M2517W1",1.48in,46 x 46 x 11,P-XIA-3043
-Redmi Watch 6 Active,C-XIA-3045,Xiaomi / Redmi / Poco,Wearable,2026-08,,1.85in,44.5 x 39.4 x 9.9,P-XIA-3044
-Redmi Watch 6 Lite,C-XIA-3046,Xiaomi / Redmi / Poco,Wearable,2026-08,,1.96in,47.1 x 39.6 x 9.9,P-XIA-3045
-Xiaomi Smart Band 11 Active,C-XIA-3047,Xiaomi / Redmi / Poco,Wearable,2026-08,,1.47in,43.5 x 25.8 x 10.2,P-XIA-3046
-Xiaomi Smart Band 11,C-XIA-3048,Xiaomi / Redmi / Poco,Wearable,2026-09,,1.72in,47.44 x 23.66 x 9.99,P-XIA-3047
-Xiaomi Watch S5 41mm,C-XIA-3049,Xiaomi / Redmi / Poco,Wearable,2026-09,,1.32in,41.4 x 41.4 x 9.9,P-XIA-3048
+Xiaomi Mi Watch Lite,C-XIA-3010,Xiaomi / Redmi / Poco,Wearable,2020-12,,1.4in,41 x 35 x 11.9,P-XIA-3010
+Xiaomi Mi Watch Revolve Active,C-XIA-3011,Xiaomi / Redmi / Poco,Wearable,2021-06,XMWTCL02,1.39in,53.4 x 45.9 x 11.8,P-XIA-3009
+Xiaomi Watch Color 2,C-XIA-3012,Xiaomi / Redmi / Poco,Wearable,2021-09,M2106W1,1.43in,46.5 x 47.3 x 11,P-XIA-3012
+Xiaomi Watch S1 Active,C-XIA-3012,Xiaomi / Redmi / Poco,Wearable,2022-03,,1.43in,46.5 x 47.3 x 11,P-XIA-3012
+Redmi Smart Band Pro,C-XIA-3013,Xiaomi / Redmi / Poco,Wearable,2021-10,,1.47in,42.05 x 24.45 x 10.15,P-XIA-3014
+Redmi Watch 2,C-XIA-3014,Xiaomi / Redmi / Poco,Wearable,2021-10,M2102W1,1.6in,39.1 x 34.4 x 10,P-XIA-3013
+Redmi Watch 2 Lite,C-XIA-3015,Xiaomi / Redmi / Poco,Wearable,2021-11,,1.55in,41.2 x 35.3 x 10.7,P-XIA-3015
+Xiaomi Watch S1,C-XIA-3016,Xiaomi / Redmi / Poco,Wearable,2021-12,M2108W1,1.43in,46.5 x 46.5 x 11,P-XIA-3016
+Poco Watch,C-XIA-3017,Xiaomi / Redmi / Poco,Wearable,2022-04,,1.6in,39.1 x 34.4 x 10,P-XIA-3013
+Xiaomi Smart Band 7,C-XIA-3018,Xiaomi / Redmi / Poco,Wearable,2022-07,,1.62in,46.5 x 20.7 x 12.25,P-XIA-3017
+Xiaomi Smart Band 7 Pro,C-XIA-3019,Xiaomi / Redmi / Poco,Wearable,2022-07,,1.64in,44.7 x 28.8 x 11,P-XIA-3018
+Xiaomi Watch S1 Pro,C-XIA-3020,Xiaomi / Redmi / Poco,Wearable,2022-08,"M2135W1, M2134W1",1.47in,46 x 46 x 11.3,P-XIA-3019
+Redmi Watch 3,C-XIA-3021,Xiaomi / Redmi / Poco,Wearable,2022-12,M2215W1,1.75in,42.6 x 36.6 x 10,P-XIA-3021
+Xiaomi Watch S2,C-XIA-3022,Xiaomi / Redmi / Poco,Wearable,2022-12,,1.43in,46 x 46 x 10.7,P-XIA-3020
+Redmi Smart Band 2,C-XIA-3023,Xiaomi / Redmi / Poco,Wearable,2023-01,,1.47in,42.81 x 25.42 x 9.99,P-XIA-3022
+Xiaomi Smart Band 8,C-XIA-3024,Xiaomi / Redmi / Poco,Wearable,2023-04,,1.62in,48 x 22.5 x 10.99,P-XIA-3023
+Xiaomi Smart Band 9,C-XIA-3024,Xiaomi / Redmi / Poco,Wearable,2024-07,,1.62in,46.53 x 21.63 x 10.95,P-XIA-3031
+Redmi Watch 3 Active,C-XIA-3025,Xiaomi / Redmi / Poco,Wearable,2023-08,,1.83in,46.9 x 38.9 x 10.9,P-XIA-3024
+Xiaomi Watch 2 Pro,C-XIA-3026,Xiaomi / Redmi / Poco,Wearable,2023-09,M2233W1,1.43in,47.6 x 45.9 x 11.8,P-XIA-3025
+Xiaomi Smart Band 8 Pro,C-XIA-3027,Xiaomi / Redmi / Poco,Wearable,2023-10,,1.74in,46 x 33.35 x 9.99,P-XIA-3027
+Xiaomi Watch S3,C-XIA-3028,Xiaomi / Redmi / Poco,Wearable,2023-10,"M2313W1, M2311W1",1.43in,47 x 47 x 12,P-XIA-3026
+Redmi Watch 4,C-XIA-3029,Xiaomi / Redmi / Poco,Wearable,2023-11,M2314W1,1.97in,47.6 x 41.1 x 10.5,P-XIA-3028
+Xiaomi Watch 2,C-XIA-3030,Xiaomi / Redmi / Poco,Wearable,2024-02,M2320W1,1.43in,47.5 x 45.9 x 11.8,P-XIA-3029
+Xiaomi Watch S4 Sport,C-XIA-3031,Xiaomi / Redmi / Poco,Wearable,2024-07,M2312W1,1.43in,46.9 x 46.9 x 12.6,P-XIA-3030
+Redmi Watch 5 Active,C-XIA-3032,Xiaomi / Redmi / Poco,Wearable,2024-08,,2.0in,49.1 x 40.4 x 11.4,P-XIA-3032
+Redmi Watch 5 Lite,C-XIA-3032,Xiaomi / Redmi / Poco,Wearable,2024-09,M2352W1,1.96in,49.1 x 40.4 x 11.4,P-XIA-3033
+Xiaomi Smart Band 9 Pro,C-XIA-3033,Xiaomi / Redmi / Poco,Wearable,2024-10,,1.74in,43.27 x 32.49 x 10.8,P-XIA-3035
+Xiaomi Watch S4,C-XIA-3034,Xiaomi / Redmi / Poco,Wearable,2024-10,"M2424W1, M2425W1",1.43in,47.3 x 47.3 x 12,P-XIA-3034
+Redmi Watch 5,C-XIA-3035,Xiaomi / Redmi / Poco,Wearable,2024-11,"M2427W1, M2428W1",2.1in,47.5 x 41.1 x 11.3,P-XIA-3036
+Redmi Watch Move,C-XIA-3036,Xiaomi / Redmi / Poco,Wearable,2025-04,M2460W1,1.85in,45.5 x 38.9 x 10.8,P-XIA-3037
+Xiaomi Smart Band 10,C-XIA-3037,Xiaomi / Redmi / Poco,Wearable,2025-06,,1.72in,46.57 x 22.54 x 10.95,P-XIA-3038
+Xiaomi Watch S4 41mm,C-XIA-3038,Xiaomi / Redmi / Poco,Wearable,2025-06,M2502W1,1.32in,41.2 x 41.2 x 9.5,P-XIA-3039
+Redmi Watch 6,C-XIA-3039,Xiaomi / Redmi / Poco,Wearable,2025-10,M2523W1,2.1in,46.5 x 40 x 9.9,P-XIA-3041
+Xiaomi Smart Band 10 Pro,C-XIA-3040,Xiaomi / Redmi / Poco,Wearable,2025-10,,1.74in,42.83 x 32.16 x 9.7,P-XIA-3040
+Xiaomi Watch 5,C-XIA-3041,Xiaomi / Redmi / Poco,Wearable,2025-12,,1.54in,47 x 47 x 12.3,P-XIA-3042
+Xiaomi Watch S5 46mm,C-XIA-3042,Xiaomi / Redmi / Poco,Wearable,2026-06,"M2530W1, M2517W1",1.48in,46 x 46 x 11,P-XIA-3043
+Redmi Watch 6 Active,C-XIA-3043,Xiaomi / Redmi / Poco,Wearable,2026-08,,1.85in,44.5 x 39.4 x 9.9,P-XIA-3044
+Redmi Watch 6 Lite,C-XIA-3044,Xiaomi / Redmi / Poco,Wearable,2026-08,,1.96in,47.1 x 39.6 x 9.9,P-XIA-3045
+Xiaomi Smart Band 11 Active,C-XIA-3045,Xiaomi / Redmi / Poco,Wearable,2026-08,,1.47in,43.5 x 25.8 x 10.2,P-XIA-3046
+Xiaomi Smart Band 11,C-XIA-3046,Xiaomi / Redmi / Poco,Wearable,2026-09,,1.72in,47.44 x 23.66 x 9.99,P-XIA-3047
+Xiaomi Watch S5 41mm,C-XIA-3047,Xiaomi / Redmi / Poco,Wearable,2026-09,,1.32in,41.4 x 41.4 x 9.9,P-XIA-3048
 XOLO A500,C-XOL-1001,XOLO,Phone,2013-01,,4.0in,124 x 63.5 x 11.8,P-XOL-1001
 XOLO X500,C-XOL-1002,XOLO,Phone,2013-01,,3.5in,110.5 x 61 x 12.6,P-XOL-1002
 XOLO Q800,C-XOL-1003,XOLO,Phone,2013-02,,4.5in,135.5 x 67 x 9.6,P-XOL-1003

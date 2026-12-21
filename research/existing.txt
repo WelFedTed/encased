@@ -592,7 +592,7 @@ WEAK Poco F7 Pro | Poco F7 Ultra
 Redmi 14C | Redmi A4 5G
 Realme C61 | Realme C63 | Realme Narzo N63
 Moto E15 | Moto G05 | Moto G15 | Moto G15 Power
-WEAK OnePlus Watch 3 | Oppo Watch X2
+OnePlus Watch 3 | Oppo Watch X2
 WEAK OnePlus Watch Lite | Oppo Watch S
 WEAK Honor Watch 6 | Honor Watch 6 Plus
 WEAK Galaxy A17 | Galaxy A18 | Galaxy A26
@@ -925,8 +925,8 @@ WEAK Garmin fenix 7 | Garmin epix (Gen 2) | Garmin fenix E 47mm
 Garmin fenix 7X | Garmin fenix 7X Solar | Garmin fenix 7X Sapphire Solar
 Garmin fenix 7S | Garmin fenix 7S Solar | Garmin fenix 7S Sapphire Solar
 Garmin vivomove Luxe | Garmin vivomove Style
-WEAK Xiaomi Watch Color 2 | Xiaomi Watch S1 Active
-WEAK Redmi Watch | Xiaomi Mi Watch Lite
+Xiaomi Watch Color 2 | Xiaomi Watch S1 Active
+Redmi Watch | Xiaomi Mi Watch Lite
 Polar Vantage M | Polar Vantage M2
 WEAK Huawei Watch GT Runner | Huawei Watch GT 3 SE
 Boox Note Air3 | Boox Note Air3 C | Boox Note Air4 C
@@ -999,7 +999,7 @@ TCL Tab 10L Gen2 | TCL Tab 10L Gen 3
 TCL Tab 11 FE | TCL Tab 11 Gen 2 | TCL NxtPaper 11 Gen 2
 Doogee T20 Ultra | Doogee T40 Pro
 Doogee T30 Ultra | Doogee T40
-WEAK OnePlus Pad 3 | OnePlus Pad 4
+OnePlus Pad 3 | OnePlus Pad 4
 WEAK Blackview Tab 60 Pro | Blackview Tab 60 WiFi
 Blackview Tab 8 WiFi | Blackview Tab 70 WiFi | Oscal Pad 60
 WEAK Blackview Tab 8 WiFi | Blackview Tab 70 WiFi | Oscal Pad 60 | Oscal Pad 70
