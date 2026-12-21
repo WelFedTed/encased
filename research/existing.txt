@@ -216,7 +216,7 @@ Xiaomi Pad 8 | Xiaomi Pad 8 Pro
 Redmi Pad Pro | Redmi Pad Pro 5G | Poco Pad | Poco Pad 5G
 Redmi Pad 2 Pro | Poco Pad M1
 OnePlus Pad 2 | OnePlus Pad Pro | Oppo Pad 3 Pro
-WEAK OnePlus Pad 3 | OnePlus Pad 2 Pro | Oppo Pad 4 Pro
+OnePlus Pad 3 | OnePlus Pad 2 Pro | Oppo Pad 4 Pro
 OnePlus Pad Lite | Oppo Pad SE
 Huawei MatePad 11 (2021) | Huawei MatePad 11 (2023)
 Huawei MatePad Pro 11 (2022) | Huawei MatePad Pro 11 (2024)
@@ -250,7 +250,7 @@ Garmin fenix 7X | Garmin fenix 7X Pro
 Garmin fenix 7X | Garmin fenix 7X Pro | Garmin epix Pro (Gen 2) 51mm
 Garmin fenix 7 | Garmin fenix 7 Pro | Garmin epix Pro (Gen 2) 47mm
 Garmin fenix 7S | Garmin fenix 7S Pro | Garmin epix Pro (Gen 2) 42mm
-WEAK Garmin Venu 2 | Garmin vivoactive 4
+Garmin Venu 2 | Garmin vivoactive 4
 WEAK Huawei Watch GT 4 46mm | Huawei Watch GT 5 46mm | Huawei Watch GT 5 Pro 46mm
 WEAK Huawei Watch Fit 3 | Huawei Watch Fit 4 | Huawei Watch Fit 4 Pro
 WEAK Xiaomi Smart Band 8 | Xiaomi Smart Band 9 | Xiaomi Smart Band 10
@@ -456,7 +456,7 @@ WEAK Galaxy A06 | Galaxy A06 5G
 Galaxy M56 | Galaxy F56
 Galaxy M02 | Galaxy A02
 WEAK Galaxy Tab S11 | Galaxy Tab S9 | Galaxy Tab S10 FE | Galaxy Tab S9 FE | Galaxy Tab S10 Lite
-WEAK Galaxy Tab Active Pro | Galaxy Tab Active4 Pro
+Galaxy Tab Active Pro | Galaxy Tab Active4 Pro
 WEAK Apple Watch Series 4 44mm | Apple Watch Series 5 44mm | Apple Watch Series 6 44mm | Apple Watch SE (1st gen) 44mm | Apple Watch SE (2nd gen) 44mm | Apple Watch SE 3 44mm | Apple Watch Series 7 45mm | Apple Watch Series 8 45mm | Apple Watch Series 9 45mm
 WEAK Apple Watch Series 4 40mm | Apple Watch Series 5 40mm | Apple Watch Series 6 40mm | Apple Watch SE (1st gen) 40mm | Apple Watch SE (2nd gen) 40mm | Apple Watch SE 3 40mm | Apple Watch Series 7 41mm | Apple Watch Series 8 41mm | Apple Watch Series 9 41mm
 Apple Watch Series 7 41mm | Apple Watch Series 8 41mm | Apple Watch Series 9 41mm
