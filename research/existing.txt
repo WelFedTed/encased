@@ -394,7 +394,6 @@ WEAK Galaxy Tab S6 | Galaxy Tab S6 5G
 Galaxy Tab 2 10.1 P5100 | Galaxy Tab 2 10.1 P5110
 Galaxy Tab 2 7.0 P3100 | Galaxy Tab 2 7.0 P3110
 Boox Note Air6 C | Boox Note Air5 C
-WEAK Boox Go 7 | Boox Go Color 7 | Boox Go Color 7 Gen II | Boox Page
 WEAK Boox Go 10.3 | Boox Go 10.3 Gen II | Boox Go 10.3 Gen II Lumi
 Boox Palma | Boox Palma 2
 WEAK Boox Note Max | Boox Tab X C
@@ -1020,3 +1019,5 @@ WEAK Honor MagicPad4 | Honor MagicPad 3 Pro 12.3
 Asus Memo Pad 7 ME572C | Asus Memo Pad 7 ME572CL
 WEAK Boox Note2 | Boox Note3
 Boox Poke5 | Boox Go 6
+Boox Leaf2 | Boox Page | Boox Go 7 | Boox Go Color 7 | Boox Go Color 7 Gen II
+WEAK Acer Iconia Tab A3-A20 | Acer Iconia Tab A3-A20FHD
