@@ -973,3 +973,10 @@ Galaxy Tab S 8.4 | Galaxy Tab S 8.4 LTE
 Galaxy Note 8.0 | Galaxy Note 8.0 Wi-Fi
 Galaxy Note 10.1 N8000 | Galaxy Note 10.1 N8010 | Galaxy Note LTE 10.1 N8020
 Galaxy Tab Pro 10.1 | Galaxy Tab Pro 10.1 LTE
+Galaxy Tab 10.1 P7510 | P7500 Galaxy Tab 10.1 3G
+Galaxy Tab 8.9 P7300 | Galaxy Tab 8.9 P7310
+WEAK Galaxy Tab 8.9 P7300 | Galaxy Tab 8.9 P7310 | Galaxy Tab 8.9 LTE I957 | Galaxy Tab 8.9 4G P7320T
+WEAK P6810 Galaxy Tab 7.7 | P6800 Galaxy Tab 7.7
+P6210 Galaxy Tab 7.0 Plus | P6200 Galaxy Tab 7.0 Plus
+Galaxy Tab 3 7.0 | Galaxy Tab 3 7.0 WiFi
+Galaxy Tab 3 Lite 7.0 | Galaxy Tab 3 Lite 7.0 3G | Galaxy Tab 3 Lite 7.0 VE | Galaxy Tab 3 V
