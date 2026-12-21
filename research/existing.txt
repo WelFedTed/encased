@@ -387,7 +387,7 @@ WEAK Honor V30 | Honor V30 Pro
 Lenovo Tab 4 10 | Lenovo Tab 4 10 Plus
 WEAK Lenovo Tab 4 10 Plus | Lenovo moto tab
 OnePlus Pad | Oppo Pad 2
-WEAK Honor Pad X9 | Honor Pad X8 Pro
+Honor Pad X9 | Honor Pad X8 Pro
 WEAK Huawei MatePad Pro 10.8 (2019) | Huawei MatePad Pro 10.8 (2021)
 WEAK Lenovo Tab P11 Pro Gen 2 | Lenovo Pad Pro 2022
 WEAK Galaxy Tab S6 | Galaxy Tab S6 5G
@@ -948,3 +948,9 @@ WEAK Kindle Colorsoft | Kindle Paperwhite (12th gen) | Kindle Paperwhite Signatu
 iPad Air 2 | iPad Pro 9.7
 Boox Poke2 | Boox Poke3
 WEAK Boox Max Lumi | Boox Max Lumi2
+Doogee T30 Pro | Doogee T30S | Doogee T30SE
+Doogee Tab A9 | Doogee Tab A9 Pro
+Blackview Tab 12 | Blackview Tab 12 Pro
+Blackview Tab 8 | Blackview Tab 8E
+Doogee U10 | Doogee U10 Pro | Doogee U9
+Honor MagicPad 2 12.3 | Honor Pad GT Pro
