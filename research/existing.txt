@@ -204,7 +204,7 @@ iPad Pro 12.9 (1st gen) | iPad Pro 12.9 (2nd gen)
 WEAK Amazon Fire HD 8 | Amazon Fire HD 8 (2017)
 WEAK Amazon Fire 7 | Amazon Fire 7 (2017)
 Lenovo Tab P11 | Lenovo Tab P11 Plus
-WEAK Lenovo Tab P11 | Lenovo Tab P11 5G
+Lenovo Tab P11 | Lenovo Tab P11 5G
 Lenovo Tab M8 (HD) | Lenovo Tab M8 (FHD) | Lenovo Tab M8 (3rd Gen) | Lenovo Tab M8 (4th Gen)
 Lenovo Tab M7 | Lenovo Tab M7 (3rd Gen)
 Lenovo Tab M11 | Lenovo Tab K11
@@ -241,10 +241,10 @@ WEAK Surface RT | Surface 2
 WEAK Amazon Kindle Fire HDX 8.9 | Amazon Fire HDX 8.9 (2014)
 WEAK Kobo Libra H2O | Kobo Libra 2 | Kobo Libra Colour
 Galaxy Tab 4 10.1 | Galaxy Tab 4 10.1 3G | Galaxy Tab 4 10.1 LTE | Galaxy Tab 4 10.1 (2015)
-WEAK Galaxy Tab 3 10.1 P5200 | Galaxy Tab 3 10.1 P5210 | Galaxy Tab 3 10.1 P5220
-WEAK Galaxy Tab 4 8.0 | Galaxy Tab 4 8.0 3G | Galaxy Tab 4 8.0 LTE
-WEAK Galaxy Tab 4 7.0 | Galaxy Tab 4 7.0 3G | Galaxy Tab 4 7.0 LTE
-WEAK Galaxy Tab S 10.5 | Galaxy Tab S 10.5 LTE
+Galaxy Tab 3 10.1 P5200 | Galaxy Tab 3 10.1 P5210 | Galaxy Tab 3 10.1 P5220
+Galaxy Tab 4 8.0 | Galaxy Tab 4 8.0 3G | Galaxy Tab 4 8.0 LTE
+Galaxy Tab 4 7.0 | Galaxy Tab 4 7.0 3G | Galaxy Tab 4 7.0 LTE
+Galaxy Tab S 10.5 | Galaxy Tab S 10.5 LTE
 Garmin fenix 7 | Garmin fenix 7 Pro
 Garmin fenix 7X | Garmin fenix 7X Pro
 WEAK Garmin fenix 7X | Garmin fenix 7X Pro | Garmin epix Pro (Gen 2) 51mm
@@ -392,8 +392,8 @@ WEAK Honor Pad X9 | Honor Pad X8 Pro
 WEAK Huawei MatePad Pro 10.8 (2019) | Huawei MatePad Pro 10.8 (2021)
 WEAK Lenovo Tab P11 Pro Gen 2 | Lenovo Pad Pro 2022
 WEAK Galaxy Tab S6 | Galaxy Tab S6 5G
-WEAK Galaxy Tab 2 10.1 P5100 | Galaxy Tab 2 10.1 P5110
-WEAK Galaxy Tab 2 7.0 P3100 | Galaxy Tab 2 7.0 P3110
+Galaxy Tab 2 10.1 P5100 | Galaxy Tab 2 10.1 P5110
+Galaxy Tab 2 7.0 P3100 | Galaxy Tab 2 7.0 P3110
 Boox Note Air6 C | Boox Note Air5 C
 WEAK Boox Go 7 | Boox Go Color 7 | Boox Go Color 7 Gen II | Boox Page
 WEAK Boox Go 10.3 | Boox Go 10.3 Gen II | Boox Go 10.3 Gen II Lumi
