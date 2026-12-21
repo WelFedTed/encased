@@ -1,0 +1,9 @@
+def S(n,u): return {"name":n,"url":u}
+# Amazon listings found through web search (Amazon's robots.txt blocks AI crawlers, so its pages were not read directly).
+A="https://www.amazon.com/"; U="https://www.amazon.co.uk/"; US="https://us.amazon.com/"; I="https://www.amazon.in/"
+R=[
+(["Galaxy Grand I9080","Galaxy Grand I9082","Galaxy Grand Neo"],0,[S("Amazon (AnoKe)",A+"Galaxy-I9060C-AnoKe-Protective-Samsung/dp/B00LLEKVO4"),S("Amazon India (Heartly)",I+"Heartly-Armor-Samsung-Grand-I9082/dp/B00N5KFRZU"),S("Amazon India (KPH)",I+"KPH-Luxury-Mirror-Acrylic-Samsung/dp/B01I87MIWY"),S("Amazon India (Calitez)",I+"Calitez-Mercury-Wallet-Samsung-Galaxy/dp/B01DSU08GY")],"Many makers sell one case for all three, and the sizes match within 0.2 mm"),
+(["nubia Z70 Ultra","nubia Z70S Ultra"],0,[S("Amazon (QUIETIP)",A+"QUIETIP-Compatible-Protector-Shockproof-Protection/dp/B0DPXK8SXP"),S("Amazon (Cresee)",A+"Cresee-Crystal-Flexible-Bumper-Shock-Proof/dp/B0DRNW3YZB"),S("Amazon (DAYJOY)",A+"DAYJOY-Compatible-Shockproof-Kickstand-Rotatable/dp/B0GKX9PYKT")],"Three makers sell one case for both, and the sizes are identical"),
+(["Galaxy S5 mini","Galaxy S5 mini Duos"],0,[S("Amazon (Cadorabo TPU)",A+"Cadorabo-Samsung-Galaxy-Metallic-Design/dp/B0746S9RBR"),S("Amazon (Cadorabo flip)",A+"Cadorabo-Samsung-Galaxy-Design-SCTRUCTURE/dp/B00NMJZGN2"),S("Amazon (Cadorabo book case)",A+"Cadorabo-Samsung-Galaxy-Classy-Metallic/dp/B075FB9GT8")],"One maker sells several product lines for both, and the sizes are identical"),
+(["BlackBerry Curve 9220","BlackBerry Curve 9320"],0,[S("Amazon (BlackBerry flip shell)",A+"BlackBerry-Leather-Flip-Shell-Curve/dp/B008OMQFQE"),S("Amazon (OtterBox Commuter)",A+"OtterBox-Commuter-Case-Motorola-RAZR/dp/B009NY9UIM"),S("Amazon UK (OtterBox Commuter)",U+"OtterBox-Commuter-BlackBerry-Curve-Glacier/dp/B00A8U6LGY")],"BlackBerry and OtterBox sell one case for both, and the sizes are identical"),
+]

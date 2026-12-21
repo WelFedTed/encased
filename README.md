@@ -10,7 +10,7 @@
 - **Works offline:** once opened, the site and catalogue are cached.
 - **Data downloads:** case groups, models and brands as CSV or JSON in [`docs/data/`](docs/data).
 
-The catalogue has 12,429 case groups covering 13,432 models from 157 brands: phones (including flip and feature phones), tablets, e-readers, wearables, handheld consoles, MacBooks and earbuds.
+The catalogue has 12,424 case groups covering 13,432 models from 157 brands: phones (including flip and feature phones), tablets, e-readers, wearables, handheld consoles, MacBooks and earbuds.
 
 ## Codes
 

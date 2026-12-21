@@ -148,7 +148,7 @@ WEAK iPhone 6 | iPhone 6s | iPhone 7 | iPhone 8 | iPhone SE (2nd gen) | iPhone S
 Galaxy Note20 Ultra | Galaxy Note20 Ultra 5G
 Galaxy Note20 | Galaxy Note20 5G
 Galaxy Note7 | Galaxy Note FE
-WEAK Galaxy S5 mini | Galaxy S5 mini Duos
+Galaxy S5 mini | Galaxy S5 mini Duos
 I9300 Galaxy S III | I9300I Galaxy S3 Neo
 WEAK Galaxy S5 | Galaxy S5 Neo | Galaxy S5 Plus
 WEAK I8190 Galaxy S III mini | I8200 Galaxy S III mini VE
@@ -331,7 +331,7 @@ Honor X9b | Honor Magic6 Lite
 WEAK Realme 7 (Asia) | Realme Narzo 20 Pro
 Realme C11 (2021) | Realme C20
 WEAK iPod classic | iPod (5th gen, video)
-WEAK Galaxy Grand I9080 | Galaxy Grand I9082 | Galaxy Grand Neo
+Galaxy Grand I9080 | Galaxy Grand I9082 | Galaxy Grand Neo
 Galaxy J7 Prime | Galaxy On7 (2016) | Galaxy J7 Prime 2
 WEAK Galaxy J4+ | Galaxy J6+
 Retroid Pocket 5 | Retroid Pocket G2
@@ -365,7 +365,7 @@ BlackBerry Torch 9850 | BlackBerry Torch 9860
 BlackBerry Curve 9350 | BlackBerry Curve 9360 | BlackBerry Curve 9370
 WEAK BlackBerry Storm2 9520 | BlackBerry Storm2 9550
 WEAK BlackBerry Tour 9630 | BlackBerry Bold 9650
-WEAK BlackBerry Curve 9220 | BlackBerry Curve 9320
+BlackBerry Curve 9220 | BlackBerry Curve 9320
 WEAK BlackBerry Pearl 8120 | BlackBerry Pearl 8130
 WEAK BlackBerry 8800 | BlackBerry 8830 World Edition
 Nokia G42 | Nokia G310
@@ -626,7 +626,7 @@ Huawei P60 | Huawei P60 Pro
 OnePlus Nord CE3 | Oppo K11
 Honor Magic6 Lite | Honor X50 | Honor X9b
 vivo iQOO Neo9 | vivo iQOO Neo9 Pro
-WEAK nubia Z70 Ultra | nubia Z70S Ultra
+nubia Z70 Ultra | nubia Z70S Ultra
 vivo X9 | vivo X9s
 WEAK vivo Z1 | vivo Z1i
 WEAK Meizu 18 | Meizu 18s
