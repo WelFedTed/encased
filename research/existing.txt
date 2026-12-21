@@ -919,3 +919,7 @@ Garmin fenix 5X | Garmin fenix 5X Plus
 Garmin Forerunner 165 | Garmin Forerunner 165 Music
 Garmin Forerunner 45 | Garmin Swim 2
 WEAK Garmin Instinct 2S | Garmin Instinct 2S Solar
+Garmin Descent G1 | Garmin Descent G1 Solar | Garmin Descent G2
+Garmin Instinct 3 AMOLED 50mm | Garmin Instinct 3 Solar 50mm
+Garmin fenix 7 | Garmin fenix 7 Solar | Garmin fenix 7 Sapphire Solar
+WEAK Garmin fenix 7 | Garmin epix (Gen 2) | Garmin fenix E 47mm
