@@ -336,7 +336,7 @@ WEAK Galaxy J4+ | Galaxy J6+
 Retroid Pocket 5 | Retroid Pocket G2
 Retroid Pocket 4 | Retroid Pocket 4 Pro
 Retroid Pocket 3 | Retroid Pocket 3+
-WEAK Anbernic RG353V | Anbernic RG353VS
+Anbernic RG353V | Anbernic RG353VS
 WEAK Anbernic RG35XX | Anbernic RG35XX Plus
 Amazfit GTR 3 | Amazfit GTR 3 Pro
 nubia Red Magic 8 Pro | nubia Red Magic 8S Pro
@@ -939,3 +939,6 @@ Anbernic RG353P | Anbernic RG353PS
 Razer Edge | Razer Edge 5G
 Boox Tab Ultra | Boox Tab Ultra C | Boox Tab Ultra C Pro
 Boox Nova Air | Boox Nova Air C
+Anbernic RG351P | Anbernic RG351M
+Anbernic RG ARC-D | Anbernic RG ARC-S
+Boox Note Air | Boox Note Air2 | Boox Note Air2 Plus
