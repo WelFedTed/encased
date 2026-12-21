@@ -2669,26 +2669,25 @@ C-GOO-3009,Google,Wearable,Shared,Fitbit Alta; Fitbit Alta HR,2016-02,SUPCASE an
 C-GOO-3010,Google,Wearable,Single,Fitbit Charge 2,2016-08,,measure,
 C-GOO-3011,Google,Wearable,Single,Fitbit Ionic,2017-08,,,
 C-GOO-3012,Google,Wearable,Single,Fitbit Ace,2018-03,,measure,
-C-GOO-3013,Google,Wearable,Single,Fitbit Versa,2018-03,One case names the Versa and Versa Lite,,https://www.bestbuy.ca/en-ca/product/strapsco-alloy-metal-protective-case-guard-with-rhinestones-for-fitbit-versa-versa-lite-black/15200101
+C-GOO-3013,Google,Wearable,Shared,Fitbit Versa; Fitbit Versa Lite,2018-03,"SUPCASE and other makers sell one case for both, and the sizes are identical",,https://www.ebay.com/itm/312897465641 https://www.walmart.com/ip/TSV-Silicone-Protective-TPU-Shell-Case-Screen-Protector-Frame-Cover-For-Fitbit-Versa-Versa-2-Versa-Lite-Watch/155723887
 C-GOO-3014,Google,Wearable,Shared,Fitbit Charge 3; Fitbit Charge 4,2018-08,Many makers sell one bumper for both,measure,https://www.amazon.com/Kimiyaki-Compatible-Protector-Protective-Accessories/dp/B0GJ51JNMH https://www.amazon.com/NANW-Compatible-All-Around-Protective-Accessories/dp/B089FGC46Z https://www.amazon.com/Compatible-Charge-Protector-Valband-Scratch-Proof/dp/B07P81J4Y7 https://www.amazon.com/Tensea-Compatible-Fitbit-Charge-Protector/dp/B08D6G7PBS
 C-GOO-3015,Google,Wearable,Single,Fitbit Ace 2,2019-03,,measure,
 C-GOO-3016,Google,Wearable,Single,Fitbit Inspire,2019-03,,,
 C-GOO-3017,Google,Wearable,Single,Fitbit Inspire HR,2019-03,"One flexible case listing names the Inspire 3, 2 and HR",,https://www.bestbuy.ca/en-ca/product/3-pack-case-compatible-with-fitbit-inspire-3-2-hr-flexible-soft-full-around-watch-screen-protector-tpu-case/19922902
-C-GOO-3018,Google,Wearable,Single,Fitbit Versa Lite,2019-03,One case names the Versa and Versa Lite,,https://www.bestbuy.ca/en-ca/product/strapsco-alloy-metal-protective-case-guard-with-rhinestones-for-fitbit-versa-versa-lite-black/15200101
-C-GOO-3019,Google,Wearable,Single,Fitbit Versa 2,2019-08,,,
-C-GOO-3020,Google,Wearable,Single,Fitbit Inspire 2,2020-08,"One flexible case listing names the Inspire 3, 2 and HR",,https://www.bestbuy.ca/en-ca/product/3-pack-case-compatible-with-fitbit-inspire-3-2-hr-flexible-soft-full-around-watch-screen-protector-tpu-case/19922902
-C-GOO-3021,Google,Wearable,Shared,Fitbit Sense; Fitbit Versa 3,2020-08,Spigen sells one case for the Fitbit Sense and Versa 3,,https://partners.spigen.com/products/fitbit-versa-3-case-ultra-hybrid
-C-GOO-3022,Google,Wearable,Single,Fitbit Ace 3,2021-03,,,
-C-GOO-3023,Google,Wearable,Single,Fitbit Luxe,2021-04,,,
-C-GOO-3024,Google,Wearable,Shared,Fitbit Charge 5; Fitbit Charge 6,2021-08,"Many makers sell one bumper for both, and the sizes match within 0.3 mm",,https://www.amazon.com/Fintie-Compatible-Full-Around-Protector-Accessories/dp/B09M2TKGYQ https://www.amazon.com/Simpeak-Protector-Compatible-Smartwatch-Protection/dp/B09JWJK9DW https://www.amazon.com/Lamshaw-All-Around-Protective-Compatible-Smartwatch/dp/B0CKDYQM7N https://www.amazon.com/LIANCGJUE-Protector-Protective-Compatible-Smartwatch/dp/B0DGFZXJVG
-C-GOO-3025,Google,Wearable,Single,Fitbit Inspire 3,2022-08,"One flexible case listing names the Inspire 3, 2 and HR",,https://www.bestbuy.ca/en-ca/product/3-pack-case-compatible-with-fitbit-inspire-3-2-hr-flexible-soft-full-around-watch-screen-protector-tpu-case/19922902
-C-GOO-3026,Google,Wearable,Shared,Fitbit Sense 2; Fitbit Versa 4,2022-08,Spigen sells one case for the Fitbit Versa 4 and Sense 2,,https://spigen.in/products/spigen-ultra-hybrid-case-cover-for-fitbit-versa-4-sense-2-crystal-clear-watch-not-included
-C-GOO-3027,Google,Wearable,Shared,Pixel Watch 41mm; Pixel Watch 2 41mm; Pixel Watch 3 41mm,2022-10,"Spigen sells one 41mm case for the Pixel Watch 3, 2 and 1",,https://www.jbhifi.com.au/products/spigen-google-pixel-watch-3-41mm-2-1-liquid-air-case-black https://www.bestbuy.ca/en-ca/product/spigen-liquid-air-designed-for-google-pixel-watch-3-2-1-41mm-case-anti-scratch-protective-soft-tpu-cover/19458419
-C-GOO-3028,Google,Wearable,Single,Fitbit Ace LTE,2024-05,,,
-C-GOO-3029,Google,Wearable,Single,Pixel Watch 3 45mm,2024-08,,,
-C-GOO-3030,Google,Wearable,Shared,Pixel Watch 4 41mm; Pixel Watch 5 41mm,2025-08,"Google sells Spigen's Liquid Air for the Pixel Watch 4 and 5, in 41mm and 45mm",,https://store.google.com/us/product/spigen_liquid_air_pixel_watch_4?hl=en-US
-C-GOO-3031,Google,Wearable,Shared,Pixel Watch 4 45mm; Pixel Watch 5 45mm,2025-08,"Google sells Spigen's Liquid Air for the Pixel Watch 4 and 5, in 41mm and 45mm",,https://store.google.com/us/product/spigen_liquid_air_pixel_watch_4?hl=en-US
-C-GOO-3032,Google,Wearable,Single,Google Fitbit Edge,2026-10,,measure,
+C-GOO-3018,Google,Wearable,Single,Fitbit Versa 2,2019-08,,,
+C-GOO-3019,Google,Wearable,Single,Fitbit Inspire 2,2020-08,"One flexible case listing names the Inspire 3, 2 and HR",,https://www.bestbuy.ca/en-ca/product/3-pack-case-compatible-with-fitbit-inspire-3-2-hr-flexible-soft-full-around-watch-screen-protector-tpu-case/19922902
+C-GOO-3020,Google,Wearable,Shared,Fitbit Sense; Fitbit Versa 3,2020-08,Spigen sells one case for the Fitbit Sense and Versa 3,,https://partners.spigen.com/products/fitbit-versa-3-case-ultra-hybrid
+C-GOO-3021,Google,Wearable,Single,Fitbit Ace 3,2021-03,,,
+C-GOO-3022,Google,Wearable,Single,Fitbit Luxe,2021-04,,,
+C-GOO-3023,Google,Wearable,Shared,Fitbit Charge 5; Fitbit Charge 6,2021-08,"Many makers sell one bumper for both, and the sizes match within 0.3 mm",,https://www.amazon.com/Fintie-Compatible-Full-Around-Protector-Accessories/dp/B09M2TKGYQ https://www.amazon.com/Simpeak-Protector-Compatible-Smartwatch-Protection/dp/B09JWJK9DW https://www.amazon.com/Lamshaw-All-Around-Protective-Compatible-Smartwatch/dp/B0CKDYQM7N https://www.amazon.com/LIANCGJUE-Protector-Protective-Compatible-Smartwatch/dp/B0DGFZXJVG
+C-GOO-3024,Google,Wearable,Single,Fitbit Inspire 3,2022-08,"One flexible case listing names the Inspire 3, 2 and HR",,https://www.bestbuy.ca/en-ca/product/3-pack-case-compatible-with-fitbit-inspire-3-2-hr-flexible-soft-full-around-watch-screen-protector-tpu-case/19922902
+C-GOO-3025,Google,Wearable,Shared,Fitbit Sense 2; Fitbit Versa 4,2022-08,Spigen sells one case for the Fitbit Versa 4 and Sense 2,,https://spigen.in/products/spigen-ultra-hybrid-case-cover-for-fitbit-versa-4-sense-2-crystal-clear-watch-not-included
+C-GOO-3026,Google,Wearable,Shared,Pixel Watch 41mm; Pixel Watch 2 41mm; Pixel Watch 3 41mm,2022-10,"Spigen sells one 41mm case for the Pixel Watch 3, 2 and 1",,https://www.jbhifi.com.au/products/spigen-google-pixel-watch-3-41mm-2-1-liquid-air-case-black https://www.bestbuy.ca/en-ca/product/spigen-liquid-air-designed-for-google-pixel-watch-3-2-1-41mm-case-anti-scratch-protective-soft-tpu-cover/19458419
+C-GOO-3027,Google,Wearable,Single,Fitbit Ace LTE,2024-05,,,
+C-GOO-3028,Google,Wearable,Single,Pixel Watch 3 45mm,2024-08,,,
+C-GOO-3029,Google,Wearable,Shared,Pixel Watch 4 41mm; Pixel Watch 5 41mm,2025-08,"Google sells Spigen's Liquid Air for the Pixel Watch 4 and 5, in 41mm and 45mm",,https://store.google.com/us/product/spigen_liquid_air_pixel_watch_4?hl=en-US
+C-GOO-3030,Google,Wearable,Shared,Pixel Watch 4 45mm; Pixel Watch 5 45mm,2025-08,"Google sells Spigen's Liquid Air for the Pixel Watch 4 and 5, in 41mm and 45mm",,https://store.google.com/us/product/spigen_liquid_air_pixel_watch_4?hl=en-US
+C-GOO-3031,Google,Wearable,Single,Google Fitbit Edge,2026-10,,measure,
 C-GOO-6001,Google,Earbuds,Single,Pixel Buds (2nd gen),2020-04,"Some covers are sold for both, but Google Store cases list only the A-Series",,https://www.bestbuy.ca/en-ca/product/silicone-case-compatible-with-google-pixel-buds-a-series-google-pixel-buds-2-protective-cover-with-carabiner/19502667
 C-GOO-6002,Google,Earbuds,Single,Pixel Buds A-Series,2021-06,"Some covers are sold for both, but Google Store cases list only the A-Series",,https://www.bestbuy.ca/en-ca/product/silicone-case-compatible-with-google-pixel-buds-a-series-google-pixel-buds-2-protective-cover-with-carabiner/19502667
 C-GOO-6003,Google,Earbuds,Single,Pixel Buds Pro,2022-07,,,
@@ -5330,16 +5329,15 @@ C-MIC-1022,Microsoft,Phone,Single,Microsoft Lumia 950 XL Dual SIM,2015-10,,,
 C-MIC-1023,Microsoft,Phone,Single,Microsoft Lumia 650,2016-02,,,
 C-MIC-1024,Microsoft,Phone,Single,Surface Duo,2020-09,,,
 C-MIC-1025,Microsoft,Phone,Single,Surface Duo 2,2021-10,,,
-C-MIC-2001,Microsoft,Tablet,Single,Surface RT,2012-10,Only Fintie's folio names the Surface RT and Surface 2 together,,https://www.desertcart.com.sa/products/1134038-fintie-folio-case-for-microsoft-surface-rt-surface-2-10.md
+C-MIC-2001,Microsoft,Tablet,Shared,Surface RT; Surface 2,2012-10,Fintie and another maker sell one case for both,,https://www.walmart.com/ip/Fintie-Microsoft-Surface-RT-Surface-2-10-6-inch-Tablet-Folio-Case-Slim-Fit-PU-Leather-Stand-Cover-Black/38571695 https://www.ebay.com/itm/PU-Leather-Case-Cover-for-Microsoft-Surface-RT-Surface-2-10-6-Windows-8-/191720839215
 C-MIC-2002,Microsoft,Tablet,Shared,Surface Pro; Surface Pro 2,2013-02,MoKo and SHEROX each sell one folio for the Surface Pro and Pro 2,,https://www.windowscentral.com/moko-detachable-rotary-case-surface-pro-review https://www.desertcart.co/products/178263986
-C-MIC-2003,Microsoft,Tablet,Single,Surface 2,2013-10,Only Fintie's folio names the Surface RT and Surface 2 together,,https://www.desertcart.com.sa/products/1134038-fintie-folio-case-for-microsoft-surface-rt-surface-2-10.md
-C-MIC-2004,Microsoft,Tablet,Single,Surface Pro 3,2014-06,,,
-C-MIC-2005,Microsoft,Tablet,Single,Surface 3,2015-05,,,
-C-MIC-2006,Microsoft,Tablet,Shared,Surface Pro 4; Surface Pro 5; Surface Pro 6; Surface Pro 7; Surface Pro 7+,2015-10,UAG sells one case for the Surface Pro 4 to Pro 7,,https://www.bestbuy.com/site/uag-case-for-microsoft-surface-pro-surface-pro-4-surface-pro-5-surface-pro-6-and-surface-pro-7-black/4635400.p https://www.bestbuy.ca/en-ca/product/case-for-surface-pro-7-plus-2021-pro-7-pro-6-pro-5-pro-4-pro-lte-with-pencil-holder-stand-hand/19878960
-C-MIC-2007,Microsoft,Tablet,Shared,Surface Go; Surface Go 2; Surface Go 3; Surface Go 4,2018-08,The Joy Factory sells one case for all four Surface Go models,,https://www.bestbuy.ca/en-ca/product/the-joy-factory-axtion-go-mp-for-surface-go-4-go-3-go-2-go-cwm404mp/19336343 https://www.bestbuy.com/site/saharacase-protective-case-for-microsoft-surface-go-4-surface-go-3-and-surface-go-2-black/6429219.p
-C-MIC-2008,Microsoft,Tablet,Single,Surface Pro X,2019-10,,,
-C-MIC-2009,Microsoft,Tablet,Shared,Surface Pro 8; Surface Pro 9; Surface Pro 10; Surface Pro 11,2021-10,"Cases are sold for the 13in Surface Pro 8, 9, 10 and 11",measure,https://www.bestbuy.ca/en-ca/product/case-updated-version-fit-microsoft-surface-pro-11-10-9-8-13-inch-all-in-one-rugged-case-compatible-with-type-cover-keyboards-transparent-amp-purple/19711427
-C-MIC-2010,Microsoft,Tablet,Single,Surface Pro 12-inch,2025-05,,,
+C-MIC-2003,Microsoft,Tablet,Single,Surface Pro 3,2014-06,,,
+C-MIC-2004,Microsoft,Tablet,Single,Surface 3,2015-05,,,
+C-MIC-2005,Microsoft,Tablet,Shared,Surface Pro 4; Surface Pro 5; Surface Pro 6; Surface Pro 7; Surface Pro 7+,2015-10,UAG sells one case for the Surface Pro 4 to Pro 7,,https://www.bestbuy.com/site/uag-case-for-microsoft-surface-pro-surface-pro-4-surface-pro-5-surface-pro-6-and-surface-pro-7-black/4635400.p https://www.bestbuy.ca/en-ca/product/case-for-surface-pro-7-plus-2021-pro-7-pro-6-pro-5-pro-4-pro-lte-with-pencil-holder-stand-hand/19878960
+C-MIC-2006,Microsoft,Tablet,Shared,Surface Go; Surface Go 2; Surface Go 3; Surface Go 4,2018-08,The Joy Factory sells one case for all four Surface Go models,,https://www.bestbuy.ca/en-ca/product/the-joy-factory-axtion-go-mp-for-surface-go-4-go-3-go-2-go-cwm404mp/19336343 https://www.bestbuy.com/site/saharacase-protective-case-for-microsoft-surface-go-4-surface-go-3-and-surface-go-2-black/6429219.p
+C-MIC-2007,Microsoft,Tablet,Single,Surface Pro X,2019-10,,,
+C-MIC-2008,Microsoft,Tablet,Shared,Surface Pro 8; Surface Pro 9; Surface Pro 10; Surface Pro 11,2021-10,"Cases are sold for the 13in Surface Pro 8, 9, 10 and 11",measure,https://www.bestbuy.ca/en-ca/product/case-updated-version-fit-microsoft-surface-pro-11-10-9-8-13-inch-all-in-one-rugged-case-compatible-with-type-cover-keyboards-transparent-amp-purple/19711427
+C-MIC-2009,Microsoft,Tablet,Single,Surface Pro 12-inch,2025-05,,,
 C-MIT-1001,Mitac,Phone,Single,Mitac MIO 8870,2004-11,,,
 C-MIT-1002,Mitac,Phone,Single,Mitac MIO A701,2005-08,,,
 C-MIT-1003,Mitac,Phone,Single,Mitac MIO A702,2007-09,,,
@@ -7681,22 +7679,21 @@ C-POL-3005,Polar,Wearable,Single,Polar M600,2016-08,,measure,
 C-POL-3006,Polar,Wearable,Single,Polar M430,2017-03,,measure,
 C-POL-3007,Polar,Wearable,Single,Polar A370,2017-09,,measure,
 C-POL-3008,Polar,Wearable,Single,Polar Vantage V,2018-09,,,
-C-POL-3009,Polar,Wearable,Single,Polar Vantage M,2018-12,One listing names one case for both,,https://www.amazon.com/Protective-Transparent-Anti-Fall-Protector-Vantage/dp/B0CN2SQ5DS
+C-POL-3009,Polar,Wearable,Shared,Polar Vantage M; Polar Vantage M2,2018-12,Several sellers list one case for both,,https://www.walmart.com/ip/Screen-Protector-for-Polar-Vantage-M-M2-Housing-Sleeve-Bumper-Watch-Cover-Shell/572107306 https://www.ebay.com/itm/353939310879 https://www.ebay.com/itm/396892889820
 C-POL-3010,Polar,Wearable,Single,Polar Ignite,2019-08,,,
 C-POL-3011,Polar,Wearable,Single,Polar Grit X,2020-06,,,
 C-POL-3012,Polar,Wearable,Single,Polar Unite,2020-08,,,
 C-POL-3013,Polar,Wearable,Single,Polar Vantage V2,2020-12,,,
-C-POL-3014,Polar,Wearable,Single,Polar Vantage M2,2021-05,One listing names one case for both,,https://www.amazon.com/Protective-Transparent-Anti-Fall-Protector-Vantage/dp/B0CN2SQ5DS
-C-POL-3015,Polar,Wearable,Single,Polar Ignite 2,2021-06,,,
-C-POL-3016,Polar,Wearable,Single,Polar Grit X Pro,2021-11,,,
-C-POL-3017,Polar,Wearable,Single,Polar Pacer Pro,2022-06,,,
-C-POL-3018,Polar,Wearable,Single,Polar Pacer,2022-07,,,
-C-POL-3019,Polar,Wearable,Single,Polar Ignite 3,2022-11,,,
-C-POL-3020,Polar,Wearable,Single,Polar Vantage V3,2023-10,,,
-C-POL-3021,Polar,Wearable,Single,Polar Grit X2 Pro,2024-04,,,
-C-POL-3022,Polar,Wearable,Single,Polar Vantage M3,2024-10,,,
-C-POL-3023,Polar,Wearable,Single,Polar Grit X2,2025-06,,,
-C-POL-3024,Polar,Wearable,Single,Polar Street X,2026-03,,measure,
+C-POL-3014,Polar,Wearable,Single,Polar Ignite 2,2021-06,,,
+C-POL-3015,Polar,Wearable,Single,Polar Grit X Pro,2021-11,,,
+C-POL-3016,Polar,Wearable,Single,Polar Pacer Pro,2022-06,,,
+C-POL-3017,Polar,Wearable,Single,Polar Pacer,2022-07,,,
+C-POL-3018,Polar,Wearable,Single,Polar Ignite 3,2022-11,,,
+C-POL-3019,Polar,Wearable,Single,Polar Vantage V3,2023-10,,,
+C-POL-3020,Polar,Wearable,Single,Polar Grit X2 Pro,2024-04,,,
+C-POL-3021,Polar,Wearable,Single,Polar Vantage M3,2024-10,,,
+C-POL-3022,Polar,Wearable,Single,Polar Grit X2,2025-06,,,
+C-POL-3023,Polar,Wearable,Single,Polar Street X,2026-03,,measure,
 C-POS-1001,Posh,Phone,Single,Posh Orion Pro X500,2014-01,,,
 C-POS-1002,Posh,Phone,Single,Posh Orion S450,2014-01,,measure,
 C-POS-1003,Posh,Phone,Single,Posh Lynx A100,2014-02,,,

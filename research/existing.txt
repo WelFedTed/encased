@@ -159,7 +159,7 @@ Xiaomi Mi Band 4 | Xiaomi Mi Band 5 | Xiaomi Mi Smart Band 6
 WEAK Xiaomi Mi Band 3 | Xiaomi Mi Band 4
 Huawei Band 8 | Huawei Band 9
 Fitbit Alta | Fitbit Alta HR
-WEAK Fitbit Versa | Fitbit Versa Lite
+Fitbit Versa | Fitbit Versa Lite
 Garmin Forerunner 245 | Garmin Forerunner 245 Music
 WEAK Galaxy Tab S7 | Galaxy Tab S9
 WEAK Apple Watch SE 3 44mm | Apple Watch Series 9 45mm
@@ -237,7 +237,7 @@ Motorola Edge 30 Ultra | Moto X30 Pro
 Kindle Scribe (3rd gen) | Kindle Scribe Colorsoft | Kindle Scribe (no front light)
 Galaxy Tab Active5 | Galaxy Tab Active3
 Surface Pro | Surface Pro 2
-WEAK Surface RT | Surface 2
+Surface RT | Surface 2
 Amazon Kindle Fire HDX 8.9 | Amazon Fire HDX 8.9 (2014)
 WEAK Kobo Libra H2O | Kobo Libra 2 | Kobo Libra Colour
 Galaxy Tab 4 10.1 | Galaxy Tab 4 10.1 3G | Galaxy Tab 4 10.1 LTE | Galaxy Tab 4 10.1 (2015)
@@ -927,7 +927,7 @@ Garmin fenix 7S | Garmin fenix 7S Solar | Garmin fenix 7S Sapphire Solar
 Garmin vivomove Luxe | Garmin vivomove Style
 WEAK Xiaomi Watch Color 2 | Xiaomi Watch S1 Active
 WEAK Redmi Watch | Xiaomi Mi Watch Lite
-WEAK Polar Vantage M | Polar Vantage M2
+Polar Vantage M | Polar Vantage M2
 WEAK Huawei Watch GT Runner | Huawei Watch GT 3 SE
 Boox Note Air3 | Boox Note Air3 C | Boox Note Air4 C
 Boox Go 7 | Boox Go Color 7 | Boox Go Color 7 Gen II
