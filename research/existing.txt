@@ -925,3 +925,6 @@ Garmin fenix 7 | Garmin fenix 7 Solar | Garmin fenix 7 Sapphire Solar
 WEAK Garmin fenix 7 | Garmin epix (Gen 2) | Garmin fenix E 47mm
 Garmin fenix 7X | Garmin fenix 7X Solar | Garmin fenix 7X Sapphire Solar
 Garmin fenix 7S | Garmin fenix 7S Solar | Garmin fenix 7S Sapphire Solar
+Garmin vivomove Luxe | Garmin vivomove Style
+WEAK Xiaomi Watch Color 2 | Xiaomi Watch S1 Active
+WEAK Redmi Watch | Xiaomi Mi Watch Lite
