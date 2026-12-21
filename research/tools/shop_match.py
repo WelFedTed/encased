@@ -1,6 +1,7 @@
 """Match whole shop product lists against the catalogue, to find cases sold for two or more models.
 Usage: py -X utf8 research/tools/shop_match.py DIR   (DIR holds the saved sitemaps: hs1/hs2.xml homescreen.pl,
-mt1/mt2.xml mytrendyphone.co.uk, sub*.xml vopmart.com and giztop.com). Writes DIR/new.json.
+mt1/mt2.xml mytrendyphone.co.uk, sub*.xml vopmart.com and giztop.com,
+gen_*.xml any other shop whose product addresses name the models). Writes DIR/new.json.
 Output needs vetting by hand: glass, pouches and misread names (such as Buds 4 read as Buds) get through."""
 import re,html,json,collections,sys
 R=''; H=sys.argv[1]
@@ -65,8 +66,13 @@ for f in sorted(glob.glob(H+'/sub*.xml')):
         s=html.unescape(html.unescape(t.group(1))) if t else u.rsplit('/',1)[1].replace('-',' ').replace('.html','')
         s=re.sub(r'<!\[CDATA\[|\]\]>','',s)
         P.append(('vopmart' if 'vopmart' in u else 'giztop',u,s))
+for f in sorted(glob.glob(H+'/gen_*.xml')):
+    # Any other shop sitemap: the product name is read from the last part of each address.
+    for u in re.findall(r'<loc>([^<]*)',open(f,encoding='utf-8',errors='replace').read()):
+        s=u.rstrip('/').rsplit('/',1)[1]; s=re.sub(r'\.html?$','',s); s=re.sub(r'-\d{4,}$','',s)
+        P.append((u.split('/')[2].replace('www.',''),u,s.replace('-',' ')))
 BAD=re.compile(r'glass|szk|folia|film|protector|protection lens|lens|charg|cable|strap|band\b|battery|flex|lcd|display|holder|stylus|pencil|sticker|hydro|paperscreen|foil|mount|adapter|speaker|sim |tray|housing|back cover battery|pouch|universal|skin sticker|diamond|keyboard cover|hofi|whitestone|screen|arm|belt',re.I)
-GOOD=re.compile(r'armor|case|cover|etui|flip|wallet|folio|shield|tpu|silicon|bumper|book|skin|smooth|magsafe|frosted|hybrid|leather|wozinsky|spigen|ringke|nillkin|dux|tech protect|uag|otterbox|crong|bizon',re.I)
+GOOD=re.compile(r'armor|case|h[uü]e?lle|hoes|cover|etui|flip|wallet|folio|shield|tpu|silicon|bumper|book|skin|smooth|magsafe|frosted|hybrid|leather|wozinsky|spigen|ringke|nillkin|dux|tech protect|uag|otterbox|crong|bizon',re.I)
 def main():
     S=collections.defaultdict(list)
     for sh,u,t in P:
