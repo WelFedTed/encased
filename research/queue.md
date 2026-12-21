@@ -125,3 +125,4 @@ Still to do:
 - Next: the remaining weak notes in build/fits.json, newest first.
 - Round 27: 12 more searches, 11 upgrades. Redmi A1+ / A2+ / Poco C50 / C51 still have only one Amazon listing.
 - Round 28: 16 more searches, 13 upgrades. Still weak: OnePlus Nord CE4 / Ace 3V (most listings say CE4 only), Galaxy J4+ / J6+ (no listing names both), Redmi 9A Sport / 9i Sport (one listing).
+- Round 29: 16 more searches, 14 upgrades. Weak: Huawei Y6p / Honor 9A (one case and a pouch), Galaxy M13 4G with F13 (many sellers, but the M13 shares a group with the M23 / F23 and only one listing names all four), vivo Y100 with iQOO Z7 (one seller).
