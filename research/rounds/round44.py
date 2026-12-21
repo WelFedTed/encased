@@ -1,0 +1,8 @@
+def S(n,u): return {"name":n,"url":u}
+# Amazon listings found through web search (Amazon's robots.txt blocks AI crawlers, so its pages were not read directly).
+A="https://www.amazon.com/"; U="https://www.amazon.co.uk/"; US="https://us.amazon.com/"; I="https://www.amazon.in/"
+R=[
+(["OnePlus Nord N200 5G","Oppo A93 5G","Oppo A54 5G","Oppo A74 5G"],0,[S("Amazon (MaiJin)",A+"Compatible-Kickstand-Shockproof-Bumper-Magnetic/dp/B09C1KGK9Y"),S("Amazon (Vavies)",A+"Vavies-OnePlus-DE2117-Protective-Shockproof/dp/B0DP432GVN"),S("Amazon (nincyee)",A+"nincyee-Shockproof-Quicksand-Transparent-Kickstand/dp/B0BWY9QXML"),S("Amazon (2 in 1 case)",A+"Compatible-Cover-OnePlus-Layer-Protective/dp/B0CC2W34S6"),S("Amazon India (YUYOG)",I+"Protective-Compatible-Military-Dustproof-Shockproof/dp/B0BYCMYLPL")],"Many makers sell one case for all four, and the sizes match within 0.2 mm"),
+(["OnePlus Nord N20 SE","Oppo A57 4G","Oppo A77 4G"],0,[S("Amazon (USTIYA)",A+"USTIYA-OnePlus-Corners-Protective-Transparent/dp/B0BJDBRDZX"),S("Amazon (Yerebel)",US+"Yerebel-OnePlus-Flexible-Silicone-Butterfly/dp/B0DF547TXZ"),S("Amazon UK (ESTH)",U+"Protector-Rotating-Anti-Fall-Protection-Compatible-Blue-2in1/dp/B0B5Q716QD"),S("Amazon (ring stand case)",A+"Compatible-OnePlus-Stand-Phone-Cover/dp/B0CBSFNYPZ")],"Many makers sell one case for the Nord N20 SE and the Oppo A57 4G group, and the sizes match within 0.1 mm"),
+(["Honor 600 Lite","Honor 600e"],1,[S("Amazon (QUIETIP)",A+"QUIETIP-Protector-Compatible-Translucent-Protection/dp/B0GV4GGBQ1")],"Only one listing with a link names both, though the sizes are identical"),
+]

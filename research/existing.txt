@@ -527,7 +527,7 @@ Honor 200 Smart | Honor X7c
 Honor X7b | Honor X7b 5G | Honor 90 Smart
 Honor X70 | Honor X9d | Honor Magic8 Lite
 Honor X6 | Honor X8 5G | Honor 70 Lite
-WEAK Oppo A54 5G | Oppo A74 5G | Oppo A93 5G | OnePlus Nord N200 5G
+Oppo A54 5G | Oppo A74 5G | Oppo A93 5G | OnePlus Nord N200 5G
 Oppo A1 Pro | Oppo Reno8 T 5G
 Oppo A17 | Oppo A17k
 Redmi K90 | Poco F8 Pro
@@ -897,3 +897,5 @@ BlackBerry Pearl 8110 | BlackBerry Pearl 8120 | BlackBerry Pearl 8130
 BlackBerry 8800 | BlackBerry 8820 | BlackBerry 8830 World Edition
 Ulefone Power Armor 18 | Ulefone Power Armor 18T | Ulefone Power Armor 18 Ultra | Ulefone Power Armor 18T Ultra | Ulefone Power Armor 19 | Ulefone Power Armor 19T
 TCL 50 XL | TCL 50 XL NxtPaper | TCL 60 XE NxtPaper
+OnePlus Nord N20 SE | Oppo A57 4G | Oppo A77 4G
+WEAK Honor 600 Lite | Honor 600e
