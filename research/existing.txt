@@ -911,3 +911,5 @@ Amazfit T-Rex | Amazfit T-Rex Pro
 Redmi Watch 5 Active | Redmi Watch 5 Lite
 WEAK Garmin Instinct 2 | Garmin Instinct 2 Solar
 WEAK Garmin Forerunner 645 | Garmin Forerunner 645 Music
+Garmin Forerunner 255S | Garmin Forerunner 255S Music
+Garmin fenix 6S | Garmin fenix 6S Pro
