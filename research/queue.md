@@ -124,3 +124,4 @@ Still to do:
 - Seen in titles, not in the catalogue: Oppo Reno12 FS.
 - Next: the remaining weak notes in build/fits.json, newest first.
 - Round 27: 12 more searches, 11 upgrades. Redmi A1+ / A2+ / Poco C50 / C51 still have only one Amazon listing.
+- Round 28: 16 more searches, 13 upgrades. Still weak: OnePlus Nord CE4 / Ace 3V (most listings say CE4 only), Galaxy J4+ / J6+ (no listing names both), Redmi 9A Sport / 9i Sport (one listing).

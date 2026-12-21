@@ -295,8 +295,8 @@ Redmi Note 10 5G | Poco M3 Pro 5G
 Redmi 9T | Poco M3
 Redmi 12C | Poco C55
 Redmi 13 | Poco M6 4G
-WEAK Redmi Note 11E | Redmi 10 5G | Poco M4 5G
-WEAK Poco F4 GT | Redmi K50 Gaming
+Redmi Note 11E | Redmi 10 5G | Poco M4 5G
+Poco F4 GT | Redmi K50 Gaming
 Redmi Turbo 4 | Poco X7 Pro
 Redmi K80 | Poco F7 Pro
 Poco X4 GT | Redmi Note 11T Pro | Redmi Note 11T Pro+
@@ -414,7 +414,6 @@ LG Aristo 2 | LG K8 (2018) | LG Zone 4
 WEAK LG Harmony | LG K20 plus
 WEAK Moto X Play | Motorola Droid Maxx 2
 WEAK Moto G8 Play | Motorola One Macro
-WEAK Motorola One 5G | Moto G 5G Plus
 WEAK Moto G Stylus | Moto G Pro
 WEAK Xperia Z5 | Xperia Z5 Dual
 Oppo A15 | Oppo A15s
@@ -422,20 +421,20 @@ Oppo A52 | Oppo A72
 Oppo A52 | Oppo A72 | Oppo A92
 Oppo A53 | Oppo A33 (2020)
 WEAK Oppo A53 | Oppo A33 (2020) | Oppo A32
-WEAK Oppo Reno4 Lite | Oppo A93 | Oppo Reno4 F | Oppo F17 Pro
+Oppo Reno4 Lite | Oppo A93 | Oppo Reno4 F | Oppo F17 Pro
 WEAK Oppo A31 | Oppo A8
 WEAK Oppo A5s (AX5s) | Oppo A7 | Oppo A12
 WEAK Oppo Reno5 5G | Oppo Find X3 Lite
 Oppo Find X3 Neo | Oppo Reno5 Pro+ 5G
-WEAK Oppo Reno5 Lite | Oppo Reno5 F | Oppo A94 | Oppo F19 Pro
+Oppo Reno5 Lite | Oppo Reno5 F | Oppo A94 | Oppo F19 Pro
 Oppo A94 5G | Oppo F19 Pro+ 5G | Oppo Reno5 Z
-WEAK OnePlus 7 Pro | OnePlus 7T Pro
-WEAK OnePlus 8T | OnePlus 9R
+OnePlus 7 Pro | OnePlus 7T Pro
+OnePlus 8T | OnePlus 9R
 Galaxy Tab A 9.7 | Galaxy Tab A 9.7 & S Pen
 WEAK Galaxy Tab A 8.0 (2015) | Galaxy Tab A 8.0 & S Pen (2015)
 Galaxy Z Flip | Galaxy Z Flip 5G
 Galaxy A70 | Galaxy A70s
-WEAK Galaxy A10 | Galaxy M10
+Galaxy A10 | Galaxy M10
 Galaxy A10s | Galaxy M01s
 WEAK Galaxy Z Flip3 5G | Galaxy Z Flip4
 Redmi Note 7 | Redmi Note 7 Pro | Redmi Note 7S
@@ -449,7 +448,7 @@ Xiaomi Mi Note 10 | Xiaomi Mi Note 10 Pro
 Xiaomi Mi 8 Pro | Xiaomi Mi 8 Explorer
 Redmi K30 | Redmi K30i 5G
 WEAK Redmi 9A | Redmi 9AT | Redmi 9i | Redmi 9A Sport | Redmi 9i Sport
-WEAK Redmi 8 | Redmi 8A
+Redmi 8 | Redmi 8A
 WEAK Redmi 7 | Redmi Y3
 WEAK Redmi 3 | Redmi 3s | Redmi 3 Pro
 WEAK Xiaomi Mi A3 | Xiaomi Mi CC9e
@@ -461,9 +460,9 @@ Galaxy A22 | Galaxy M22 | Galaxy M32
 WEAK Galaxy M13 | Galaxy F13
 Galaxy M54 | Galaxy F54
 Galaxy A04e | Galaxy M04 | Galaxy F04
-WEAK Galaxy A05 | Galaxy F05 | Galaxy M05
+Galaxy A05 | Galaxy F05 | Galaxy M05
 WEAK Galaxy A06 | Galaxy A06 5G
-WEAK Galaxy M56 | Galaxy F56
+Galaxy M56 | Galaxy F56
 Galaxy M02 | Galaxy A02
 WEAK Galaxy Tab S11 | Galaxy Tab S9 | Galaxy Tab S10 FE | Galaxy Tab S9 FE | Galaxy Tab S10 Lite
 WEAK Galaxy Tab Active Pro | Galaxy Tab Active4 Pro
@@ -480,7 +479,7 @@ BOTH iPad Pro 12.9 (3rd gen) | iPad Pro 12.9 (4th gen) | iPad Pro 12.9 (5th gen)
 Galaxy A60 | Galaxy M40
 Galaxy A11 | Galaxy M11
 Galaxy A01 Core | Galaxy M01 Core
-WEAK Galaxy A22 5G | Galaxy F42 5G
+Galaxy A22 5G | Galaxy F42 5G
 WEAK Galaxy A17 | Galaxy A17 4G | Galaxy M17
 Moto G4 | Moto G4 Plus
 Moto G6 Play | Moto E5
@@ -522,7 +521,7 @@ Oppo Reno10 | Oppo Reno10 Pro
 Moto Z3 | Moto Z3 Play
 WEAK Moto X Force | Motorola Droid Turbo 2
 Huawei P smart 2021 | Huawei Y7a
-WEAK Huawei P smart Pro 2019 | Huawei Y9s
+Huawei P smart Pro 2019 | Huawei Y9s
 WEAK OnePlus Nord N20 SE | OnePlus Nord N300 | Oppo A57 4G | Oppo A57s | Oppo A57e | Oppo A77 4G | Oppo A77s
 Motorola Edge (2021) | Motorola Edge 5G UW (2021)
 OnePlus 13R | OnePlus Ace 5 | OnePlus Ace 5 Pro
@@ -893,3 +892,4 @@ Oppo A74 | Oppo F19 | Oppo Reno6 Lite
 Oppo A53 5G | Oppo A72 5G | Oppo A73 5G
 Oppo Reno7 Lite | Oppo Reno7 Z 5G | OnePlus Nord N20 5G | Oppo Reno8 Lite
 Oppo A1 | Oppo A98 | Oppo F23
+Motorola One 5G | Motorola One 5G UW | Moto G 5G Plus
