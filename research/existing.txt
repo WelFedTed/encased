@@ -514,7 +514,7 @@ Realme 8i | Realme Narzo 50
 Realme C30 | Realme Narzo 50i Prime
 Oppo Reno10 | Oppo Reno10 Pro
 Moto Z3 | Moto Z3 Play
-WEAK Moto X Force | Motorola Droid Turbo 2
+Moto X Force | Motorola Droid Turbo 2
 Huawei P smart 2021 | Huawei Y7a
 Huawei P smart Pro 2019 | Huawei Y9s
 WEAK OnePlus Nord N20 SE | OnePlus Nord N300 | Oppo A57 4G | Oppo A57s | Oppo A57e | Oppo A77 4G | Oppo A77s
@@ -522,7 +522,7 @@ Motorola Edge (2021) | Motorola Edge 5G UW (2021)
 OnePlus 13R | OnePlus Ace 5 | OnePlus Ace 5 Pro
 Xiaomi Mi 11 Lite | Xiaomi Mi 11 Lite 5G
 Xiaomi Mi 11 Lite | Xiaomi Mi 11 Lite 5G | Xiaomi 11 Lite 5G NE
-WEAK LG G7 ThinQ | LG G7 One | LG G7 Fit
+LG G7 ThinQ | LG G7 One | LG G7 Fit
 Infinix Note 12 5G | Infinix Note 12 Pro 5G
 Realme C55 | Realme Narzo N55
 Honor X9a | Honor Magic5 Lite | Honor X40
@@ -689,7 +689,7 @@ vivo V23 5G | vivo S12
 WEAK Lenovo Tab P11 | Lenovo Pad Plus
 Oppo Find X3 | Oppo Find X3 Pro
 vivo X50 Pro | vivo X51 5G
-WEAK Oppo F17 | Oppo A73
+Oppo F17 | Oppo A73
 WEAK vivo V19 (Indonesia) | vivo V19 Neo | vivo V17
 Redmi 10X 5G | Redmi 10X Pro 5G
 Huawei P Smart S | Huawei Y8p
