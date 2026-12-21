@@ -128,3 +128,4 @@ Still to do:
 - Round 29: 16 more searches, 14 upgrades. Weak: Huawei Y6p / Honor 9A (one case and a pouch), Galaxy M13 4G with F13 (many sellers, but the M13 shares a group with the M23 / F23 and only one listing names all four), vivo Y100 with iQOO Z7 (one seller).
 - Round 30: 12 more searches, 7 upgrades. Weak: Galaxy A06 / A06 5G (most listings name one), T-Mobile Revvlry+ with Moto G7 Plus (sizes differ by 1.5 mm), Oppo F35 Pro / K14 Plus (search pages only), Edge 70 Plus / Neo (no listing names both). vivo Y16 is already with the Y02s.
 - Round 31: 8 more searches, 7 upgrades (Honor 9X joins P Smart Z, Narzo 30 joins Realme 7, 8s 5G joins Realme 8 5G, V21e joins V20 / Y73, A53s 5G and A55 5G join A16, Reno3 joins A91 / F15, K42 joins K52). Redmi 14C / Poco C75 were already together.
+- Round 32: 8 more searches, 7 upgrades. Weak: Galaxy A02 / A02s (several listings say they need separate cases).

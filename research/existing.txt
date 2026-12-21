@@ -372,7 +372,6 @@ WEAK BlackBerry Pearl 8120 | BlackBerry Pearl 8130
 WEAK BlackBerry 8800 | BlackBerry 8830 World Edition
 Nokia G42 | Nokia G310
 WEAK Nokia 8.3 5G | Nokia 8 V 5G UW
-WEAK Nokia C10 | Nokia C20
 Huawei nova 5T | Honor 20
 Honor 50 | Huawei nova 9
 Honor 50 Lite | Huawei nova 8i
@@ -594,7 +593,7 @@ WEAK vivo Y02 | vivo Y16
 vivo V20 SE | vivo Y70
 WEAK Poco C65 | Redmi 13C | Redmi 13C 5G
 WEAK Realme C51 | Realme C53 | Realme Note 50
-WEAK Realme 14x | Realme C75 4G
+Realme 14x | Realme C75 4G
 Moto G86 | Moto G86 Power
 WEAK Poco F7 Pro | Poco F7 Ultra
 Redmi 14C | Redmi A4 5G
@@ -697,12 +696,12 @@ Oppo Find X3 | Oppo Find X3 Pro
 vivo X50 Pro | vivo X51 5G
 WEAK Oppo F17 | Oppo A73
 WEAK vivo V19 (Indonesia) | vivo V19 Neo | vivo V17
-WEAK Redmi 10X 5G | Redmi 10X Pro 5G
+Redmi 10X 5G | Redmi 10X Pro 5G
 Huawei P Smart S | Huawei Y8p
 WEAK Honor 30 Pro | Honor 30 Pro+
 WEAK Honor 9X | Honor 9X Pro
 WEAK vivo S1 | vivo iQOO Neo
-WEAK Realme X | Oppo K3
+Realme X | Oppo K3
 WEAK LG Q60 | LG K50
 WEAK Oppo Reno 5G | Oppo Reno 10x zoom
 Motorola Razr Ultra 2025 | Motorola Razr 60 Ultra | Motorola Razr Ultra 2026 | Motorola Razr 70 Ultra
@@ -768,7 +767,7 @@ Realme C61 | Realme C63 | Realme Note 60x
 WEAK Realme C61 | Realme C63 | Realme Note 60x | Realme Note 60
 vivo Y1s | vivo Y90 | vivo Y91i | vivo Y91i (India)
 Realme 8 5G | Realme 8s 5G
-WEAK Oppo A16K | Oppo A16e
+Oppo A16K | Oppo A16e
 vivo T1 5G | vivo Y75 5G
 vivo V21e | vivo Y73
 WEAK Xperia 10 VII | Xperia 10 VIII
@@ -807,7 +806,7 @@ vivo Y18i | vivo Y18t
 Moto E32 | Moto E22s
 Realme P4 Power | Realme Narzo Power
 OnePlus Nord N30 SE | Oppo A79 | Oppo A2
-WEAK vivo Y75 5G | vivo T1 5G | vivo Y55 5G | vivo iQOO Z6
+vivo Y75 5G | vivo T1 5G | vivo Y55 5G | vivo iQOO Z6
 Redmi A7 Pro 4G | Poco C85x | Redmi A7 Pro
 Redmi 12 | Poco M6 Pro 5G | Redmi 12 5G | Poco M6 Pro
 Redmi Note 9 Pro Max | Redmi Note 9 Pro | Poco M2 Pro | Redmi Note 10 Lite
@@ -893,3 +892,5 @@ Realme C30 | Realme C30s | Realme C33 | Realme Narzo 50i Prime
 Realme 7 | Realme Narzo 20 Pro | Realme Narzo 30
 Oppo A16 | Oppo A16s | Oppo A54s | Oppo A53s 5G | Oppo A55 5G
 LG K42 | LG K52 | LG K62 | LG Q52
+Realme C61 | Realme C63 | Realme Note 60
+Nokia C10 | Nokia C20 | Nokia C21
