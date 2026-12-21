@@ -689,7 +689,7 @@ WEAK vivo V19 (Indonesia) | vivo V19 Neo | vivo V17
 Redmi 10X 5G | Redmi 10X Pro 5G
 Huawei P Smart S | Huawei Y8p
 Honor 30 Pro | Honor 30 Pro+
-WEAK Honor 9X | Honor 9X Pro
+Honor 9X | Honor 9X Pro
 Realme X | Oppo K3
 LG Q60 | LG K50
 Oppo Reno 5G | Oppo Reno 10x zoom
@@ -848,7 +848,7 @@ vivo V23e | vivo V23e 5G | vivo Y75
 Redmi 9C | Redmi 10A | Poco C31 | Redmi 9 Activ
 Realme 12 | Realme 12x | Realme C65 5G | Realme Narzo 70x | Realme Narzo N65 | Realme C65 5G
 vivo Y300 Pro | vivo T4 | vivo iQOO Z10
-WEAK Tecno Pova 5 | Tecno Pova 5 Pro
+Tecno Pova 5 | Tecno Pova 5 Pro
 Oppo A57 | Realme Narzo 50 5G | Oppo A77 | Oppo A77s | Oppo K10 5G
 Realme C83 | Realme P4 Lite | Realme Narzo 100 Lite
 Realme C1 | Realme C1 (2019)
@@ -1037,3 +1037,5 @@ WEAK GPD XD | GPD XD Plus
 WEAK Legion Go S | Legion Go S (SteamOS)
 Galaxy A35 | Galaxy A55
 WEAK Redmi Note 14 Pro 4G | Redmi Note 14 Pro 5G | Redmi Note 14 Pro+ 5G
+Galaxy M13 (India) | Galaxy F13
+Redmi 3s | Redmi 3 Pro
