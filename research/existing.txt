@@ -388,7 +388,7 @@ Lenovo Tab 4 10 | Lenovo Tab 4 10 Plus
 WEAK Lenovo Tab 4 10 Plus | Lenovo moto tab
 OnePlus Pad | Oppo Pad 2
 Honor Pad X9 | Honor Pad X8 Pro
-WEAK Huawei MatePad Pro 10.8 (2019) | Huawei MatePad Pro 10.8 (2021)
+Huawei MatePad Pro 10.8 (2019) | Huawei MatePad Pro 10.8 (2021)
 WEAK Lenovo Tab P11 Pro Gen 2 | Lenovo Pad Pro 2022
 WEAK Galaxy Tab S6 | Galaxy Tab S6 5G
 Galaxy Tab 2 10.1 P5100 | Galaxy Tab 2 10.1 P5110
@@ -986,3 +986,9 @@ Asus Zenpad 8.0 Z380C | Asus Zenpad 8.0 Z380KL | Asus Zenpad 8.0 Z380M
 Asus Zenpad 10 Z300C | Asus Zenpad 10 Z300M
 Huawei MediaPad M5 10 | Huawei MediaPad M5 10 (Pro)
 Huawei MediaPad M6 10.8 | Huawei MatePad 10.8
+Honor Pad X8 | Honor Pad X8 Lite
+Huawei Enjoy Tablet 2 | Huawei MatePad T 10s | Huawei MatePad SE
+WEAK Honor Pad X8 | Honor Pad X8 Lite | Huawei Enjoy Tablet 2 | Huawei MatePad T 10s | Huawei MatePad T 10 | Huawei MatePad SE
+Huawei MatePad 10.4 | Huawei MatePad 10.4 (2022)
+WEAK Lenovo Tab 2 A7-10 | Lenovo Tab 2 A7-20
+Lenovo IdeaTab S6000F | Lenovo IdeaTab S6000H | Lenovo IdeaTab S6000L
