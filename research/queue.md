@@ -131,3 +131,4 @@ Still to do:
 - Round 32: 8 more searches, 7 upgrades. Weak: Galaxy A02 / A02s (several listings say they need separate cases).
 - Round 33: 8 more searches, 5 upgrades. Honor 9X / 9X Pro kept weak: "Honor 9X" listings mix the global model (P Smart Z twin) with the China model (Y9s twin). Redmi A1 / A2 and Moto G Play (2023) / G Pure were already together.
 - Round 34: 8 more searches, 7 upgrades. TCL 30 XE / 30 V kept weak: listings pair them, but the catalogue sizes differ by 1.8 mm in length (check the sizes before merging).
+- Round 35: 8 more searches, 6 upgrades. LG Harmony / K20 plus kept weak: listings (including OtterBox) pair them, but the catalogue sizes differ by 1.3 mm in length (check the sizes). Honor X9 / X30 / Magic4 Lite were already together. vivo V19 Neo is named by one listing only.

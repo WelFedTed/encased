@@ -410,7 +410,7 @@ ONEWAY iPhone 7 Plus | iPhone 8 Plus | iPhone 6 Plus | iPhone 6s Plus
 BOTH iPhone 12 mini | iPhone 13 mini
 LG Aristo 2 | LG K8 (2018) | LG Zone 4
 WEAK LG Harmony | LG K20 plus
-WEAK Moto X Play | Motorola Droid Maxx 2
+Moto X Play | Motorola Droid Maxx 2
 Moto G8 Play | Motorola One Macro
 Moto G Stylus | Moto G Pro
 WEAK Xperia Z5 | Xperia Z5 Dual
@@ -484,7 +484,7 @@ HTC Desire 530 | HTC Desire 630
 HTC Desire 10 Lifestyle | HTC Desire 825
 LG K10 (2018) | LG K11 Plus
 WEAK LG K10 (2018) | LG K11 Plus | LG K30
-WEAK LG Stylo 2 | LG Stylus 2
+LG Stylo 2 | LG Stylus 2
 Lenovo K6 | Lenovo K6 Power
 Honor 20 | Honor 20S | Huawei nova 5T
 Honor 20 lite | Honor 20i | Huawei Enjoy 9s
@@ -698,7 +698,7 @@ Huawei P Smart S | Huawei Y8p
 WEAK Honor 30 Pro | Honor 30 Pro+
 WEAK Honor 9X | Honor 9X Pro
 Realme X | Oppo K3
-WEAK LG Q60 | LG K50
+LG Q60 | LG K50
 WEAK Oppo Reno 5G | Oppo Reno 10x zoom
 Motorola Razr Ultra 2025 | Motorola Razr 60 Ultra | Motorola Razr Ultra 2026 | Motorola Razr 70 Ultra
 Motorola Razr+ 2024 | Motorola Razr+ 2025 | Motorola Razr+ 2026
@@ -893,3 +893,6 @@ Nokia C10 | Nokia C20 | Nokia C21
 vivo S1 | vivo iQOO Neo | vivo V17 Neo | vivo Z5
 Poco M6 | Redmi 13C 5G | Redmi 13R
 Infinix Smart 8 HD | Infinix Smart 8 | Infinix Smart 8 Pro | Infinix Smart 8 Plus
+LG K10 (2018) | LG K30
+vivo V17 | vivo V19 (Indonesia)
+Oppo A5 4G | Oppo A5 5G
