@@ -980,3 +980,9 @@ WEAK P6810 Galaxy Tab 7.7 | P6800 Galaxy Tab 7.7
 P6210 Galaxy Tab 7.0 Plus | P6200 Galaxy Tab 7.0 Plus
 Galaxy Tab 3 7.0 | Galaxy Tab 3 7.0 WiFi
 Galaxy Tab 3 Lite 7.0 | Galaxy Tab 3 Lite 7.0 3G | Galaxy Tab 3 Lite 7.0 VE | Galaxy Tab 3 V
+WEAK Acer Iconia Tab A500 | Acer Iconia Tab A501
+Asus Transformer Pad TF300T | Asus Transformer Pad TF300TG
+Asus Zenpad 8.0 Z380C | Asus Zenpad 8.0 Z380KL | Asus Zenpad 8.0 Z380M
+Asus Zenpad 10 Z300C | Asus Zenpad 10 Z300M
+Huawei MediaPad M5 10 | Huawei MediaPad M5 10 (Pro)
+Huawei MediaPad M6 10.8 | Huawei MatePad 10.8
