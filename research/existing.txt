@@ -1014,3 +1014,4 @@ WEAK Galaxy Note Pro 12.2 | Galaxy Note Pro 12.2 3G | Galaxy Note Pro 12.2 LTE
 LG G Pad 10.1 | LG G Pad 10.1 LTE
 WEAK P1000 Galaxy Tab | P1010 Galaxy Tab Wi-Fi
 WEAK Kobo Glo | Kobo Glo HD
+WEAK Lenovo Idea Tab Pro Gen 2 | Moto Pad 70 Pro
