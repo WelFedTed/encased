@@ -419,7 +419,7 @@ C-ANB-4009,Anbernic,Handheld,Single,Anbernic RG351V,2021-02,,,
 C-ANB-4010,Anbernic,Handheld,Single,Anbernic RG351MP,2021-09,,,
 C-ANB-4011,Anbernic,Handheld,Single,Anbernic RG552,2021-12,,,
 C-ANB-4012,Anbernic,Handheld,Single,Anbernic RG503,2022-04,,,
-C-ANB-4013,Anbernic,Handheld,Single,Anbernic RG353P,2022-06,,,
+C-ANB-4013,Anbernic,Handheld,Shared,Anbernic RG353P; Anbernic RG353PS,2022-06,"Many makers, and Anbernic itself, sell one case for both, and the sizes are identical",,https://www.amazon.com/ANBERNIC-Carrying-Protective-Portable-Organizer/dp/B0DFSJRMYC https://www.amazon.com/THLMT-Portable-Case-Bag-Compatible/dp/B0DFTNHYDN https://www.amazon.com/JiangJiangBao-Designed-Handheld-Carrying-Compatible-Waterproof/dp/B0CHFH778J https://www.amazon.com/ANBERNIC-portable-protective-RG353P-RG353PS/dp/B0HFPQY34S
 C-ANB-4014,Anbernic,Handheld,Single,Anbernic WIN600,2022-07,,,
 C-ANB-4015,Anbernic,Handheld,Single,Anbernic RG353M,2022-08,,,
 C-ANB-4016,Anbernic,Handheld,Single,Anbernic RG353V,2022-10,Only one seller names the RG353V and RG353VS on one case,,https://droix.net/product/anbernic-rg353v-case/
@@ -427,40 +427,39 @@ C-ANB-4017,Anbernic,Handheld,Single,Anbernic RG353VS,2022-10,Only one seller nam
 C-ANB-4018,Anbernic,Handheld,Single,Anbernic RG505,2022-11,,,
 C-ANB-4019,Anbernic,Handheld,Single,Anbernic RG35XX,2023-01,Only one seller names the RG35XX and RG35XX Plus on one case,,https://droix.net/?p=116680
 C-ANB-4020,Anbernic,Handheld,Single,Anbernic RG405M,2023-03,,,
-C-ANB-4021,Anbernic,Handheld,Single,Anbernic RG353PS,2023-06,,,
-C-ANB-4022,Anbernic,Handheld,Single,Anbernic RG Nano,2023-07,,,
-C-ANB-4023,Anbernic,Handheld,Single,Anbernic RG ARC-D,2023-08,,,
-C-ANB-4024,Anbernic,Handheld,Single,Anbernic RG ARC-S,2023-08,,,
-C-ANB-4025,Anbernic,Handheld,Single,Anbernic RG405V,2023-09,,,
-C-ANB-4026,Anbernic,Handheld,Single,Anbernic RG35XX Plus,2023-11,Only one seller names the RG35XX and RG35XX Plus on one case,,https://droix.net/?p=116680
-C-ANB-4027,Anbernic,Handheld,Single,Anbernic RG35XX H,2024-01,,,
-C-ANB-4028,Anbernic,Handheld,Single,Anbernic RG35XX 2024,2024-02,,measure,
-C-ANB-4029,Anbernic,Handheld,Single,Anbernic RG556,2024-03,,,
-C-ANB-4030,Anbernic,Handheld,Single,Anbernic RG28XX,2024-04,,,
-C-ANB-4031,Anbernic,Handheld,Single,Anbernic RG35XXSP,2024-05,,,
-C-ANB-4032,Anbernic,Handheld,Single,Anbernic RG Cube,2024-06,,,
-C-ANB-4033,Anbernic,Handheld,Single,Anbernic RG40XX H,2024-07,,,
-C-ANB-4034,Anbernic,Handheld,Single,Anbernic RG40XX V,2024-08,,,
-C-ANB-4035,Anbernic,Handheld,Single,Anbernic RG406V,2024-09,,,
-C-ANB-4036,Anbernic,Handheld,Single,Anbernic RG CubeXX,2024-10,,,
-C-ANB-4037,Anbernic,Handheld,Single,Anbernic RG406H,2024-11,,,
-C-ANB-4038,Anbernic,Handheld,Single,Anbernic RG34XX,2024-12,,,
-C-ANB-4039,Anbernic,Handheld,Single,Anbernic RG557,2025-04,,,
-C-ANB-4040,Anbernic,Handheld,Single,Anbernic RG34XXSP,2025-05,,,
-C-ANB-4041,Anbernic,Handheld,Single,Anbernic RG Slide,2025-06,,,
-C-ANB-4042,Anbernic,Handheld,Single,Anbernic RG35XX Pro,2025-06,,,
-C-ANB-4043,Anbernic,Handheld,Single,Anbernic RG477M,2025-08,,,
-C-ANB-4044,Anbernic,Handheld,Single,Anbernic RG476H,2025-09,,,
-C-ANB-4045,Anbernic,Handheld,Single,Anbernic RG DS,2025-12,,,
-C-ANB-4046,Anbernic,Handheld,Single,Anbernic RG477V,2025-12,,,
-C-ANB-4047,Anbernic,Handheld,Single,Anbernic RG Vita,2026-03,,,
-C-ANB-4048,Anbernic,Handheld,Single,Anbernic RG Vita Pro,2026-03,,,
-C-ANB-4049,Anbernic,Handheld,Single,Anbernic RG Rotate,2026-05,,,
-C-ANB-4050,Anbernic,Handheld,Single,Anbernic RG 55G1,2026-08,,measure,
-C-ANB-4051,Anbernic,Handheld,Single,Anbernic RG SP,2026-08,,,
-C-ANB-4052,Anbernic,Handheld,Single,Anbernic RG 35,2026-09,,measure,
-C-ANB-4053,Anbernic,Handheld,Single,Anbernic RG DS Plus,2026-09,,,
-C-ANB-4054,Anbernic,Handheld,Single,Anbernic RG DDS,2026-11,,,
+C-ANB-4021,Anbernic,Handheld,Single,Anbernic RG Nano,2023-07,,,
+C-ANB-4022,Anbernic,Handheld,Single,Anbernic RG ARC-D,2023-08,,,
+C-ANB-4023,Anbernic,Handheld,Single,Anbernic RG ARC-S,2023-08,,,
+C-ANB-4024,Anbernic,Handheld,Single,Anbernic RG405V,2023-09,,,
+C-ANB-4025,Anbernic,Handheld,Single,Anbernic RG35XX Plus,2023-11,Only one seller names the RG35XX and RG35XX Plus on one case,,https://droix.net/?p=116680
+C-ANB-4026,Anbernic,Handheld,Single,Anbernic RG35XX H,2024-01,,,
+C-ANB-4027,Anbernic,Handheld,Single,Anbernic RG35XX 2024,2024-02,,measure,
+C-ANB-4028,Anbernic,Handheld,Single,Anbernic RG556,2024-03,,,
+C-ANB-4029,Anbernic,Handheld,Single,Anbernic RG28XX,2024-04,,,
+C-ANB-4030,Anbernic,Handheld,Single,Anbernic RG35XXSP,2024-05,,,
+C-ANB-4031,Anbernic,Handheld,Single,Anbernic RG Cube,2024-06,,,
+C-ANB-4032,Anbernic,Handheld,Single,Anbernic RG40XX H,2024-07,,,
+C-ANB-4033,Anbernic,Handheld,Single,Anbernic RG40XX V,2024-08,,,
+C-ANB-4034,Anbernic,Handheld,Single,Anbernic RG406V,2024-09,,,
+C-ANB-4035,Anbernic,Handheld,Single,Anbernic RG CubeXX,2024-10,,,
+C-ANB-4036,Anbernic,Handheld,Single,Anbernic RG406H,2024-11,,,
+C-ANB-4037,Anbernic,Handheld,Single,Anbernic RG34XX,2024-12,,,
+C-ANB-4038,Anbernic,Handheld,Single,Anbernic RG557,2025-04,,,
+C-ANB-4039,Anbernic,Handheld,Single,Anbernic RG34XXSP,2025-05,,,
+C-ANB-4040,Anbernic,Handheld,Single,Anbernic RG Slide,2025-06,,,
+C-ANB-4041,Anbernic,Handheld,Single,Anbernic RG35XX Pro,2025-06,,,
+C-ANB-4042,Anbernic,Handheld,Single,Anbernic RG477M,2025-08,,,
+C-ANB-4043,Anbernic,Handheld,Single,Anbernic RG476H,2025-09,,,
+C-ANB-4044,Anbernic,Handheld,Single,Anbernic RG DS,2025-12,,,
+C-ANB-4045,Anbernic,Handheld,Single,Anbernic RG477V,2025-12,,,
+C-ANB-4046,Anbernic,Handheld,Single,Anbernic RG Vita,2026-03,,,
+C-ANB-4047,Anbernic,Handheld,Single,Anbernic RG Vita Pro,2026-03,,,
+C-ANB-4048,Anbernic,Handheld,Single,Anbernic RG Rotate,2026-05,,,
+C-ANB-4049,Anbernic,Handheld,Single,Anbernic RG 55G1,2026-08,,measure,
+C-ANB-4050,Anbernic,Handheld,Single,Anbernic RG SP,2026-08,,,
+C-ANB-4051,Anbernic,Handheld,Single,Anbernic RG 35,2026-09,,measure,
+C-ANB-4052,Anbernic,Handheld,Single,Anbernic RG DS Plus,2026-09,,,
+C-ANB-4053,Anbernic,Handheld,Single,Anbernic RG DDS,2026-11,,,
 C-APP-0001,Apple,Misc,Single,iPod (1st gen),2001-10,,measure,
 C-APP-0002,Apple,Misc,Single,iPod (2nd gen),2002-07,,measure,
 C-APP-0003,Apple,Misc,Single,iPod (3rd gen),2003-04,,measure,
@@ -1458,35 +1457,32 @@ C-BOX-2016,Onyx Boox,Tablet,Single,Boox Note3,2021-01,,,
 C-BOX-2017,Onyx Boox,Tablet,Single,Boox Nova3 Color,2021-04,,,
 C-BOX-2018,Onyx Boox,Tablet,Single,Boox Poke3,2021-05,,,
 C-BOX-2019,Onyx Boox,Tablet,Single,Boox Leaf,2021-07,,,
-C-BOX-2020,Onyx Boox,Tablet,Single,Boox Nova Air,2021-07,,,
+C-BOX-2020,Onyx Boox,Tablet,Shared,Boox Nova Air; Boox Nova Air C,2021-07,"Several makers sell one fitted case for both, and the sizes are identical",,https://www.amazon.com/Onyx-Boox-Nova-Air-7-8/dp/B0F1MNCR96 https://www.amazon.com/Onyx-Boox-Nova-7-8-inch/dp/B0CCF3PZ4H https://www.amazon.com/Nova-Air-Reader-Protective-Lightweight/dp/B0FQ5PFJYM
 C-BOX-2021,Onyx Boox,Tablet,Single,Boox Note Air2,2021-10,,,
 C-BOX-2022,Onyx Boox,Tablet,Single,Boox Max Lumi2,2021-11,,,
 C-BOX-2023,Onyx Boox,Tablet,Single,Boox Note Air2 Plus,2022-03,,,
 C-BOX-2024,Onyx Boox,Tablet,Single,Boox Leaf2,2022-05,,,
-C-BOX-2025,Onyx Boox,Tablet,Single,Boox Nova Air C,2022-06,,,
-C-BOX-2026,Onyx Boox,Tablet,Single,Boox Tab Ultra,2022-09,,,
-C-BOX-2027,Onyx Boox,Tablet,Single,Boox Page,2022-11,Only BOOX's Go 7 Series case names all four,,https://shop.boox.com/collections/accessories/products/go7series-magnetic-case
-C-BOX-2028,Onyx Boox,Tablet,Single,Boox Poke5,2023-01,,,
-C-BOX-2029,Onyx Boox,Tablet,Single,Boox Tab Mini C,2023-05,,,
-C-BOX-2030,Onyx Boox,Tablet,Shared,Boox Palma; Boox Palma 2,2023-07,"Two makers sell one case for both, and the sizes are identical",,https://www.amazon.com/Vane-Oak-Magnetic-Detachable-Leather/dp/B0GL8F5T4G https://www.amazon.com/Magnetic-Detachable-Compatible-Function-OrangePink/dp/B0DYY3PD6N
-C-BOX-2031,Onyx Boox,Tablet,Shared,Boox Note Air3; Boox Note Air3 C; Boox Note Air4 C,2023-08,"Many makers sell one case for all three, and the sizes are identical",,https://www.amazon.com/NET-CASE-Upgraded-Design-Degree-Rotating/dp/B0CNP6MMV7 https://www.amazon.com/Xuanbeier-Tablet-Protection-Tri-Fold-Transparent/dp/B0CRKJ5S78 https://www.amazon.com/CoBak-Released-Tablet-ePaper-Built/dp/B0D632XFMN https://www.amazon.com/BOZHUORUI-Stand-Case-Boox-Note/dp/B0CPJ4Q54T
-C-BOX-2032,Onyx Boox,Tablet,Single,Boox Tab Ultra C,2023-08,,,
-C-BOX-2033,Onyx Boox,Tablet,Single,Boox Tab Ultra C Pro,2023-08,,,
-C-BOX-2034,Onyx Boox,Tablet,Single,Boox Tab X,2023-11,,,
-C-BOX-2035,Onyx Boox,Tablet,Single,Boox Go 10.3,2024-02,Only BOOX's Go 10.3 Series case names all three,,https://shop.boox.com/collections/accessories/products/go103series-magnetic-case
-C-BOX-2036,Onyx Boox,Tablet,Single,Boox Go 6,2024-02,,,
-C-BOX-2037,Onyx Boox,Tablet,Single,Boox Note Max,2024-03,Only one BOOX keyboard cover names the Note Max and Tab X C,,https://shop.boox.com/collections/accessories/products/note-max-magnetic-keyboard-cover
-C-BOX-2038,Onyx Boox,Tablet,Shared,Boox Go 7; Boox Go Color 7; Boox Go Color 7 Gen II,2024-04,"Only BOOX's Go 7 Series case names all four. Many makers, and Boox itself, sell one case for the Go 7 and both Go Color 7 generations, and the sizes are identical",,https://shop.boox.com/collections/accessories/products/go7series-magnetic-case https://www.amazon.com/BOZHUORUI-Magnetic-Tablet-Color-Reader/dp/B0D1QCQ7Y5 https://www.amazon.com/Color-Magnetic-Closure-Sleep-Shockproof/dp/B0H2HB928M https://www.amazon.com/clp/B0F99YYZ2J https://www.amazon.com/Color-Magnetic-Detachable-Kickstand-Cover/dp/B0DDT88NLN https://www.amazon.com/clp/B0FF8YBBW3
-C-BOX-2039,Onyx Boox,Tablet,Single,Boox Go 7 (2025),2025-04,,measure,
-C-BOX-2040,Onyx Boox,Tablet,Single,Boox Tab X C,2025-04,Only one BOOX keyboard cover names the Note Max and Tab X C,,https://shop.boox.com/collections/accessories/products/note-max-magnetic-keyboard-cover
-C-BOX-2041,Onyx Boox,Tablet,Shared,Boox Note Air5 C; Boox Note Air6 C,2025-09,"BOOX sells two cover lines, each one SKU for the Note Air6 C and Note Air5 C",,https://shop.boox.com/collections/accessories/products/note-air6-c-magnetic-protective-case https://shop.boox.com/collections/accessories/products/magnetic-keyboard-cover-for-note-air-6-c
-C-BOX-2042,Onyx Boox,Tablet,Single,Boox Palma 2 Pro,2025-09,,,
-C-BOX-2043,Onyx Boox,Tablet,Single,Boox Go 10.3 Gen II,2026-03,Only BOOX's Go 10.3 Series case names all three,,https://shop.boox.com/collections/accessories/products/go103series-magnetic-case
-C-BOX-2044,Onyx Boox,Tablet,Single,Boox Go 10.3 Gen II Lumi,2026-03,Only BOOX's Go 10.3 Series case names all three,measure,https://shop.boox.com/collections/accessories/products/go103series-magnetic-case
-C-BOX-2045,Onyx Boox,Tablet,Single,Boox Go 6 Gen II,2026-06,,,
-C-BOX-2046,Onyx Boox,Tablet,Single,Boox Note Mini C,2026-09,,,
-C-BOX-2047,Onyx Boox,Tablet,Single,Boox Palma 3,2026-10,,,
-C-BOX-2048,Onyx Boox,Tablet,Single,Boox Picco,2026-10,,,
+C-BOX-2025,Onyx Boox,Tablet,Shared,Boox Tab Ultra; Boox Tab Ultra C; Boox Tab Ultra C Pro,2022-09,Many makers sell one fitted case for all three,,https://www.amazon.com/BOZHUORUI-Stand-Case-Boox-Ultra/dp/B0CPJ2G6HG https://www.amazon.com/GOVTVA-Clear-Case-Tablet-Ultra/dp/B0D8ZRQ65G https://www.amazon.com/Ultra-Magnetic-Detachable-Kickstand-Cover/dp/B0DWKHW2FB https://www.amazon.com/LiuShan-Compatible-Rotation-Case%EF%BC%8C360-Degree/dp/B0CPLPN94N https://www.amazon.com/Bige-Leather-2-Folding-ePaper-Tablets/dp/B0BYJMGJX5
+C-BOX-2026,Onyx Boox,Tablet,Single,Boox Page,2022-11,Only BOOX's Go 7 Series case names all four,,https://shop.boox.com/collections/accessories/products/go7series-magnetic-case
+C-BOX-2027,Onyx Boox,Tablet,Single,Boox Poke5,2023-01,,,
+C-BOX-2028,Onyx Boox,Tablet,Single,Boox Tab Mini C,2023-05,,,
+C-BOX-2029,Onyx Boox,Tablet,Shared,Boox Palma; Boox Palma 2,2023-07,"Two makers sell one case for both, and the sizes are identical",,https://www.amazon.com/Vane-Oak-Magnetic-Detachable-Leather/dp/B0GL8F5T4G https://www.amazon.com/Magnetic-Detachable-Compatible-Function-OrangePink/dp/B0DYY3PD6N
+C-BOX-2030,Onyx Boox,Tablet,Shared,Boox Note Air3; Boox Note Air3 C; Boox Note Air4 C,2023-08,"Many makers sell one case for all three, and the sizes are identical",,https://www.amazon.com/NET-CASE-Upgraded-Design-Degree-Rotating/dp/B0CNP6MMV7 https://www.amazon.com/Xuanbeier-Tablet-Protection-Tri-Fold-Transparent/dp/B0CRKJ5S78 https://www.amazon.com/CoBak-Released-Tablet-ePaper-Built/dp/B0D632XFMN https://www.amazon.com/BOZHUORUI-Stand-Case-Boox-Note/dp/B0CPJ4Q54T
+C-BOX-2031,Onyx Boox,Tablet,Single,Boox Tab X,2023-11,,,
+C-BOX-2032,Onyx Boox,Tablet,Single,Boox Go 10.3,2024-02,Only BOOX's Go 10.3 Series case names all three,,https://shop.boox.com/collections/accessories/products/go103series-magnetic-case
+C-BOX-2033,Onyx Boox,Tablet,Single,Boox Go 6,2024-02,,,
+C-BOX-2034,Onyx Boox,Tablet,Single,Boox Note Max,2024-03,Only one BOOX keyboard cover names the Note Max and Tab X C,,https://shop.boox.com/collections/accessories/products/note-max-magnetic-keyboard-cover
+C-BOX-2035,Onyx Boox,Tablet,Shared,Boox Go 7; Boox Go Color 7; Boox Go Color 7 Gen II,2024-04,"Only BOOX's Go 7 Series case names all four. Many makers, and Boox itself, sell one case for the Go 7 and both Go Color 7 generations, and the sizes are identical",,https://shop.boox.com/collections/accessories/products/go7series-magnetic-case https://www.amazon.com/BOZHUORUI-Magnetic-Tablet-Color-Reader/dp/B0D1QCQ7Y5 https://www.amazon.com/Color-Magnetic-Closure-Sleep-Shockproof/dp/B0H2HB928M https://www.amazon.com/clp/B0F99YYZ2J https://www.amazon.com/Color-Magnetic-Detachable-Kickstand-Cover/dp/B0DDT88NLN https://www.amazon.com/clp/B0FF8YBBW3
+C-BOX-2036,Onyx Boox,Tablet,Single,Boox Go 7 (2025),2025-04,,measure,
+C-BOX-2037,Onyx Boox,Tablet,Single,Boox Tab X C,2025-04,Only one BOOX keyboard cover names the Note Max and Tab X C,,https://shop.boox.com/collections/accessories/products/note-max-magnetic-keyboard-cover
+C-BOX-2038,Onyx Boox,Tablet,Shared,Boox Note Air5 C; Boox Note Air6 C,2025-09,"BOOX sells two cover lines, each one SKU for the Note Air6 C and Note Air5 C",,https://shop.boox.com/collections/accessories/products/note-air6-c-magnetic-protective-case https://shop.boox.com/collections/accessories/products/magnetic-keyboard-cover-for-note-air-6-c
+C-BOX-2039,Onyx Boox,Tablet,Single,Boox Palma 2 Pro,2025-09,,,
+C-BOX-2040,Onyx Boox,Tablet,Single,Boox Go 10.3 Gen II,2026-03,Only BOOX's Go 10.3 Series case names all three,,https://shop.boox.com/collections/accessories/products/go103series-magnetic-case
+C-BOX-2041,Onyx Boox,Tablet,Single,Boox Go 10.3 Gen II Lumi,2026-03,Only BOOX's Go 10.3 Series case names all three,measure,https://shop.boox.com/collections/accessories/products/go103series-magnetic-case
+C-BOX-2042,Onyx Boox,Tablet,Single,Boox Go 6 Gen II,2026-06,,,
+C-BOX-2043,Onyx Boox,Tablet,Single,Boox Note Mini C,2026-09,,,
+C-BOX-2044,Onyx Boox,Tablet,Single,Boox Palma 3,2026-10,,,
+C-BOX-2045,Onyx Boox,Tablet,Single,Boox Picco,2026-10,,,
 C-BQX-1001,BQ,Phone,Single,BQ Aquaris E5s,2015-06,,,
 C-BQX-1002,BQ,Phone,Single,BQ Aquaris M4.5,2015-06,,,
 C-BQX-1003,BQ,Phone,Single,BQ Aquaris M5,2015-06,,,
@@ -7998,8 +7994,7 @@ C-QTE-1019,Qtek,Phone,Single,Qtek 8600,2006-06,,,
 C-QTE-1020,Qtek,Phone,Single,Qtek 9600,2006-06,,,
 C-RAZ-1001,Razer,Phone,Single,Razer Phone,2017-11,,,
 C-RAZ-1002,Razer,Phone,Single,Razer Phone 2,2018-10,,,
-C-RAZ-4001,Razer,Handheld,Single,Razer Edge,2023-01,,,
-C-RAZ-4002,Razer,Handheld,Single,Razer Edge 5G,2023-01,,,
+C-RAZ-4001,Razer,Handheld,Shared,Razer Edge; Razer Edge 5G,2023-01,"Many makers sell one fitted case for the Wi-Fi and 5G models, and the sizes are identical",,https://www.amazon.com/SOATUTO-Protective-6-8-Anti-Slip-Shockproof/dp/B0C8146YTY https://www.amazon.com/Kebiory-Anti-Slip-Shockproof-Protective-Compatible/dp/B0C3H79SGC https://us.amazon.com/Doemoil-Razer-Edge-5G-6-8/dp/B0C6JZS7DZ https://www.amazon.com/Case-Compatible-Razer-Tablet-RE5G-GRN-BLK-DIAG/dp/B0H9KQ75RT
 C-REA-1001,Realme,Phone,Single,Realme 1,2018-05,,,
 C-REA-1002,Realme,Phone,Single,Realme 2,2018-08,,,
 C-REA-1003,Realme,Phone,Single,Realme 2 Pro,2018-09,,,
@@ -8209,20 +8204,19 @@ C-REA-3015,Realme,Wearable,Single,Realme Watch S5,2026-05,,,
 C-RET-4001,Retroid,Handheld,Single,Retroid Pocket,2020-01,,measure,
 C-RET-4002,Retroid,Handheld,Single,Retroid Pocket 2,2020-09,,,
 C-RET-4003,Retroid,Handheld,Single,Retroid Pocket 2+,2021-12,,measure,
-C-RET-4004,Retroid,Handheld,Single,Retroid Pocket 3,2022-07,Only Retroid's own grip names the Pocket 3 and 3+,,https://droix.net/product/retroid-grip-for-pocket-3-and-3/
-C-RET-4005,Retroid,Handheld,Single,Retroid Pocket 3+,2022-11,Only Retroid's own grip names the Pocket 3 and 3+,,https://droix.net/product/retroid-grip-for-pocket-3-and-3/
-C-RET-4006,Retroid,Handheld,Single,Retroid Pocket 2S,2023-07,,,
-C-RET-4007,Retroid,Handheld,Single,Retroid Pocket Flip,2023-10,,,
-C-RET-4008,Retroid,Handheld,Shared,Retroid Pocket 4; Retroid Pocket 4 Pro,2024-01,Retroid's official grip and a TPU grip are each one SKU for the Pocket 4 and 4 Pro,,https://droix.net/product/retroid-pocket-4-grip/ https://www.ebay.de/itm/388526385330
-C-RET-4009,Retroid,Handheld,Shared,Retroid Pocket 5; Retroid Pocket G2,2024-09,Retroid's own grip and a third-party grip are each one SKU for the Pocket 5 and G2,,https://www.shopabunda.com/products/official-retroid-grip-for-retroid-pocket-5-retroid-pocket-g2-handheld-gaming-consoles-tpu-material-black https://www.desertcart.lk/products/718691471-felt-grip-2-in-1-for-retroid-pocket-5-g2
-C-RET-4010,Retroid,Handheld,Shared,Retroid Pocket Mini; Retroid Pocket Mini V2,2024-12,"Two makers, one of them Retroid, sell one fitted case for both, and the sizes are identical",,https://www.amazon.com/Retroid-Reversible-Comfort-Ergonomic-Handheld/dp/B0FP5TGCPR https://www.amazon.com/Mini-Shell-Protector-Retroid-Pocket/dp/B0GNJW3KSR
-C-RET-4011,Retroid,Handheld,Single,Retroid Pocket Classic,2025-04,,,
-C-RET-4012,Retroid,Handheld,Single,Retroid Pocket Flip 2,2025-04,,,
-C-RET-4013,Retroid,Handheld,Single,Retroid Pocket 6,2025-10,,,
-C-RET-4014,Retroid,Handheld,Single,Retroid Pocket Nova,2026-07,,,
-C-RET-4015,Retroid,Handheld,Single,Retroid Pocket Duo,2026-09,,,
-C-RET-4016,Retroid,Handheld,Single,Retroid Pocket Duo Lite,2026-09,,,
-C-RET-4017,Retroid,Handheld,Single,Retroid Pocket Duo Lite+,2026-09,,measure,
+C-RET-4004,Retroid,Handheld,Shared,Retroid Pocket 3; Retroid Pocket 3+,2022-07,"Many makers sell one hard case for both, and the sizes are identical",,https://www.amazon.com/Carrying-Retroid-Protective-Portable-Console-Internal/dp/B0CJWNSSFS https://www.amazon.com/WERJIA-Carrying-Compatible-Retroid-Handheld/dp/B0BJPC276W https://www.amazon.com/LUCKDANO-Retroid-Pocket-Plus-Carrying-Case/dp/B0CKX92HYF https://www.amazon.co.uk/Yosoo-Health-Gear-Protective-Shockproof/dp/B0D9TV7DNG
+C-RET-4005,Retroid,Handheld,Single,Retroid Pocket 2S,2023-07,,,
+C-RET-4006,Retroid,Handheld,Single,Retroid Pocket Flip,2023-10,,,
+C-RET-4007,Retroid,Handheld,Shared,Retroid Pocket 4; Retroid Pocket 4 Pro,2024-01,Retroid's official grip and a TPU grip are each one SKU for the Pocket 4 and 4 Pro,,https://droix.net/product/retroid-pocket-4-grip/ https://www.ebay.de/itm/388526385330
+C-RET-4008,Retroid,Handheld,Shared,Retroid Pocket 5; Retroid Pocket G2,2024-09,Retroid's own grip and a third-party grip are each one SKU for the Pocket 5 and G2,,https://www.shopabunda.com/products/official-retroid-grip-for-retroid-pocket-5-retroid-pocket-g2-handheld-gaming-consoles-tpu-material-black https://www.desertcart.lk/products/718691471-felt-grip-2-in-1-for-retroid-pocket-5-g2
+C-RET-4009,Retroid,Handheld,Shared,Retroid Pocket Mini; Retroid Pocket Mini V2,2024-12,"Two makers, one of them Retroid, sell one fitted case for both, and the sizes are identical",,https://www.amazon.com/Retroid-Reversible-Comfort-Ergonomic-Handheld/dp/B0FP5TGCPR https://www.amazon.com/Mini-Shell-Protector-Retroid-Pocket/dp/B0GNJW3KSR
+C-RET-4010,Retroid,Handheld,Single,Retroid Pocket Classic,2025-04,,,
+C-RET-4011,Retroid,Handheld,Single,Retroid Pocket Flip 2,2025-04,,,
+C-RET-4012,Retroid,Handheld,Single,Retroid Pocket 6,2025-10,,,
+C-RET-4013,Retroid,Handheld,Single,Retroid Pocket Nova,2026-07,,,
+C-RET-4014,Retroid,Handheld,Single,Retroid Pocket Duo,2026-09,,,
+C-RET-4015,Retroid,Handheld,Single,Retroid Pocket Duo Lite,2026-09,,,
+C-RET-4016,Retroid,Handheld,Single,Retroid Pocket Duo Lite+,2026-09,,measure,
 C-RMK-2001,reMarkable,Tablet,Single,reMarkable (1st gen),2017-11,,measure,
 C-RMK-2002,reMarkable,Tablet,Single,reMarkable 2,2020-03,,,
 C-RMK-2003,reMarkable,Tablet,Single,reMarkable Paper Pro,2024-09,,measure,

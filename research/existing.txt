@@ -335,7 +335,7 @@ Galaxy J7 Prime | Galaxy On7 (2016) | Galaxy J7 Prime 2
 WEAK Galaxy J4+ | Galaxy J6+
 Retroid Pocket 5 | Retroid Pocket G2
 Retroid Pocket 4 | Retroid Pocket 4 Pro
-WEAK Retroid Pocket 3 | Retroid Pocket 3+
+Retroid Pocket 3 | Retroid Pocket 3+
 WEAK Anbernic RG353V | Anbernic RG353VS
 WEAK Anbernic RG35XX | Anbernic RG35XX Plus
 Amazfit GTR 3 | Amazfit GTR 3 Pro
@@ -935,3 +935,7 @@ Boox Go 7 | Boox Go Color 7 | Boox Go Color 7 Gen II
 ROG Xbox Ally | ROG Xbox Ally X
 Retroid Pocket Mini | Retroid Pocket Mini V2
 PSP-2000 (Slim) | PSP-3000
+Anbernic RG353P | Anbernic RG353PS
+Razer Edge | Razer Edge 5G
+Boox Tab Ultra | Boox Tab Ultra C | Boox Tab Ultra C Pro
+Boox Nova Air | Boox Nova Air C
