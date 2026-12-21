@@ -694,13 +694,11 @@ WEAK vivo S18 | vivo S18 Pro | vivo V30 | vivo V30 Pro
 WEAK vivo V29e | vivo Y200
 WEAK vivo S17 | vivo S17 Pro
 WEAK Oppo A1 | Oppo A98
-WEAK vivo S16 | vivo S16 Pro | vivo V27
 WEAK Oppo Reno9 | Oppo Reno9 Pro
 vivo X80 Lite | vivo V25
 WEAK Oppo Reno7 Lite | Oppo Reno7 Z 5G | OnePlus Nord N20 5G
 WEAK vivo Y76 5G | vivo Y76s | vivo Y74s
 WEAK vivo V23 5G | vivo S12
-WEAK vivo V23e 5G | vivo S10e
 WEAK Lenovo Tab P11 | Lenovo Pad Plus
 WEAK Oppo A16 | Oppo A53s 5G | Oppo A55 5G
 WEAK Oppo A74 | Oppo F19
@@ -877,3 +875,21 @@ Redmi 9C | Redmi 10A | Poco C31 | Redmi 9 Activ
 Realme 12 | Realme 12x | Realme C65 5G | Realme Narzo 70x | Realme Narzo N65 | Realme C65 5G
 vivo Y300 Pro | vivo T4 | vivo iQOO Z10
 WEAK Tecno Pova 5 | Tecno Pova 5 Pro
+Oppo A57 | Realme Narzo 50 5G | Oppo A77 | Oppo A77s | Oppo K10 5G
+Realme C83 | Realme P4 Lite | Realme Narzo 100 Lite
+Realme C1 | Realme C1 (2019)
+Oppo Reno7 | Oppo F21 Pro
+vivo Y02 | vivo Y02t
+vivo Y16 | vivo Y56
+Realme 6 | Realme 6S
+Realme C61 | Realme Narzo N61
+vivo Y21 (2021) | vivo Y33s | vivo Y21s | vivo Y21t | vivo Y33t
+vivo S16 | vivo S16 Pro | vivo V27 | vivo V27 Pro
+Oppo A94 | Oppo F19 Pro
+Oppo A91 | Oppo F15
+vivo S10e | vivo V23e | vivo V23e 5G | vivo Y75
+vivo S17e | vivo T2 Pro
+Realme 5 | Realme 5s | Realme 5i | Realme C3 | Realme 6i | Realme Narzo 10 | Realme Narzo 20A
+vivo V20 | vivo Y73
+vivo V70 | vivo V70 Elite
+vivo S17 | vivo V29 | vivo V29 Pro

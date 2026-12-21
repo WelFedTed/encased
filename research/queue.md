@@ -113,3 +113,7 @@ Still to do:
 - vivo iQOO Z10 (the India model, 163.4 x 76.4 x 7.9) joins the Y300 Pro and T4. Round 22 left it out only because some titles mean the Z10R.
 - Dropped: Oppo A7 with A12 / Realme 2, Oppo F9 with Realme 2 Pro (0.5 mm thicker), Oppo A5 with A5 5G and Infinix Note 30 with Note 30 5G (misread names).
 - Weak: Tecno Pova 5 with Pova 5 Pro, three sellers.
+
+## Round 25: fourth batch of Flipkart search pages
+- 153 more pages (the list of phones with a same-size twin that hadn't been searched ran out). Same rule as before.
+- vivo V50 / Z10R stays apart from the Y300 Pro / T4 / iQOO Z10 group.
