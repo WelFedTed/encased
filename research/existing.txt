@@ -346,7 +346,7 @@ nubia Red Magic 10 Pro | nubia Red Magic 10S Pro
 nubia Red Magic 11 Pro | nubia RedMagic 11S Pro
 WEAK nubia Red Magic 6 | nubia Red Magic 6 Pro | nubia Red Magic 6s Pro
 WEAK nubia Red Magic 7 | nubia Red Magic 7S
-WEAK Infinix Hot 40 | Infinix Hot 40 Pro | Tecno Spark 20 Pro
+Infinix Hot 40 | Infinix Hot 40 Pro | Tecno Spark 20 Pro
 WEAK Infinix Smart 8 HD | Infinix Smart 8 Pro
 Infinix Note 40 Pro | Infinix Note 40 Pro+
 WEAK ZTE Blade A72 | ZTE Blade V40 Vita
@@ -592,7 +592,7 @@ Galaxy M13 | Galaxy M23
 WEAK vivo Y02 | vivo Y16
 vivo V20 SE | vivo Y70
 WEAK Poco C65 | Redmi 13C | Redmi 13C 5G
-WEAK Realme C51 | Realme C53 | Realme Note 50
+Realme C51 | Realme C53 | Realme Note 50
 Realme 14x | Realme C75 4G
 Moto G86 | Moto G86 Power
 WEAK Poco F7 Pro | Poco F7 Ultra
@@ -612,9 +612,7 @@ WEAK Galaxy S24+ | Galaxy S25+
 Galaxy A07 | Galaxy A08
 Honor 90 Lite | Honor X50i
 WEAK Huawei nova 11 Pro | Huawei nova 11 Ultra
-WEAK Poco M6 | Redmi 13R
 Poco M6 | Redmi 13C 5G
-WEAK Redmi 13C 5G | Redmi 13R
 Poco C61 | Redmi A3
 WEAK OnePlus Ace 3V | OnePlus Nord CE4
 WEAK Huawei Mate X3 | Huawei Mate X5
@@ -700,7 +698,6 @@ Redmi 10X 5G | Redmi 10X Pro 5G
 Huawei P Smart S | Huawei Y8p
 WEAK Honor 30 Pro | Honor 30 Pro+
 WEAK Honor 9X | Honor 9X Pro
-WEAK vivo S1 | vivo iQOO Neo
 Realme X | Oppo K3
 WEAK LG Q60 | LG K50
 WEAK Oppo Reno 5G | Oppo Reno 10x zoom
@@ -729,7 +726,7 @@ vivo Y20 | vivo Y20i | vivo Y20s | vivo Y11s
 OnePlus Pad 2 Pro | OnePlus Pad 3
 Xperia M5 | Xperia M5 Dual
 Poco X3 | Poco X3 Pro
-WEAK Redmi Note 14 Pro 5G | Redmi Note 14 Pro+ 5G | Poco X7
+Redmi Note 14 Pro 5G | Redmi Note 14 Pro+ 5G | Poco X7
 WEAK Poco M8 Pro | Redmi Note 15 Pro 5G
 Oppo A91 | Oppo Reno3 | Oppo F15
 Moto E15 | Moto G05 | Moto G15 | Moto G15 Power | Moto G17 | Moto G17 Power
@@ -894,3 +891,5 @@ Oppo A16 | Oppo A16s | Oppo A54s | Oppo A53s 5G | Oppo A55 5G
 LG K42 | LG K52 | LG K62 | LG Q52
 Realme C61 | Realme C63 | Realme Note 60
 Nokia C10 | Nokia C20 | Nokia C21
+vivo S1 | vivo iQOO Neo | vivo V17 Neo | vivo Z5
+Poco M6 | Redmi 13C 5G | Redmi 13R
