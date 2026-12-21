@@ -118,7 +118,7 @@ WEAK Pixel Buds (2nd gen) | Pixel Buds A-Series
 Apple Watch (1st gen) 42mm | Apple Watch Series 1 42mm | Apple Watch Series 2 42mm | Apple Watch Series 3 42mm
 Apple Watch Series 1 38mm | Apple Watch Series 2 38mm | Apple Watch Series 3 38mm
 Fitbit Charge 5 | Fitbit Charge 6
-WEAK Fitbit Charge 3 | Fitbit Charge 4
+Fitbit Charge 3 | Fitbit Charge 4
 WEAK Fitbit Inspire HR | Fitbit Inspire 2 | Fitbit Inspire 3
 WEAK Amazfit GTR 2 | Amazfit GTR 2e
 Galaxy A50 | Galaxy A30s | Galaxy A50s
@@ -247,13 +247,12 @@ Galaxy Tab 4 7.0 | Galaxy Tab 4 7.0 3G | Galaxy Tab 4 7.0 LTE
 Galaxy Tab S 10.5 | Galaxy Tab S 10.5 LTE
 Garmin fenix 7 | Garmin fenix 7 Pro
 Garmin fenix 7X | Garmin fenix 7X Pro
-WEAK Garmin fenix 7X | Garmin fenix 7X Pro | Garmin epix Pro (Gen 2) 51mm
-WEAK Garmin fenix 7 | Garmin fenix 7 Pro | Garmin epix Pro (Gen 2) 47mm
-WEAK Garmin fenix 7S | Garmin fenix 7S Pro | Garmin epix Pro (Gen 2) 42mm
+Garmin fenix 7X | Garmin fenix 7X Pro | Garmin epix Pro (Gen 2) 51mm
+Garmin fenix 7 | Garmin fenix 7 Pro | Garmin epix Pro (Gen 2) 47mm
+Garmin fenix 7S | Garmin fenix 7S Pro | Garmin epix Pro (Gen 2) 42mm
 WEAK Garmin Venu 2 | Garmin vivoactive 4
 WEAK Huawei Watch GT 4 46mm | Huawei Watch GT 5 46mm | Huawei Watch GT 5 Pro 46mm
 WEAK Huawei Watch Fit 3 | Huawei Watch Fit 4 | Huawei Watch Fit 4 Pro
-WEAK Amazfit GTS 2 | Amazfit GTS 2e
 WEAK Xiaomi Smart Band 8 | Xiaomi Smart Band 9 | Xiaomi Smart Band 10
 Asus ROG Phone 6 | Asus ROG Phone 6 Pro | Asus ROG Phone 6D | Asus ROG Phone 6D Ultimate | Asus ROG Phone 6 Batman Edition | Asus ROG Phone 6 Diablo Immortal Edition
 Asus ROG Phone 5 | Asus ROG Phone 5 Pro | Asus ROG Phone 5 Ultimate | Asus ROG Phone 5s | Asus ROG Phone 5s Pro
@@ -339,7 +338,7 @@ Retroid Pocket 4 | Retroid Pocket 4 Pro
 WEAK Retroid Pocket 3 | Retroid Pocket 3+
 WEAK Anbernic RG353V | Anbernic RG353VS
 WEAK Anbernic RG35XX | Anbernic RG35XX Plus
-WEAK Amazfit GTR 3 | Amazfit GTR 3 Pro
+Amazfit GTR 3 | Amazfit GTR 3 Pro
 nubia Red Magic 8 Pro | nubia Red Magic 8S Pro
 nubia Red Magic 9 Pro | nubia Red Magic 9S Pro
 nubia Red Magic 10 Pro | nubia Red Magic 10S Pro
@@ -900,3 +899,4 @@ TCL 50 XL | TCL 50 XL NxtPaper | TCL 60 XE NxtPaper
 OnePlus Nord N20 SE | Oppo A57 4G | Oppo A77 4G
 WEAK Honor 600 Lite | Honor 600e
 Kobo Libra 2 | Kobo Libra Colour
+Amazfit GTS 2 | Amazfit GTS 2e | Amazfit GTS 3
