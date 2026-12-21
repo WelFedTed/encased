@@ -191,8 +191,8 @@ Nokia G10 | Nokia G20
 Nokia G11 | Nokia G21
 Nokia X10 | Nokia X20
 Nokia 2760 Flip | Nokia 2780 Flip
-WEAK Nokia C12 | Nokia C12 Pro
-WEAK T-Mobile REVVL 6 | T-Mobile REVVL 6x
+Nokia C12 | Nokia C12 Pro
+T-Mobile REVVL 6 | T-Mobile REVVL 6x
 Galaxy A13 5G | Galaxy A04s
 Galaxy A12 | Galaxy A12 Nacho
 WEAK Galaxy A02 | Galaxy A02s
@@ -233,7 +233,7 @@ Moto G200 5G | Motorola Edge S30
 Motorola Edge+ (2023) | Motorola Edge 40 Pro | Moto X40
 Motorola Razr+ 2024 | Motorola Razr 50 Ultra
 Moto G60 | Moto G40 Fusion
-WEAK Motorola Edge 30 Ultra | Moto X30 Pro
+Motorola Edge 30 Ultra | Moto X30 Pro
 Kindle Scribe (3rd gen) | Kindle Scribe Colorsoft | Kindle Scribe (no front light)
 Galaxy Tab Active5 | Galaxy Tab Active3
 Surface Pro | Surface Pro 2
@@ -266,7 +266,7 @@ Huawei P30 lite | Huawei P30 lite New Edition
 Xperia XZ | Xperia XZs
 WEAK Huawei P Smart Z | Huawei Y9 Prime (2019) | Honor 9X
 Huawei P40 lite | Huawei nova 6 SE | Huawei nova 7i
-WEAK Huawei P30 lite | Huawei nova 4e
+Huawei P30 lite | Huawei nova 4e
 WEAK LG G8X ThinQ | LG V50S ThinQ 5G
 WEAK LG Q Stylus | LG Q Stylo 4
 Redmi K20 | Redmi K20 Pro | Xiaomi Mi 9T | Xiaomi Mi 9T Pro
@@ -490,7 +490,7 @@ WEAK LG Stylo 2 | LG Stylus 2
 Lenovo K6 | Lenovo K6 Power
 Honor 20 | Honor 20S | Huawei nova 5T
 Honor 20 lite | Honor 20i | Huawei Enjoy 9s
-WEAK Honor 20 lite | Huawei P Smart+ 2019
+Honor 20 lite | Huawei P Smart+ 2019
 Huawei P Smart Z | Huawei Y9 Prime (2019) | Huawei Enjoy 10 Plus
 Huawei P40 lite 5G | Huawei nova 7 SE
 vivo Y52 5G | vivo Y72 5G
@@ -528,7 +528,7 @@ Xiaomi Mi 11 Lite | Xiaomi Mi 11 Lite 5G | Xiaomi 11 Lite 5G NE
 WEAK LG G7 ThinQ | LG G7 One | LG G7 Fit
 Infinix Note 12 5G | Infinix Note 12 Pro 5G
 Realme C55 | Realme Narzo N55
-WEAK Honor X9a | Honor Magic5 Lite | Honor X40
+Honor X9a | Honor Magic5 Lite | Honor X40
 Honor 200 Smart | Honor X7c
 Honor X7b | Honor X7b 5G | Honor 90 Smart
 Honor X70 | Honor X9d | Honor Magic8 Lite
@@ -589,7 +589,6 @@ Poco C85 | Redmi 15C | Redmi 15C 5G
 Honor 600 Lite | Honor X80i
 Moto G13 | Moto G23 | Moto G53
 WEAK OnePlus Nord N200 5G | Oppo A93 5G
-WEAK Realme C30 | Realme C33 | Realme Narzo 50i Prime
 Galaxy M13 | Galaxy M23
 WEAK vivo Y02 | vivo Y16
 vivo V20 SE | vivo Y70
@@ -893,3 +892,4 @@ Oppo A1 | Oppo A98 | Oppo F23
 Motorola One 5G | Motorola One 5G UW | Moto G 5G Plus
 Oppo A53 | Oppo A33 (2020) | Oppo A53s | Oppo A32
 Oppo Reno5 5G | Oppo Reno5 K | Oppo Find X3 Lite
+Realme C30 | Realme C30s | Realme C33 | Realme Narzo 50i Prime
