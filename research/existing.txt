@@ -904,3 +904,10 @@ Amazfit Bip U | Amazfit Bip U Pro
 Amazfit Bip 3 | Amazfit Bip 3 Pro
 Amazfit Bip S | Amazfit Bip S Lite
 Amazfit Bip | Amazfit Bip Lite
+Garmin Forerunner 255 | Garmin Forerunner 255 Music
+Garmin Forerunner 955 | Garmin Forerunner 955 Solar
+Garmin fenix 6 | Garmin fenix 6 Pro
+Amazfit T-Rex | Amazfit T-Rex Pro
+Redmi Watch 5 Active | Redmi Watch 5 Lite
+WEAK Garmin Instinct 2 | Garmin Instinct 2 Solar
+WEAK Garmin Forerunner 645 | Garmin Forerunner 645 Music

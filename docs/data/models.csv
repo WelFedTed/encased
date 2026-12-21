@@ -299,6 +299,7 @@ Amazfit GTS,C-AMF-3011,Amazfit,Wearable,2019-09,,1.65in,43.25 x 36.25 x 9.4,P-AM
 Amazfit Bip S,C-AMF-3012,Amazfit,Wearable,2020-01,,1.28in,42 x 35.3 x 11.4,P-AMF-3013
 Amazfit Bip S Lite,C-AMF-3012,Amazfit,Wearable,2020-01,,1.28in,42 x 35.3 x 11.4,P-AMF-3013
 Amazfit T-Rex,C-AMF-3013,Amazfit,Wearable,2020-01,,1.3in,47.7 x 47.7 x 13.5,P-AMF-3014
+Amazfit T-Rex Pro,C-AMF-3013,Amazfit,Wearable,2021-03,,1.3in,47.7 x 47.7 x 13.5,P-AMF-3014
 Amazfit Band 5,C-AMF-3014,Amazfit,Wearable,2020-06,,1.1in,47.2 x 18.5 x 12.4,P-AMF-3015
 Amazfit X,C-AMF-3015,Amazfit,Wearable,2020-07,,2.07in,,P-AMF-3016
 Amazfit Bip U,C-AMF-3016,Amazfit,Wearable,2020-09,,1.43in,40.9 x 35.5 x 11.4,P-AMF-3019
@@ -310,47 +311,46 @@ Amazfit GTS 3,C-AMF-3018,Amazfit,Wearable,2021-09,,1.75in,42.4 x 36 x 8.8,P-AMF-
 Amazfit Neo,C-AMF-3019,Amazfit,Wearable,2020-10,,1.2in,40.3 x 41 x 11.7,P-AMF-3020
 Amazfit GTS 2 mini,C-AMF-3020,Amazfit,Wearable,2020-11,,1.55in,40.5 x 35.8 x 8.95,P-AMF-3021
 Amazfit GTR 2e,C-AMF-3021,Amazfit,Wearable,2021-01,,1.39in,47.2 x 47.2 x 9.7,P-AMF-3022
-Amazfit T-Rex Pro,C-AMF-3022,Amazfit,Wearable,2021-03,,1.3in,47.7 x 47.7 x 13.5,P-AMF-3014
-Amazfit Pop,C-AMF-3023,Amazfit,Wearable,2021-04,,,,P-AMF-3024
-Amazfit Pop Pro,C-AMF-3024,Amazfit,Wearable,2021-04,,,,P-AMF-3024
-Amazfit GTR 3,C-AMF-3025,Amazfit,Wearable,2021-09,,1.39in,45.8 x 45.8 x 10.8,P-AMF-3025
-Amazfit GTR 3 Pro,C-AMF-3025,Amazfit,Wearable,2021-09,,1.45in,46 x 46 x 10.7,P-AMF-3026
-Amazfit T-Rex 2,C-AMF-3026,Amazfit,Wearable,2022-02,,1.39in,47.1 x 47.1 x 13.65,P-AMF-3028
-Amazfit Bip 3,C-AMF-3027,Amazfit,Wearable,2022-03,,1.69in,44.12 x 36.49 x 9.65,P-AMF-3029
-Amazfit Bip 3 Pro,C-AMF-3027,Amazfit,Wearable,2022-03,,1.69in,44.12 x 36.49 x 9.65,P-AMF-3029
-Amazfit GTS 4 Mini,C-AMF-3028,Amazfit,Wearable,2022-06,,1.65in,41.8 x 36.66 x 9.1,P-AMF-3030
-Amazfit Band 7,C-AMF-3029,Amazfit,Wearable,2022-07,,1.47in,42.33 x 24.36 x 12.2,P-AMF-3031
-Amazfit GTR 4,C-AMF-3030,Amazfit,Wearable,2022-08,,1.43in,46 x 46 x 10.6,P-AMF-3032
-Amazfit GTS 4,C-AMF-3031,Amazfit,Wearable,2022-08,,1.75in,42.7 x 36.5 x 9.9,P-AMF-3033
-Amazfit Falcon,C-AMF-3032,Amazfit,Wearable,2022-10,,1.28in,49.45 x 47.2 x 12.95,P-AMF-3034
-Amazfit GTR Mini,C-AMF-3033,Amazfit,Wearable,2023-01,,1.28in,42.83 x 42.83 x 9.25,P-AMF-3035
-Amazfit T-Rex Ultra,C-AMF-3034,Amazfit,Wearable,2023-04,,1.39in,47.3 x 47.3 x 13.45,P-AMF-3036
-Amazfit Balance,C-AMF-3035,Amazfit,Wearable,2023-08,,1.5in,46 x 46 x 10.6,P-AMF-3039
-Amazfit Bip 5,C-AMF-3036,Amazfit,Wearable,2023-08,,1.91in,45.94 x 38.09 x 11.2,P-AMF-3040
-Amazfit Cheetah,C-AMF-3037,Amazfit,Wearable,2023-08,,1.39in,46.7 x 46.7 x 11.9,P-AMF-3037
-Amazfit Cheetah Pro,C-AMF-3038,Amazfit,Wearable,2023-08,,1.45in,47 x 47 x 11.8,P-AMF-3038
-Amazfit Active,C-AMF-3039,Amazfit,Wearable,2023-10,,1.75in,42.36 x 35.9 x 10.75,P-AMF-3041
-Amazfit Cheetah Square,C-AMF-3040,Amazfit,Wearable,2023-11,,1.75in,44.0 x 38.7 x 9.9,P-AMF-3042
-Amazfit Active Edge,C-AMF-3041,Amazfit,Wearable,2024-01,,1.32in,46.62 x 46.62 x 12,P-AMF-3043
-Amazfit Bip 5 Unity,C-AMF-3042,Amazfit,Wearable,2024-01,,1.91in,45.8 x 37.08 x 10,P-AMF-3044
-Amazfit T-Rex 3,C-AMF-3043,Amazfit,Wearable,2024-08,,1.5in,48.5 x 48.5 x 13.75,P-AMF-3045
-Amazfit Active 2,C-AMF-3044,Amazfit,Wearable,2025-01,,1.32in,43.9 x 43.9 x 9.9,P-AMF-3046
-Amazfit Active 2 Premium,C-AMF-3045,Amazfit,Wearable,2025-01,,1.32in,43.9 x 43.9 x 9.9,P-AMF-3046
-Amazfit Bip 6,C-AMF-3046,Amazfit,Wearable,2025-03,,1.97in,46.3 x 40.2 x 10.45,P-AMF-3047
-Amazfit Active 2 Square,C-AMF-3047,Amazfit,Wearable,2025-06,,1.75in,43.32 x 36.9 x 9,P-AMF-3049
-Amazfit Balance 2,C-AMF-3048,Amazfit,Wearable,2025-06,,1.5in,47.4 x 47.4 x 12.3,P-AMF-3048
-Amazfit Balance 2 XT,C-AMF-3049,Amazfit,Wearable,2025-08,,1.5in,47.4 x 47.4 x 12.3,P-AMF-3048
-Amazfit T-Rex 3 Pro 44mm,C-AMF-3050,Amazfit,Wearable,2025-09,,1.32in,44.8 x 44.8 x 13.2,P-AMF-3050
-Amazfit T-Rex 3 Pro 48mm,C-AMF-3051,Amazfit,Wearable,2025-09,,1.5in,48 x 48 x 14,P-AMF-3051
-Amazfit Active Max,C-AMF-3052,Amazfit,Wearable,2025-12,,1.5in,48.5 x 48.5 x 12.2,P-AMF-3052
-Amazfit Active 3 Premium,C-AMF-3053,Amazfit,Wearable,2026-02,,1.32in,45 x 45 x 11,P-AMF-3053
-Amazfit T-Rex Ultra 2,C-AMF-3054,Amazfit,Wearable,2026-02,,1.5in,51 x 51 x 14.3,P-AMF-3054
-Amazfit Cheetah 2 Pro,C-AMF-3055,Amazfit,Wearable,2026-04,,1.32in,48 x 48 x 15.6,P-AMF-3055
-Amazfit Cheetah 2 Ultra,C-AMF-3056,Amazfit,Wearable,2026-04,,1.5in,47.4 x 47.4 x 15.6,P-AMF-3056
-Amazfit Bip Max,C-AMF-3057,Amazfit,Wearable,2026-05,,2.07in,49.58 x 42.76 x 13.24,P-AMF-3057
-Amazfit Balance 3,C-AMF-3058,Amazfit,Wearable,2026-06,,1.5in,51.4 x 51.4 x 14.6,P-AMF-3058
-Amazfit Balance Ultra,C-AMF-3059,Amazfit,Wearable,2026-06,,1.5in,51.8 x 51.8 x 15.5,P-AMF-3059
-Amazfit T-Rex Dual Solar,C-AMF-3060,Amazfit,Wearable,2026-09,,,,P-AMF-3060
+Amazfit Pop,C-AMF-3022,Amazfit,Wearable,2021-04,,,,P-AMF-3024
+Amazfit Pop Pro,C-AMF-3023,Amazfit,Wearable,2021-04,,,,P-AMF-3024
+Amazfit GTR 3,C-AMF-3024,Amazfit,Wearable,2021-09,,1.39in,45.8 x 45.8 x 10.8,P-AMF-3025
+Amazfit GTR 3 Pro,C-AMF-3024,Amazfit,Wearable,2021-09,,1.45in,46 x 46 x 10.7,P-AMF-3026
+Amazfit T-Rex 2,C-AMF-3025,Amazfit,Wearable,2022-02,,1.39in,47.1 x 47.1 x 13.65,P-AMF-3028
+Amazfit Bip 3,C-AMF-3026,Amazfit,Wearable,2022-03,,1.69in,44.12 x 36.49 x 9.65,P-AMF-3029
+Amazfit Bip 3 Pro,C-AMF-3026,Amazfit,Wearable,2022-03,,1.69in,44.12 x 36.49 x 9.65,P-AMF-3029
+Amazfit GTS 4 Mini,C-AMF-3027,Amazfit,Wearable,2022-06,,1.65in,41.8 x 36.66 x 9.1,P-AMF-3030
+Amazfit Band 7,C-AMF-3028,Amazfit,Wearable,2022-07,,1.47in,42.33 x 24.36 x 12.2,P-AMF-3031
+Amazfit GTR 4,C-AMF-3029,Amazfit,Wearable,2022-08,,1.43in,46 x 46 x 10.6,P-AMF-3032
+Amazfit GTS 4,C-AMF-3030,Amazfit,Wearable,2022-08,,1.75in,42.7 x 36.5 x 9.9,P-AMF-3033
+Amazfit Falcon,C-AMF-3031,Amazfit,Wearable,2022-10,,1.28in,49.45 x 47.2 x 12.95,P-AMF-3034
+Amazfit GTR Mini,C-AMF-3032,Amazfit,Wearable,2023-01,,1.28in,42.83 x 42.83 x 9.25,P-AMF-3035
+Amazfit T-Rex Ultra,C-AMF-3033,Amazfit,Wearable,2023-04,,1.39in,47.3 x 47.3 x 13.45,P-AMF-3036
+Amazfit Balance,C-AMF-3034,Amazfit,Wearable,2023-08,,1.5in,46 x 46 x 10.6,P-AMF-3039
+Amazfit Bip 5,C-AMF-3035,Amazfit,Wearable,2023-08,,1.91in,45.94 x 38.09 x 11.2,P-AMF-3040
+Amazfit Cheetah,C-AMF-3036,Amazfit,Wearable,2023-08,,1.39in,46.7 x 46.7 x 11.9,P-AMF-3037
+Amazfit Cheetah Pro,C-AMF-3037,Amazfit,Wearable,2023-08,,1.45in,47 x 47 x 11.8,P-AMF-3038
+Amazfit Active,C-AMF-3038,Amazfit,Wearable,2023-10,,1.75in,42.36 x 35.9 x 10.75,P-AMF-3041
+Amazfit Cheetah Square,C-AMF-3039,Amazfit,Wearable,2023-11,,1.75in,44.0 x 38.7 x 9.9,P-AMF-3042
+Amazfit Active Edge,C-AMF-3040,Amazfit,Wearable,2024-01,,1.32in,46.62 x 46.62 x 12,P-AMF-3043
+Amazfit Bip 5 Unity,C-AMF-3041,Amazfit,Wearable,2024-01,,1.91in,45.8 x 37.08 x 10,P-AMF-3044
+Amazfit T-Rex 3,C-AMF-3042,Amazfit,Wearable,2024-08,,1.5in,48.5 x 48.5 x 13.75,P-AMF-3045
+Amazfit Active 2,C-AMF-3043,Amazfit,Wearable,2025-01,,1.32in,43.9 x 43.9 x 9.9,P-AMF-3046
+Amazfit Active 2 Premium,C-AMF-3044,Amazfit,Wearable,2025-01,,1.32in,43.9 x 43.9 x 9.9,P-AMF-3046
+Amazfit Bip 6,C-AMF-3045,Amazfit,Wearable,2025-03,,1.97in,46.3 x 40.2 x 10.45,P-AMF-3047
+Amazfit Active 2 Square,C-AMF-3046,Amazfit,Wearable,2025-06,,1.75in,43.32 x 36.9 x 9,P-AMF-3049
+Amazfit Balance 2,C-AMF-3047,Amazfit,Wearable,2025-06,,1.5in,47.4 x 47.4 x 12.3,P-AMF-3048
+Amazfit Balance 2 XT,C-AMF-3048,Amazfit,Wearable,2025-08,,1.5in,47.4 x 47.4 x 12.3,P-AMF-3048
+Amazfit T-Rex 3 Pro 44mm,C-AMF-3049,Amazfit,Wearable,2025-09,,1.32in,44.8 x 44.8 x 13.2,P-AMF-3050
+Amazfit T-Rex 3 Pro 48mm,C-AMF-3050,Amazfit,Wearable,2025-09,,1.5in,48 x 48 x 14,P-AMF-3051
+Amazfit Active Max,C-AMF-3051,Amazfit,Wearable,2025-12,,1.5in,48.5 x 48.5 x 12.2,P-AMF-3052
+Amazfit Active 3 Premium,C-AMF-3052,Amazfit,Wearable,2026-02,,1.32in,45 x 45 x 11,P-AMF-3053
+Amazfit T-Rex Ultra 2,C-AMF-3053,Amazfit,Wearable,2026-02,,1.5in,51 x 51 x 14.3,P-AMF-3054
+Amazfit Cheetah 2 Pro,C-AMF-3054,Amazfit,Wearable,2026-04,,1.32in,48 x 48 x 15.6,P-AMF-3055
+Amazfit Cheetah 2 Ultra,C-AMF-3055,Amazfit,Wearable,2026-04,,1.5in,47.4 x 47.4 x 15.6,P-AMF-3056
+Amazfit Bip Max,C-AMF-3056,Amazfit,Wearable,2026-05,,2.07in,49.58 x 42.76 x 13.24,P-AMF-3057
+Amazfit Balance 3,C-AMF-3057,Amazfit,Wearable,2026-06,,1.5in,51.4 x 51.4 x 14.6,P-AMF-3058
+Amazfit Balance Ultra,C-AMF-3058,Amazfit,Wearable,2026-06,,1.5in,51.8 x 51.8 x 15.5,P-AMF-3059
+Amazfit T-Rex Dual Solar,C-AMF-3059,Amazfit,Wearable,2026-09,,,,P-AMF-3060
 Amoi E850,C-AMO-1001,Amoi,Phone,2006-05,,2.4in,102 x 54 x 20,P-AMO-1001
 Amoi E72,C-AMO-1002,Amoi,Phone,2007-06,,2.0in,100 x 44.8 x 14.8,P-AMO-1002
 Amoi E76,C-AMO-1003,Amoi,Phone,2007-06,,2.2in,100 x 51 x 16.8,P-AMO-1003
@@ -2582,165 +2582,165 @@ Garmin Forerunner 45S,C-GAR-3099,Garmin,Wearable,2019-04,,1.04in,39.5 x 39.5 x 1
 Garmin Forerunner 945,C-GAR-3100,Garmin,Wearable,2019-04,,1.2in,47 x 47 x 13.7,P-GAR-3075
 Garmin Forerunner 945 LTE,C-GAR-3101,Garmin,Wearable,2019-04,,1.2in,,P-GAR-3075
 Garmin fenix 6,C-GAR-3102,Garmin,Wearable,2019-08,,1.3in,47 x 47 x 14.7,P-GAR-3081
-Garmin fenix 6 Pro,C-GAR-3103,Garmin,Wearable,2019-08,,1.3in,47 x 47 x 14.7,P-GAR-3081
-Garmin fenix 6 Pro Solar,C-GAR-3104,Garmin,Wearable,2019-08,,1.3in,47 x 47 x 15.1,P-GAR-3081
-Garmin fenix 6S,C-GAR-3105,Garmin,Wearable,2019-08,,1.2in,42 x 42 x 13.8,P-GAR-3080
-Garmin fenix 6S Pro,C-GAR-3106,Garmin,Wearable,2019-08,,1.2in,42 x 42 x 13.8,P-GAR-3080
-Garmin fenix 6S Pro Solar,C-GAR-3107,Garmin,Wearable,2019-08,,1.2in,42 x 42 x 14.2,P-GAR-3080
-Garmin fenix 6X,C-GAR-3108,Garmin,Wearable,2019-08,,1.4in,51 x 51 x 14.9,P-GAR-3082
-Garmin fenix 6X Pro,C-GAR-3109,Garmin,Wearable,2019-08,,1.4in,51 x 51 x 14.9,P-GAR-3082
-Garmin fenix 6X Pro Solar,C-GAR-3110,Garmin,Wearable,2019-08,,1.4in,51 x 51 x 14.9,P-GAR-3082
-Garmin quatix 6,C-GAR-3111,Garmin,Wearable,2019-08,,1.3in,47 x 47 x 14.7,P-GAR-3081
-Garmin quatix 6X Solar,C-GAR-3112,Garmin,Wearable,2019-08,,1.4in,51 x 51 x 14.9,P-GAR-3082
-Garmin tactix Delta,C-GAR-3113,Garmin,Wearable,2019-08,,1.4in,51 x 51 x 14.9,P-GAR-3079
-Garmin tactix Delta Solar,C-GAR-3114,Garmin,Wearable,2019-08,,1.4in,51 x 51 x 14.9,P-GAR-3082
-Garmin Venu,C-GAR-3115,Garmin,Wearable,2019-09,,1.2in,43.2 x 43.2 x 12.4,P-GAR-3087
-Garmin vivoactive 4,C-GAR-3116,Garmin,Wearable,2019-09,,1.3in,45.1 x 45.1 x 12.8,P-GAR-3088
-Garmin Venu 2,C-GAR-3116,Garmin,Wearable,2021-04,,1.3in,45.4 x 45.4 x 12.2,P-GAR-3088
-Garmin vivoactive 4S,C-GAR-3117,Garmin,Wearable,2019-09,,1.1in,40 x 40 x 12.7,P-GAR-3089
-Garmin vivomove 3,C-GAR-3118,Garmin,Wearable,2019-09,,0.8in,44 x 44 x 11.3,P-GAR-3085
-Garmin vivomove 3S,C-GAR-3119,Garmin,Wearable,2019-09,,0.8in,39 x 39 x 10.9,P-GAR-3083
-Garmin vivomove Luxe,C-GAR-3120,Garmin,Wearable,2019-09,,1.2in,42 x 42 x 11.9,P-GAR-3086
-Garmin vivomove Style,C-GAR-3121,Garmin,Wearable,2019-09,,1.2in,42 x 42 x 11.9,P-GAR-3084
-Garmin Swim 2,C-GAR-3122,Garmin,Wearable,2019-10,,1.04in,42 x 42 x 11.4,P-GAR-3090
-Garmin Approach S62,C-GAR-3123,Garmin,Wearable,2020-01,,1.3in,47 x 47 x 14.8,P-GAR-3091
-Garmin Forerunner 745,C-GAR-3124,Garmin,Wearable,2020-09,,1.2in,43.8 x 43.8 x 13.3,P-GAR-3092
-Garmin Venu Sq,C-GAR-3125,Garmin,Wearable,2020-09,,1.3in,40.6 x 37.0 x 11.5,P-GAR-3093
-Garmin Venu Sq Music,C-GAR-3125,Garmin,Wearable,2020-09,,1.3in,40.6 x 37.0 x 11.5,P-GAR-3093
-Garmin Venu Sq 2,C-GAR-3125,Garmin,Wearable,2022-09,,1.41in,40.6 x 37.0 x 11.1,P-GAR-3115
-Garmin Venu Sq 2 Music,C-GAR-3125,Garmin,Wearable,2022-09,,1.41in,40.6 x 37.0 x 11.1,P-GAR-3115
-Garmin Descent Mk2,C-GAR-3126,Garmin,Wearable,2020-10,,1.4in,52 x 52 x 17.8,P-GAR-3094
-Garmin Descent Mk2i,C-GAR-3127,Garmin,Wearable,2020-10,,1.4in,52 x 52 x 17.8,P-GAR-3094
-Garmin vivofit jr 3,C-GAR-3128,Garmin,Wearable,2020-10,,0.79in,,P-GAR-3095
-Garmin Lily,C-GAR-3129,Garmin,Wearable,2021-01,,1.31in,34.5 x 34.5 x 10.15,P-GAR-3096
-Garmin Descent G1,C-GAR-3130,Garmin,Wearable,2021-02,,,45.5 x 45.5 x 15.2,P-GAR-3098
-Garmin Descent G1 Solar,C-GAR-3131,Garmin,Wearable,2021-02,,,45.5 x 45.5 x 15.2,P-GAR-3098
-Garmin Enduro,C-GAR-3132,Garmin,Wearable,2021-02,,1.4in,51 x 51 x 14.9,P-GAR-3097
-Garmin Approach S12,C-GAR-3133,Garmin,Wearable,2021-03,,,43.7 x 43.7 x 11.5,P-GAR-3099
-Garmin Approach S42,C-GAR-3134,Garmin,Wearable,2021-03,,1.2in,43.4 x 43.4 x 11.7,P-GAR-3100
-Garmin Venu 2S,C-GAR-3135,Garmin,Wearable,2021-04,,1.1in,40.4 x 40.4 x 12.1,P-GAR-3089
-Garmin Descent Mk2S,C-GAR-3136,Garmin,Wearable,2021-05,,1.2in,43 x 43 x 14.15,P-GAR-3101
-Garmin Forerunner 55,C-GAR-3137,Garmin,Wearable,2021-06,,1.04in,42 x 42 x 11.6,P-GAR-3102
-Garmin D2 Air X10,C-GAR-3138,Garmin,Wearable,2021-10,,1.3in,43 x 43 x 12.6,P-GAR-3103
-Garmin D2 Mach 1,C-GAR-3139,Garmin,Wearable,2022-01,,1.3in,47 x 47 x 15.2,P-GAR-3107
-Garmin Enduro 2,C-GAR-3140,Garmin,Wearable,2022-01,,1.4in,51 x 51 x 15.6,P-GAR-3106
-Garmin Venu 2 Plus,C-GAR-3141,Garmin,Wearable,2022-01,,1.3in,43.6 x 43.6 x 12.6,P-GAR-3088
-Garmin epix (Gen 2),C-GAR-3142,Garmin,Wearable,2022-01,,1.3in,47 x 47 x 14.5,P-GAR-3105
-Garmin fenix 7,C-GAR-3143,Garmin,Wearable,2022-01,,1.3in,47 x 47 x 14.5,P-GAR-3105
-Garmin epix Pro (Gen 2) 47mm,C-GAR-3143,Garmin,Wearable,2023-05,,1.3in,47 x 47 x 14.5,P-GAR-3105
-Garmin fenix 7 Pro,C-GAR-3143,Garmin,Wearable,2023-05,,1.3in,47 x 47 x 14.5,P-GAR-3105
-Garmin fenix 7 Sapphire Solar,C-GAR-3144,Garmin,Wearable,2022-01,,1.3in,47 x 47 x 14.5,P-GAR-3105
-Garmin fenix 7 Solar,C-GAR-3145,Garmin,Wearable,2022-01,,1.3in,47 x 47 x 14.5,P-GAR-3105
-Garmin fenix 7S,C-GAR-3146,Garmin,Wearable,2022-01,,1.2in,42 x 42 x 14.1,P-GAR-3104
-Garmin epix Pro (Gen 2) 42mm,C-GAR-3146,Garmin,Wearable,2023-05,,1.2in,42 x 42 x 14.1,P-GAR-3126
-Garmin fenix 7S Pro,C-GAR-3146,Garmin,Wearable,2023-05,,1.2in,42 x 42 x 14.1,P-GAR-3126
-Garmin fenix 7S Sapphire Solar,C-GAR-3147,Garmin,Wearable,2022-01,,1.2in,42 x 42 x 14.1,P-GAR-3104
-Garmin fenix 7S Solar,C-GAR-3148,Garmin,Wearable,2022-01,,1.2in,42 x 42 x 14.1,P-GAR-3104
-Garmin fenix 7X,C-GAR-3149,Garmin,Wearable,2022-01,,1.4in,51 x 51 x 14.9,P-GAR-3106
-Garmin epix Pro (Gen 2) 51mm,C-GAR-3149,Garmin,Wearable,2023-05,,1.4in,51 x 51 x 14.9,P-GAR-3106
-Garmin fenix 7X Pro,C-GAR-3149,Garmin,Wearable,2023-05,,1.4in,51 x 51 x 14.9,P-GAR-3106
-Garmin fenix 7X Sapphire Solar,C-GAR-3150,Garmin,Wearable,2022-01,,1.4in,51 x 51 x 14.9,P-GAR-3106
-Garmin fenix 7X Solar,C-GAR-3151,Garmin,Wearable,2022-01,,1.4in,51 x 51 x 14.9,P-GAR-3106
-Garmin quatix 7,C-GAR-3152,Garmin,Wearable,2022-01,,1.3in,47 x 47 x 14.5,P-GAR-3105
-Garmin quatix 7 Pro,C-GAR-3153,Garmin,Wearable,2022-01,,1.3in,47 x 47 x 14.6,P-GAR-3105
-Garmin tactix 7,C-GAR-3154,Garmin,Wearable,2022-01,,1.4in,51 x 51 x 16.0,P-GAR-3106
-Garmin Instinct 2,C-GAR-3155,Garmin,Wearable,2022-02,,1.27in,45 x 45 x 14.5,P-GAR-3108
-Garmin Instinct 2 Solar,C-GAR-3156,Garmin,Wearable,2022-02,,,45 x 45 x 14.5,P-GAR-3108
-Garmin Instinct 2S,C-GAR-3157,Garmin,Wearable,2022-02,,1.12in,40 x 40 x 13.3,P-GAR-3109
-Garmin Instinct 2S Solar,C-GAR-3158,Garmin,Wearable,2022-02,,1.12in,40 x 40 x 13.3,P-GAR-3109
-Garmin Bounce,C-GAR-3159,Garmin,Wearable,2022-03,,1.3in,42.0 x 42.4 x 12.6,P-GAR-3110
-Garmin vivosmart 5,C-GAR-3160,Garmin,Wearable,2022-04,,0.74in,,P-GAR-3111
-Garmin Forerunner 255,C-GAR-3161,Garmin,Wearable,2022-06,,1.3in,45.6 x 45.6 x 12.9,P-GAR-3112
-Garmin Forerunner 255 Music,C-GAR-3162,Garmin,Wearable,2022-06,,1.3in,45.6 x 45.6 x 12.9,P-GAR-3112
-Garmin Forerunner 255S,C-GAR-3163,Garmin,Wearable,2022-06,,1.1in,41 x 41 x 12.4,P-GAR-3113
-Garmin Forerunner 255S Music,C-GAR-3164,Garmin,Wearable,2022-06,,1.1in,41 x 41 x 12.4,P-GAR-3113
-Garmin Forerunner 955,C-GAR-3165,Garmin,Wearable,2022-06,,1.3in,46.5 x 46.5 x 14.4,P-GAR-3114
-Garmin Forerunner 955 Solar,C-GAR-3166,Garmin,Wearable,2022-06,,1.3in,46.5 x 46.5 x 14.4,P-GAR-3114
-Garmin Approach S70 42mm,C-GAR-3167,Garmin,Wearable,2022-09,,1.2in,42 x 42 x 12.6,P-GAR-3116
-Garmin Approach S70 47mm,C-GAR-3168,Garmin,Wearable,2022-09,,1.4in,47 x 47 x 13.4,P-GAR-3117
-Garmin MARQ (Gen 2),C-GAR-3169,Garmin,Wearable,2022-10,,1.2in,46 x 46 x 15,P-GAR-3118
-Garmin Instinct Crossover,C-GAR-3170,Garmin,Wearable,2022-11,,,45 x 45 x 16.2,P-GAR-3119
-Garmin vivomove Trend,C-GAR-3171,Garmin,Wearable,2023-02,,1.25in,40.4 x 40.4 x 11.9,P-GAR-3120
-Garmin Forerunner 265,C-GAR-3172,Garmin,Wearable,2023-03,,1.3in,46.1 x 46.1 x 12.9,P-GAR-3121
-Garmin Forerunner 265S,C-GAR-3173,Garmin,Wearable,2023-03,,1.1in,41.7 x 41.7 x 12.9,P-GAR-3122
-Garmin Forerunner 965,C-GAR-3174,Garmin,Wearable,2023-03,,1.4in,47.1 x 47.1 x 13.2,P-GAR-3123
-Garmin Instinct 2X Solar,C-GAR-3175,Garmin,Wearable,2023-04,,1.56in,50 x 50 x 14.5,P-GAR-3124
-Garmin D2 Mach 1 Pro,C-GAR-3176,Garmin,Wearable,2023-05,,1.4in,51 x 51 x 15.0,P-GAR-3125
-Garmin Venu 3,C-GAR-3177,Garmin,Wearable,2023-08,,1.4in,45 x 45 x 12,P-GAR-3127
-Garmin Venu 3S,C-GAR-3178,Garmin,Wearable,2023-08,,1.2in,41 x 41 x 12,P-GAR-3128
-Garmin vivoactive 5,C-GAR-3179,Garmin,Wearable,2023-09,,,42.2 x 42.2 x 11.1,P-GAR-3129
-Garmin Descent Mk3 43mm,C-GAR-3180,Garmin,Wearable,2023-11,,1.2in,43 x 43 x 14.3,P-GAR-3130
-Garmin Descent Mk3i 51mm,C-GAR-3181,Garmin,Wearable,2023-11,,,,P-GAR-3131
-Garmin Lily 2,C-GAR-3182,Garmin,Wearable,2024-01,,1.31in,35.4 x 35.4 x 10.1,P-GAR-3132
-Garmin Forerunner 165,C-GAR-3183,Garmin,Wearable,2024-02,,1.2in,43 x 43 x 11.6,P-GAR-3133
-Garmin Forerunner 165 Music,C-GAR-3184,Garmin,Wearable,2024-02,,1.2in,43 x 43 x 11.6,P-GAR-3133
-Garmin Enduro 3,C-GAR-3185,Garmin,Wearable,2024-08,,1.4in,51 x 51 x 15.7,P-GAR-3138
-Garmin fenix 8 AMOLED 43mm,C-GAR-3186,Garmin,Wearable,2024-08,,1.3in,43 x 43 x 13.8,P-GAR-3134
-Garmin fenix 8 AMOLED 47mm,C-GAR-3187,Garmin,Wearable,2024-08,,1.4in,47 x 47 x 13.8,P-GAR-3135
-Garmin fenix 8 AMOLED 51mm,C-GAR-3188,Garmin,Wearable,2024-08,,1.4in,51 x 51 x 14.7,P-GAR-3136
-Garmin fenix 8 Solar 47mm,C-GAR-3189,Garmin,Wearable,2024-08,,1.3in,47 x 47 x 15.2,P-GAR-3105
-Garmin fenix 8 Solar 51mm,C-GAR-3190,Garmin,Wearable,2024-08,,1.4in,51 x 51 x 15.4,P-GAR-3137
-Garmin fenix E 47mm,C-GAR-3191,Garmin,Wearable,2024-08,,1.3in,47 x 47 x 14.5,P-GAR-3105
-Garmin Lily 2 Active,C-GAR-3192,Garmin,Wearable,2024-09,,1.31in,38 x 38 x 11,P-GAR-3139
-Garmin Descent X50i,C-GAR-3193,Garmin,Wearable,2024-11,,,,P-GAR-3140
-Garmin Descent G2,C-GAR-3194,Garmin,Wearable,2025-01,,1.2in,45.5 x 45.5 x 15.2,P-GAR-3147
-Garmin Instinct 3 AMOLED 45mm,C-GAR-3195,Garmin,Wearable,2025-01,,1.2in,45 x 45 x 14.9,P-GAR-3141
-Garmin Instinct 3 AMOLED 50mm,C-GAR-3196,Garmin,Wearable,2025-01,,1.3in,50 x 50 x 14.4,P-GAR-3142
-Garmin Instinct 3 Solar 45mm,C-GAR-3197,Garmin,Wearable,2025-01,,,45 x 45 x 14.9,P-GAR-3143
-Garmin Instinct 3 Solar 50mm,C-GAR-3198,Garmin,Wearable,2025-01,,1.56in,50 x 50 x 14.4,P-GAR-3144
-Garmin Instinct E 40mm,C-GAR-3199,Garmin,Wearable,2025-01,,1.22in,40 x 40 x 13.6,P-GAR-3145
-Garmin Instinct E 45mm,C-GAR-3200,Garmin,Wearable,2025-01,,1.27in,45 x 45 x 14.2,P-GAR-3146
-Garmin tactix 8 AMOLED 47mm,C-GAR-3201,Garmin,Wearable,2025-02,,1.4in,47 x 47 x 15.2,P-GAR-3148
-Garmin tactix 8 AMOLED 51mm,C-GAR-3202,Garmin,Wearable,2025-02,,1.4in,51 x 51 x 14.7,P-GAR-3149
-Garmin tactix 8 Solar 51mm,C-GAR-3203,Garmin,Wearable,2025-02,,1.4in,51 x 51 x 15.4,P-GAR-3150
-Garmin Approach S44,C-GAR-3204,Garmin,Wearable,2025-03,,1.2in,43 x 43 x 11.4,P-GAR-3151
-Garmin Approach S50,C-GAR-3205,Garmin,Wearable,2025-03,,1.2in,43 x 43 x 11.4,P-GAR-3152
-Garmin Instinct 3 Tactical Edition AMOLED 50mm,C-GAR-3206,Garmin,Wearable,2025-04,,1.3in,50 x 50 x 14.4,P-GAR-3154
-Garmin Instinct 3 Tactical Edition Solar 45mm,C-GAR-3207,Garmin,Wearable,2025-04,,1.27in,45 x 45 x 14.9,P-GAR-3155
-Garmin Instinct 3 Tactical Edition Solar 50mm,C-GAR-3208,Garmin,Wearable,2025-04,,1.56in,50 x 50 x 14.4,P-GAR-3156
-Garmin vivoactive 6,C-GAR-3209,Garmin,Wearable,2025-04,,,42.2 x 42.2 x 10.9,P-GAR-3153
-Garmin Forerunner 570 42mm,C-GAR-3210,Garmin,Wearable,2025-05,,1.2in,,P-GAR-3157
-Garmin Forerunner 570 47mm,C-GAR-3211,Garmin,Wearable,2025-05,,1.4in,47 x 47 x 12.9,P-GAR-3158
-Garmin Forerunner 970,C-GAR-3212,Garmin,Wearable,2025-05,,1.4in,47 x 47 x 12.9,P-GAR-3158
-Garmin Venu X1,C-GAR-3213,Garmin,Wearable,2025-06,,2in,46 x 41 x 7.9,P-GAR-3161
-Garmin quatix 8 47mm,C-GAR-3214,Garmin,Wearable,2025-06,,1.4in,47 x 47 x 13.8,P-GAR-3159
-Garmin quatix 8 51mm,C-GAR-3215,Garmin,Wearable,2025-06,,1.4in,51 x 51 x 14.7,P-GAR-3160
-Garmin Bounce 2,C-GAR-3216,Garmin,Wearable,2025-09,,1.2in,43 x 43 x 12.4,P-GAR-3168
-Garmin Descent X30,C-GAR-3217,Garmin,Wearable,2025-09,,,,P-GAR-3169
-Garmin Instinct Crossover AMOLED,C-GAR-3218,Garmin,Wearable,2025-09,,1.2in,46.6 x 46.6 x 15.1,P-GAR-3167
-Garmin Venu 4 41mm,C-GAR-3219,Garmin,Wearable,2025-09,,1.2in,41 x 41 x 12,P-GAR-3165
-Garmin Venu 4 45mm,C-GAR-3220,Garmin,Wearable,2025-09,,1.4in,45 x 45 x 12.5,P-GAR-3166
-Garmin fenix 8 Pro AMOLED 47mm,C-GAR-3221,Garmin,Wearable,2025-09,,1.4in,47 x 47 x 16,P-GAR-3162
-Garmin fenix 8 Pro AMOLED 51mm,C-GAR-3222,Garmin,Wearable,2025-09,,1.4in,51 x 51 x 16.5,P-GAR-3163
-Garmin fenix 8 Pro MicroLED 51mm,C-GAR-3223,Garmin,Wearable,2025-09,,1.4in,51 x 51 x 16.5,P-GAR-3164
-Garmin D2 Air X15,C-GAR-3224,Garmin,Wearable,2025-10,,1.4in,45 x 45 x 12.5,P-GAR-3170
-Garmin D2 Mach 2 47mm,C-GAR-3225,Garmin,Wearable,2025-10,,1.4in,47 x 47 x 13.8,P-GAR-3171
-Garmin D2 Mach 2 51mm,C-GAR-3226,Garmin,Wearable,2025-10,,,,P-GAR-3172
-Garmin Approach J1,C-GAR-3227,Garmin,Wearable,2026-01,,,,P-GAR-3174
-Garmin quatix 8 Pro 47mm,C-GAR-3228,Garmin,Wearable,2026-01,,1.4in,47 x 47 x 15.2,P-GAR-3173
-Garmin tactix 8 Cerakote Edition,C-GAR-3229,Garmin,Wearable,2026-01,,1.4in,,P-GAR-3175
-Garmin D2 Mach 2 Pro,C-GAR-3230,Garmin,Wearable,2026-04,,1.4in,51 x 51 x 16.5,P-GAR-3176
-Garmin Forerunner 170,C-GAR-3231,Garmin,Wearable,2026-05,,1.2in,42.6 x 42.6 x 11.9,P-GAR-3177
-Garmin Forerunner 170 Music,C-GAR-3232,Garmin,Wearable,2026-05,,1.2in,42.6 x 42.6 x 11.9,P-GAR-3177
-Garmin Forerunner 70,C-GAR-3233,Garmin,Wearable,2026-05,,1.2in,42.6 x 42.6 x 11.9,P-GAR-3177
-Garmin fenix 9 43mm,C-GAR-3234,Garmin,Wearable,2026-08,,1.3in,43 x 43 x 13.8,P-GAR-3178
-Garmin fenix 9 47mm,C-GAR-3235,Garmin,Wearable,2026-08,,1.4in,47 x 47 x 13.8,P-GAR-3179
-Garmin fenix 9 51mm,C-GAR-3236,Garmin,Wearable,2026-08,,1.4in,51 x 51 x 14.7,P-GAR-3181
-Garmin fenix 9 Pro 43mm,C-GAR-3237,Garmin,Wearable,2026-08,,1.3in,43 x 43 x 13.3,P-GAR-3178
-Garmin fenix 9 Pro 47mm,C-GAR-3238,Garmin,Wearable,2026-08,,1.4in,47 x 47 x 13.8,P-GAR-3179
-Garmin fenix 9 Pro 51mm,C-GAR-3239,Garmin,Wearable,2026-08,,1.5in,51 x 51 x 15.8,P-GAR-3182
-Garmin fenix 9 Pro Solar 47mm,C-GAR-3240,Garmin,Wearable,2026-08,,1.3in,47 x 47 x 15.8,P-GAR-3180
-Garmin fenix 9 Pro Solar 51mm,C-GAR-3241,Garmin,Wearable,2026-08,,1.4in,51 x 51 x 16.6,P-GAR-3183
-Garmin Approach S72 43mm,C-GAR-3242,Garmin,Wearable,2026-10,,1.3in,43 x 43 x 12.93,P-GAR-3185
-Garmin Approach S72 47mm,C-GAR-3243,Garmin,Wearable,2026-10,,,,P-GAR-3186
-Garmin Enduro 4,C-GAR-3244,Garmin,Wearable,2026-10,,1.4in,51 x 51 x 15.7,P-GAR-3184
-Garmin MARQ (Gen 3) Adventurer,C-GAR-3245,Garmin,Wearable,2026-10,,1.4in,47 x 47 x 15,P-GAR-3187
-Garmin MARQ (Gen 3) Athlete,C-GAR-3246,Garmin,Wearable,2026-10,,1.4in,47 x 47 x 15,P-GAR-3187
-Garmin MARQ (Gen 3) Aviator,C-GAR-3247,Garmin,Wearable,2026-10,,1.4in,47 x 47 x 15,P-GAR-3187
-Garmin MARQ (Gen 3) Commander,C-GAR-3248,Garmin,Wearable,2026-10,,1.4in,47 x 47 x 15,P-GAR-3187
-Garmin MARQ (Gen 3) Diver,C-GAR-3249,Garmin,Wearable,2026-10,,1.4in,47 x 47 x 15,P-GAR-3187
-Garmin MARQ (Gen 3) Golfer,C-GAR-3250,Garmin,Wearable,2026-10,,1.4in,47 x 47 x 15,P-GAR-3187
-Garmin Descent X10,C-GAR-3251,Garmin,Wearable,2026-11,,,,P-GAR-3188
+Garmin fenix 6 Pro,C-GAR-3102,Garmin,Wearable,2019-08,,1.3in,47 x 47 x 14.7,P-GAR-3081
+Garmin fenix 6 Pro Solar,C-GAR-3103,Garmin,Wearable,2019-08,,1.3in,47 x 47 x 15.1,P-GAR-3081
+Garmin fenix 6S,C-GAR-3104,Garmin,Wearable,2019-08,,1.2in,42 x 42 x 13.8,P-GAR-3080
+Garmin fenix 6S Pro,C-GAR-3105,Garmin,Wearable,2019-08,,1.2in,42 x 42 x 13.8,P-GAR-3080
+Garmin fenix 6S Pro Solar,C-GAR-3106,Garmin,Wearable,2019-08,,1.2in,42 x 42 x 14.2,P-GAR-3080
+Garmin fenix 6X,C-GAR-3107,Garmin,Wearable,2019-08,,1.4in,51 x 51 x 14.9,P-GAR-3082
+Garmin fenix 6X Pro,C-GAR-3108,Garmin,Wearable,2019-08,,1.4in,51 x 51 x 14.9,P-GAR-3082
+Garmin fenix 6X Pro Solar,C-GAR-3109,Garmin,Wearable,2019-08,,1.4in,51 x 51 x 14.9,P-GAR-3082
+Garmin quatix 6,C-GAR-3110,Garmin,Wearable,2019-08,,1.3in,47 x 47 x 14.7,P-GAR-3081
+Garmin quatix 6X Solar,C-GAR-3111,Garmin,Wearable,2019-08,,1.4in,51 x 51 x 14.9,P-GAR-3082
+Garmin tactix Delta,C-GAR-3112,Garmin,Wearable,2019-08,,1.4in,51 x 51 x 14.9,P-GAR-3079
+Garmin tactix Delta Solar,C-GAR-3113,Garmin,Wearable,2019-08,,1.4in,51 x 51 x 14.9,P-GAR-3082
+Garmin Venu,C-GAR-3114,Garmin,Wearable,2019-09,,1.2in,43.2 x 43.2 x 12.4,P-GAR-3087
+Garmin vivoactive 4,C-GAR-3115,Garmin,Wearable,2019-09,,1.3in,45.1 x 45.1 x 12.8,P-GAR-3088
+Garmin Venu 2,C-GAR-3115,Garmin,Wearable,2021-04,,1.3in,45.4 x 45.4 x 12.2,P-GAR-3088
+Garmin vivoactive 4S,C-GAR-3116,Garmin,Wearable,2019-09,,1.1in,40 x 40 x 12.7,P-GAR-3089
+Garmin vivomove 3,C-GAR-3117,Garmin,Wearable,2019-09,,0.8in,44 x 44 x 11.3,P-GAR-3085
+Garmin vivomove 3S,C-GAR-3118,Garmin,Wearable,2019-09,,0.8in,39 x 39 x 10.9,P-GAR-3083
+Garmin vivomove Luxe,C-GAR-3119,Garmin,Wearable,2019-09,,1.2in,42 x 42 x 11.9,P-GAR-3086
+Garmin vivomove Style,C-GAR-3120,Garmin,Wearable,2019-09,,1.2in,42 x 42 x 11.9,P-GAR-3084
+Garmin Swim 2,C-GAR-3121,Garmin,Wearable,2019-10,,1.04in,42 x 42 x 11.4,P-GAR-3090
+Garmin Approach S62,C-GAR-3122,Garmin,Wearable,2020-01,,1.3in,47 x 47 x 14.8,P-GAR-3091
+Garmin Forerunner 745,C-GAR-3123,Garmin,Wearable,2020-09,,1.2in,43.8 x 43.8 x 13.3,P-GAR-3092
+Garmin Venu Sq,C-GAR-3124,Garmin,Wearable,2020-09,,1.3in,40.6 x 37.0 x 11.5,P-GAR-3093
+Garmin Venu Sq Music,C-GAR-3124,Garmin,Wearable,2020-09,,1.3in,40.6 x 37.0 x 11.5,P-GAR-3093
+Garmin Venu Sq 2,C-GAR-3124,Garmin,Wearable,2022-09,,1.41in,40.6 x 37.0 x 11.1,P-GAR-3115
+Garmin Venu Sq 2 Music,C-GAR-3124,Garmin,Wearable,2022-09,,1.41in,40.6 x 37.0 x 11.1,P-GAR-3115
+Garmin Descent Mk2,C-GAR-3125,Garmin,Wearable,2020-10,,1.4in,52 x 52 x 17.8,P-GAR-3094
+Garmin Descent Mk2i,C-GAR-3126,Garmin,Wearable,2020-10,,1.4in,52 x 52 x 17.8,P-GAR-3094
+Garmin vivofit jr 3,C-GAR-3127,Garmin,Wearable,2020-10,,0.79in,,P-GAR-3095
+Garmin Lily,C-GAR-3128,Garmin,Wearable,2021-01,,1.31in,34.5 x 34.5 x 10.15,P-GAR-3096
+Garmin Descent G1,C-GAR-3129,Garmin,Wearable,2021-02,,,45.5 x 45.5 x 15.2,P-GAR-3098
+Garmin Descent G1 Solar,C-GAR-3130,Garmin,Wearable,2021-02,,,45.5 x 45.5 x 15.2,P-GAR-3098
+Garmin Enduro,C-GAR-3131,Garmin,Wearable,2021-02,,1.4in,51 x 51 x 14.9,P-GAR-3097
+Garmin Approach S12,C-GAR-3132,Garmin,Wearable,2021-03,,,43.7 x 43.7 x 11.5,P-GAR-3099
+Garmin Approach S42,C-GAR-3133,Garmin,Wearable,2021-03,,1.2in,43.4 x 43.4 x 11.7,P-GAR-3100
+Garmin Venu 2S,C-GAR-3134,Garmin,Wearable,2021-04,,1.1in,40.4 x 40.4 x 12.1,P-GAR-3089
+Garmin Descent Mk2S,C-GAR-3135,Garmin,Wearable,2021-05,,1.2in,43 x 43 x 14.15,P-GAR-3101
+Garmin Forerunner 55,C-GAR-3136,Garmin,Wearable,2021-06,,1.04in,42 x 42 x 11.6,P-GAR-3102
+Garmin D2 Air X10,C-GAR-3137,Garmin,Wearable,2021-10,,1.3in,43 x 43 x 12.6,P-GAR-3103
+Garmin D2 Mach 1,C-GAR-3138,Garmin,Wearable,2022-01,,1.3in,47 x 47 x 15.2,P-GAR-3107
+Garmin Enduro 2,C-GAR-3139,Garmin,Wearable,2022-01,,1.4in,51 x 51 x 15.6,P-GAR-3106
+Garmin Venu 2 Plus,C-GAR-3140,Garmin,Wearable,2022-01,,1.3in,43.6 x 43.6 x 12.6,P-GAR-3088
+Garmin epix (Gen 2),C-GAR-3141,Garmin,Wearable,2022-01,,1.3in,47 x 47 x 14.5,P-GAR-3105
+Garmin fenix 7,C-GAR-3142,Garmin,Wearable,2022-01,,1.3in,47 x 47 x 14.5,P-GAR-3105
+Garmin epix Pro (Gen 2) 47mm,C-GAR-3142,Garmin,Wearable,2023-05,,1.3in,47 x 47 x 14.5,P-GAR-3105
+Garmin fenix 7 Pro,C-GAR-3142,Garmin,Wearable,2023-05,,1.3in,47 x 47 x 14.5,P-GAR-3105
+Garmin fenix 7 Sapphire Solar,C-GAR-3143,Garmin,Wearable,2022-01,,1.3in,47 x 47 x 14.5,P-GAR-3105
+Garmin fenix 7 Solar,C-GAR-3144,Garmin,Wearable,2022-01,,1.3in,47 x 47 x 14.5,P-GAR-3105
+Garmin fenix 7S,C-GAR-3145,Garmin,Wearable,2022-01,,1.2in,42 x 42 x 14.1,P-GAR-3104
+Garmin epix Pro (Gen 2) 42mm,C-GAR-3145,Garmin,Wearable,2023-05,,1.2in,42 x 42 x 14.1,P-GAR-3126
+Garmin fenix 7S Pro,C-GAR-3145,Garmin,Wearable,2023-05,,1.2in,42 x 42 x 14.1,P-GAR-3126
+Garmin fenix 7S Sapphire Solar,C-GAR-3146,Garmin,Wearable,2022-01,,1.2in,42 x 42 x 14.1,P-GAR-3104
+Garmin fenix 7S Solar,C-GAR-3147,Garmin,Wearable,2022-01,,1.2in,42 x 42 x 14.1,P-GAR-3104
+Garmin fenix 7X,C-GAR-3148,Garmin,Wearable,2022-01,,1.4in,51 x 51 x 14.9,P-GAR-3106
+Garmin epix Pro (Gen 2) 51mm,C-GAR-3148,Garmin,Wearable,2023-05,,1.4in,51 x 51 x 14.9,P-GAR-3106
+Garmin fenix 7X Pro,C-GAR-3148,Garmin,Wearable,2023-05,,1.4in,51 x 51 x 14.9,P-GAR-3106
+Garmin fenix 7X Sapphire Solar,C-GAR-3149,Garmin,Wearable,2022-01,,1.4in,51 x 51 x 14.9,P-GAR-3106
+Garmin fenix 7X Solar,C-GAR-3150,Garmin,Wearable,2022-01,,1.4in,51 x 51 x 14.9,P-GAR-3106
+Garmin quatix 7,C-GAR-3151,Garmin,Wearable,2022-01,,1.3in,47 x 47 x 14.5,P-GAR-3105
+Garmin quatix 7 Pro,C-GAR-3152,Garmin,Wearable,2022-01,,1.3in,47 x 47 x 14.6,P-GAR-3105
+Garmin tactix 7,C-GAR-3153,Garmin,Wearable,2022-01,,1.4in,51 x 51 x 16.0,P-GAR-3106
+Garmin Instinct 2,C-GAR-3154,Garmin,Wearable,2022-02,,1.27in,45 x 45 x 14.5,P-GAR-3108
+Garmin Instinct 2 Solar,C-GAR-3155,Garmin,Wearable,2022-02,,,45 x 45 x 14.5,P-GAR-3108
+Garmin Instinct 2S,C-GAR-3156,Garmin,Wearable,2022-02,,1.12in,40 x 40 x 13.3,P-GAR-3109
+Garmin Instinct 2S Solar,C-GAR-3157,Garmin,Wearable,2022-02,,1.12in,40 x 40 x 13.3,P-GAR-3109
+Garmin Bounce,C-GAR-3158,Garmin,Wearable,2022-03,,1.3in,42.0 x 42.4 x 12.6,P-GAR-3110
+Garmin vivosmart 5,C-GAR-3159,Garmin,Wearable,2022-04,,0.74in,,P-GAR-3111
+Garmin Forerunner 255,C-GAR-3160,Garmin,Wearable,2022-06,,1.3in,45.6 x 45.6 x 12.9,P-GAR-3112
+Garmin Forerunner 255 Music,C-GAR-3160,Garmin,Wearable,2022-06,,1.3in,45.6 x 45.6 x 12.9,P-GAR-3112
+Garmin Forerunner 255S,C-GAR-3161,Garmin,Wearable,2022-06,,1.1in,41 x 41 x 12.4,P-GAR-3113
+Garmin Forerunner 255S Music,C-GAR-3162,Garmin,Wearable,2022-06,,1.1in,41 x 41 x 12.4,P-GAR-3113
+Garmin Forerunner 955,C-GAR-3163,Garmin,Wearable,2022-06,,1.3in,46.5 x 46.5 x 14.4,P-GAR-3114
+Garmin Forerunner 955 Solar,C-GAR-3163,Garmin,Wearable,2022-06,,1.3in,46.5 x 46.5 x 14.4,P-GAR-3114
+Garmin Approach S70 42mm,C-GAR-3164,Garmin,Wearable,2022-09,,1.2in,42 x 42 x 12.6,P-GAR-3116
+Garmin Approach S70 47mm,C-GAR-3165,Garmin,Wearable,2022-09,,1.4in,47 x 47 x 13.4,P-GAR-3117
+Garmin MARQ (Gen 2),C-GAR-3166,Garmin,Wearable,2022-10,,1.2in,46 x 46 x 15,P-GAR-3118
+Garmin Instinct Crossover,C-GAR-3167,Garmin,Wearable,2022-11,,,45 x 45 x 16.2,P-GAR-3119
+Garmin vivomove Trend,C-GAR-3168,Garmin,Wearable,2023-02,,1.25in,40.4 x 40.4 x 11.9,P-GAR-3120
+Garmin Forerunner 265,C-GAR-3169,Garmin,Wearable,2023-03,,1.3in,46.1 x 46.1 x 12.9,P-GAR-3121
+Garmin Forerunner 265S,C-GAR-3170,Garmin,Wearable,2023-03,,1.1in,41.7 x 41.7 x 12.9,P-GAR-3122
+Garmin Forerunner 965,C-GAR-3171,Garmin,Wearable,2023-03,,1.4in,47.1 x 47.1 x 13.2,P-GAR-3123
+Garmin Instinct 2X Solar,C-GAR-3172,Garmin,Wearable,2023-04,,1.56in,50 x 50 x 14.5,P-GAR-3124
+Garmin D2 Mach 1 Pro,C-GAR-3173,Garmin,Wearable,2023-05,,1.4in,51 x 51 x 15.0,P-GAR-3125
+Garmin Venu 3,C-GAR-3174,Garmin,Wearable,2023-08,,1.4in,45 x 45 x 12,P-GAR-3127
+Garmin Venu 3S,C-GAR-3175,Garmin,Wearable,2023-08,,1.2in,41 x 41 x 12,P-GAR-3128
+Garmin vivoactive 5,C-GAR-3176,Garmin,Wearable,2023-09,,,42.2 x 42.2 x 11.1,P-GAR-3129
+Garmin Descent Mk3 43mm,C-GAR-3177,Garmin,Wearable,2023-11,,1.2in,43 x 43 x 14.3,P-GAR-3130
+Garmin Descent Mk3i 51mm,C-GAR-3178,Garmin,Wearable,2023-11,,,,P-GAR-3131
+Garmin Lily 2,C-GAR-3179,Garmin,Wearable,2024-01,,1.31in,35.4 x 35.4 x 10.1,P-GAR-3132
+Garmin Forerunner 165,C-GAR-3180,Garmin,Wearable,2024-02,,1.2in,43 x 43 x 11.6,P-GAR-3133
+Garmin Forerunner 165 Music,C-GAR-3181,Garmin,Wearable,2024-02,,1.2in,43 x 43 x 11.6,P-GAR-3133
+Garmin Enduro 3,C-GAR-3182,Garmin,Wearable,2024-08,,1.4in,51 x 51 x 15.7,P-GAR-3138
+Garmin fenix 8 AMOLED 43mm,C-GAR-3183,Garmin,Wearable,2024-08,,1.3in,43 x 43 x 13.8,P-GAR-3134
+Garmin fenix 8 AMOLED 47mm,C-GAR-3184,Garmin,Wearable,2024-08,,1.4in,47 x 47 x 13.8,P-GAR-3135
+Garmin fenix 8 AMOLED 51mm,C-GAR-3185,Garmin,Wearable,2024-08,,1.4in,51 x 51 x 14.7,P-GAR-3136
+Garmin fenix 8 Solar 47mm,C-GAR-3186,Garmin,Wearable,2024-08,,1.3in,47 x 47 x 15.2,P-GAR-3105
+Garmin fenix 8 Solar 51mm,C-GAR-3187,Garmin,Wearable,2024-08,,1.4in,51 x 51 x 15.4,P-GAR-3137
+Garmin fenix E 47mm,C-GAR-3188,Garmin,Wearable,2024-08,,1.3in,47 x 47 x 14.5,P-GAR-3105
+Garmin Lily 2 Active,C-GAR-3189,Garmin,Wearable,2024-09,,1.31in,38 x 38 x 11,P-GAR-3139
+Garmin Descent X50i,C-GAR-3190,Garmin,Wearable,2024-11,,,,P-GAR-3140
+Garmin Descent G2,C-GAR-3191,Garmin,Wearable,2025-01,,1.2in,45.5 x 45.5 x 15.2,P-GAR-3147
+Garmin Instinct 3 AMOLED 45mm,C-GAR-3192,Garmin,Wearable,2025-01,,1.2in,45 x 45 x 14.9,P-GAR-3141
+Garmin Instinct 3 AMOLED 50mm,C-GAR-3193,Garmin,Wearable,2025-01,,1.3in,50 x 50 x 14.4,P-GAR-3142
+Garmin Instinct 3 Solar 45mm,C-GAR-3194,Garmin,Wearable,2025-01,,,45 x 45 x 14.9,P-GAR-3143
+Garmin Instinct 3 Solar 50mm,C-GAR-3195,Garmin,Wearable,2025-01,,1.56in,50 x 50 x 14.4,P-GAR-3144
+Garmin Instinct E 40mm,C-GAR-3196,Garmin,Wearable,2025-01,,1.22in,40 x 40 x 13.6,P-GAR-3145
+Garmin Instinct E 45mm,C-GAR-3197,Garmin,Wearable,2025-01,,1.27in,45 x 45 x 14.2,P-GAR-3146
+Garmin tactix 8 AMOLED 47mm,C-GAR-3198,Garmin,Wearable,2025-02,,1.4in,47 x 47 x 15.2,P-GAR-3148
+Garmin tactix 8 AMOLED 51mm,C-GAR-3199,Garmin,Wearable,2025-02,,1.4in,51 x 51 x 14.7,P-GAR-3149
+Garmin tactix 8 Solar 51mm,C-GAR-3200,Garmin,Wearable,2025-02,,1.4in,51 x 51 x 15.4,P-GAR-3150
+Garmin Approach S44,C-GAR-3201,Garmin,Wearable,2025-03,,1.2in,43 x 43 x 11.4,P-GAR-3151
+Garmin Approach S50,C-GAR-3202,Garmin,Wearable,2025-03,,1.2in,43 x 43 x 11.4,P-GAR-3152
+Garmin Instinct 3 Tactical Edition AMOLED 50mm,C-GAR-3203,Garmin,Wearable,2025-04,,1.3in,50 x 50 x 14.4,P-GAR-3154
+Garmin Instinct 3 Tactical Edition Solar 45mm,C-GAR-3204,Garmin,Wearable,2025-04,,1.27in,45 x 45 x 14.9,P-GAR-3155
+Garmin Instinct 3 Tactical Edition Solar 50mm,C-GAR-3205,Garmin,Wearable,2025-04,,1.56in,50 x 50 x 14.4,P-GAR-3156
+Garmin vivoactive 6,C-GAR-3206,Garmin,Wearable,2025-04,,,42.2 x 42.2 x 10.9,P-GAR-3153
+Garmin Forerunner 570 42mm,C-GAR-3207,Garmin,Wearable,2025-05,,1.2in,,P-GAR-3157
+Garmin Forerunner 570 47mm,C-GAR-3208,Garmin,Wearable,2025-05,,1.4in,47 x 47 x 12.9,P-GAR-3158
+Garmin Forerunner 970,C-GAR-3209,Garmin,Wearable,2025-05,,1.4in,47 x 47 x 12.9,P-GAR-3158
+Garmin Venu X1,C-GAR-3210,Garmin,Wearable,2025-06,,2in,46 x 41 x 7.9,P-GAR-3161
+Garmin quatix 8 47mm,C-GAR-3211,Garmin,Wearable,2025-06,,1.4in,47 x 47 x 13.8,P-GAR-3159
+Garmin quatix 8 51mm,C-GAR-3212,Garmin,Wearable,2025-06,,1.4in,51 x 51 x 14.7,P-GAR-3160
+Garmin Bounce 2,C-GAR-3213,Garmin,Wearable,2025-09,,1.2in,43 x 43 x 12.4,P-GAR-3168
+Garmin Descent X30,C-GAR-3214,Garmin,Wearable,2025-09,,,,P-GAR-3169
+Garmin Instinct Crossover AMOLED,C-GAR-3215,Garmin,Wearable,2025-09,,1.2in,46.6 x 46.6 x 15.1,P-GAR-3167
+Garmin Venu 4 41mm,C-GAR-3216,Garmin,Wearable,2025-09,,1.2in,41 x 41 x 12,P-GAR-3165
+Garmin Venu 4 45mm,C-GAR-3217,Garmin,Wearable,2025-09,,1.4in,45 x 45 x 12.5,P-GAR-3166
+Garmin fenix 8 Pro AMOLED 47mm,C-GAR-3218,Garmin,Wearable,2025-09,,1.4in,47 x 47 x 16,P-GAR-3162
+Garmin fenix 8 Pro AMOLED 51mm,C-GAR-3219,Garmin,Wearable,2025-09,,1.4in,51 x 51 x 16.5,P-GAR-3163
+Garmin fenix 8 Pro MicroLED 51mm,C-GAR-3220,Garmin,Wearable,2025-09,,1.4in,51 x 51 x 16.5,P-GAR-3164
+Garmin D2 Air X15,C-GAR-3221,Garmin,Wearable,2025-10,,1.4in,45 x 45 x 12.5,P-GAR-3170
+Garmin D2 Mach 2 47mm,C-GAR-3222,Garmin,Wearable,2025-10,,1.4in,47 x 47 x 13.8,P-GAR-3171
+Garmin D2 Mach 2 51mm,C-GAR-3223,Garmin,Wearable,2025-10,,,,P-GAR-3172
+Garmin Approach J1,C-GAR-3224,Garmin,Wearable,2026-01,,,,P-GAR-3174
+Garmin quatix 8 Pro 47mm,C-GAR-3225,Garmin,Wearable,2026-01,,1.4in,47 x 47 x 15.2,P-GAR-3173
+Garmin tactix 8 Cerakote Edition,C-GAR-3226,Garmin,Wearable,2026-01,,1.4in,,P-GAR-3175
+Garmin D2 Mach 2 Pro,C-GAR-3227,Garmin,Wearable,2026-04,,1.4in,51 x 51 x 16.5,P-GAR-3176
+Garmin Forerunner 170,C-GAR-3228,Garmin,Wearable,2026-05,,1.2in,42.6 x 42.6 x 11.9,P-GAR-3177
+Garmin Forerunner 170 Music,C-GAR-3229,Garmin,Wearable,2026-05,,1.2in,42.6 x 42.6 x 11.9,P-GAR-3177
+Garmin Forerunner 70,C-GAR-3230,Garmin,Wearable,2026-05,,1.2in,42.6 x 42.6 x 11.9,P-GAR-3177
+Garmin fenix 9 43mm,C-GAR-3231,Garmin,Wearable,2026-08,,1.3in,43 x 43 x 13.8,P-GAR-3178
+Garmin fenix 9 47mm,C-GAR-3232,Garmin,Wearable,2026-08,,1.4in,47 x 47 x 13.8,P-GAR-3179
+Garmin fenix 9 51mm,C-GAR-3233,Garmin,Wearable,2026-08,,1.4in,51 x 51 x 14.7,P-GAR-3181
+Garmin fenix 9 Pro 43mm,C-GAR-3234,Garmin,Wearable,2026-08,,1.3in,43 x 43 x 13.3,P-GAR-3178
+Garmin fenix 9 Pro 47mm,C-GAR-3235,Garmin,Wearable,2026-08,,1.4in,47 x 47 x 13.8,P-GAR-3179
+Garmin fenix 9 Pro 51mm,C-GAR-3236,Garmin,Wearable,2026-08,,1.5in,51 x 51 x 15.8,P-GAR-3182
+Garmin fenix 9 Pro Solar 47mm,C-GAR-3237,Garmin,Wearable,2026-08,,1.3in,47 x 47 x 15.8,P-GAR-3180
+Garmin fenix 9 Pro Solar 51mm,C-GAR-3238,Garmin,Wearable,2026-08,,1.4in,51 x 51 x 16.6,P-GAR-3183
+Garmin Approach S72 43mm,C-GAR-3239,Garmin,Wearable,2026-10,,1.3in,43 x 43 x 12.93,P-GAR-3185
+Garmin Approach S72 47mm,C-GAR-3240,Garmin,Wearable,2026-10,,,,P-GAR-3186
+Garmin Enduro 4,C-GAR-3241,Garmin,Wearable,2026-10,,1.4in,51 x 51 x 15.7,P-GAR-3184
+Garmin MARQ (Gen 3) Adventurer,C-GAR-3242,Garmin,Wearable,2026-10,,1.4in,47 x 47 x 15,P-GAR-3187
+Garmin MARQ (Gen 3) Athlete,C-GAR-3243,Garmin,Wearable,2026-10,,1.4in,47 x 47 x 15,P-GAR-3187
+Garmin MARQ (Gen 3) Aviator,C-GAR-3244,Garmin,Wearable,2026-10,,1.4in,47 x 47 x 15,P-GAR-3187
+Garmin MARQ (Gen 3) Commander,C-GAR-3245,Garmin,Wearable,2026-10,,1.4in,47 x 47 x 15,P-GAR-3187
+Garmin MARQ (Gen 3) Diver,C-GAR-3246,Garmin,Wearable,2026-10,,1.4in,47 x 47 x 15,P-GAR-3187
+Garmin MARQ (Gen 3) Golfer,C-GAR-3247,Garmin,Wearable,2026-10,,1.4in,47 x 47 x 15,P-GAR-3187
+Garmin Descent X10,C-GAR-3248,Garmin,Wearable,2026-11,,,,P-GAR-3188
 Gigabyte GSmart 2005,C-GIG-1001,Gigabyte,Phone,2005-06,,2.4in,109 x 53.5 x 24,P-GIG-1001
 Gigabyte GSmart i,C-GIG-1002,Gigabyte,Phone,2005-06,,2.4in,106.2 x 53 x 19.5,P-GIG-1002
 Gigabyte GSmart i (128),C-GIG-1003,Gigabyte,Phone,2005-06,,2.4in,106.6 x 53.2 x 19.8,P-GIG-1003
@@ -12820,22 +12820,22 @@ Redmi Watch 4,C-XIA-3031,Xiaomi / Redmi / Poco,Wearable,2023-11,M2314W1,1.97in,4
 Xiaomi Watch 2,C-XIA-3032,Xiaomi / Redmi / Poco,Wearable,2024-02,M2320W1,1.43in,47.5 x 45.9 x 11.8,P-XIA-3029
 Xiaomi Watch S4 Sport,C-XIA-3033,Xiaomi / Redmi / Poco,Wearable,2024-07,M2312W1,1.43in,46.9 x 46.9 x 12.6,P-XIA-3030
 Redmi Watch 5 Active,C-XIA-3034,Xiaomi / Redmi / Poco,Wearable,2024-08,,2.0in,49.1 x 40.4 x 11.4,P-XIA-3032
-Redmi Watch 5 Lite,C-XIA-3035,Xiaomi / Redmi / Poco,Wearable,2024-09,M2352W1,1.96in,49.1 x 40.4 x 11.4,P-XIA-3033
-Xiaomi Smart Band 9 Pro,C-XIA-3036,Xiaomi / Redmi / Poco,Wearable,2024-10,,1.74in,43.27 x 32.49 x 10.8,P-XIA-3035
-Xiaomi Watch S4,C-XIA-3037,Xiaomi / Redmi / Poco,Wearable,2024-10,"M2424W1, M2425W1",1.43in,47.3 x 47.3 x 12,P-XIA-3034
-Redmi Watch 5,C-XIA-3038,Xiaomi / Redmi / Poco,Wearable,2024-11,"M2427W1, M2428W1",2.1in,47.5 x 41.1 x 11.3,P-XIA-3036
-Redmi Watch Move,C-XIA-3039,Xiaomi / Redmi / Poco,Wearable,2025-04,M2460W1,1.85in,45.5 x 38.9 x 10.8,P-XIA-3037
-Xiaomi Smart Band 10,C-XIA-3040,Xiaomi / Redmi / Poco,Wearable,2025-06,,1.72in,46.57 x 22.54 x 10.95,P-XIA-3038
-Xiaomi Watch S4 41mm,C-XIA-3041,Xiaomi / Redmi / Poco,Wearable,2025-06,M2502W1,1.32in,41.2 x 41.2 x 9.5,P-XIA-3039
-Redmi Watch 6,C-XIA-3042,Xiaomi / Redmi / Poco,Wearable,2025-10,M2523W1,2.1in,46.5 x 40 x 9.9,P-XIA-3041
-Xiaomi Smart Band 10 Pro,C-XIA-3043,Xiaomi / Redmi / Poco,Wearable,2025-10,,1.74in,42.83 x 32.16 x 9.7,P-XIA-3040
-Xiaomi Watch 5,C-XIA-3044,Xiaomi / Redmi / Poco,Wearable,2025-12,,1.54in,47 x 47 x 12.3,P-XIA-3042
-Xiaomi Watch S5 46mm,C-XIA-3045,Xiaomi / Redmi / Poco,Wearable,2026-06,"M2530W1, M2517W1",1.48in,46 x 46 x 11,P-XIA-3043
-Redmi Watch 6 Active,C-XIA-3046,Xiaomi / Redmi / Poco,Wearable,2026-08,,1.85in,44.5 x 39.4 x 9.9,P-XIA-3044
-Redmi Watch 6 Lite,C-XIA-3047,Xiaomi / Redmi / Poco,Wearable,2026-08,,1.96in,47.1 x 39.6 x 9.9,P-XIA-3045
-Xiaomi Smart Band 11 Active,C-XIA-3048,Xiaomi / Redmi / Poco,Wearable,2026-08,,1.47in,43.5 x 25.8 x 10.2,P-XIA-3046
-Xiaomi Smart Band 11,C-XIA-3049,Xiaomi / Redmi / Poco,Wearable,2026-09,,1.72in,47.44 x 23.66 x 9.99,P-XIA-3047
-Xiaomi Watch S5 41mm,C-XIA-3050,Xiaomi / Redmi / Poco,Wearable,2026-09,,1.32in,41.4 x 41.4 x 9.9,P-XIA-3048
+Redmi Watch 5 Lite,C-XIA-3034,Xiaomi / Redmi / Poco,Wearable,2024-09,M2352W1,1.96in,49.1 x 40.4 x 11.4,P-XIA-3033
+Xiaomi Smart Band 9 Pro,C-XIA-3035,Xiaomi / Redmi / Poco,Wearable,2024-10,,1.74in,43.27 x 32.49 x 10.8,P-XIA-3035
+Xiaomi Watch S4,C-XIA-3036,Xiaomi / Redmi / Poco,Wearable,2024-10,"M2424W1, M2425W1",1.43in,47.3 x 47.3 x 12,P-XIA-3034
+Redmi Watch 5,C-XIA-3037,Xiaomi / Redmi / Poco,Wearable,2024-11,"M2427W1, M2428W1",2.1in,47.5 x 41.1 x 11.3,P-XIA-3036
+Redmi Watch Move,C-XIA-3038,Xiaomi / Redmi / Poco,Wearable,2025-04,M2460W1,1.85in,45.5 x 38.9 x 10.8,P-XIA-3037
+Xiaomi Smart Band 10,C-XIA-3039,Xiaomi / Redmi / Poco,Wearable,2025-06,,1.72in,46.57 x 22.54 x 10.95,P-XIA-3038
+Xiaomi Watch S4 41mm,C-XIA-3040,Xiaomi / Redmi / Poco,Wearable,2025-06,M2502W1,1.32in,41.2 x 41.2 x 9.5,P-XIA-3039
+Redmi Watch 6,C-XIA-3041,Xiaomi / Redmi / Poco,Wearable,2025-10,M2523W1,2.1in,46.5 x 40 x 9.9,P-XIA-3041
+Xiaomi Smart Band 10 Pro,C-XIA-3042,Xiaomi / Redmi / Poco,Wearable,2025-10,,1.74in,42.83 x 32.16 x 9.7,P-XIA-3040
+Xiaomi Watch 5,C-XIA-3043,Xiaomi / Redmi / Poco,Wearable,2025-12,,1.54in,47 x 47 x 12.3,P-XIA-3042
+Xiaomi Watch S5 46mm,C-XIA-3044,Xiaomi / Redmi / Poco,Wearable,2026-06,"M2530W1, M2517W1",1.48in,46 x 46 x 11,P-XIA-3043
+Redmi Watch 6 Active,C-XIA-3045,Xiaomi / Redmi / Poco,Wearable,2026-08,,1.85in,44.5 x 39.4 x 9.9,P-XIA-3044
+Redmi Watch 6 Lite,C-XIA-3046,Xiaomi / Redmi / Poco,Wearable,2026-08,,1.96in,47.1 x 39.6 x 9.9,P-XIA-3045
+Xiaomi Smart Band 11 Active,C-XIA-3047,Xiaomi / Redmi / Poco,Wearable,2026-08,,1.47in,43.5 x 25.8 x 10.2,P-XIA-3046
+Xiaomi Smart Band 11,C-XIA-3048,Xiaomi / Redmi / Poco,Wearable,2026-09,,1.72in,47.44 x 23.66 x 9.99,P-XIA-3047
+Xiaomi Watch S5 41mm,C-XIA-3049,Xiaomi / Redmi / Poco,Wearable,2026-09,,1.32in,41.4 x 41.4 x 9.9,P-XIA-3048
 XOLO A500,C-XOL-1001,XOLO,Phone,2013-01,,4.0in,124 x 63.5 x 11.8,P-XOL-1001
 XOLO X500,C-XOL-1002,XOLO,Phone,2013-01,,3.5in,110.5 x 61 x 12.6,P-XOL-1002
 XOLO Q800,C-XOL-1003,XOLO,Phone,2013-02,,4.5in,135.5 x 67 x 9.6,P-XOL-1003
