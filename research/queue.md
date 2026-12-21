@@ -117,3 +117,9 @@ Still to do:
 ## Round 25: fourth batch of Flipkart search pages
 - 153 more pages (the list of phones with a same-size twin that hadn't been searched ran out). Same rule as before.
 - vivo V50 / Z10R stays apart from the Y300 Pro / T4 / iQOO Z10 group.
+
+## Round 26: Amazon, through web search
+- Amazon's robots.txt disallows ClaudeBot, GPTBot and other AI crawlers for the whole site, so Amazon pages are not read directly. Web search restricted to amazon.com / .co.uk / .in returns listing titles, which name every model a case fits. Used for the weak notes, one search per set.
+- 12 searches so far, 12 upgrades. Still weak: Oppo F17 / A73 (mostly wallets), Tecno Pova 5 / 5 Pro (one listing).
+- Seen in titles, not in the catalogue: Oppo Reno12 FS.
+- Next: the remaining weak notes in build/fits.json, newest first.

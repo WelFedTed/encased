@@ -314,7 +314,6 @@ Realme GT2 | Realme GT Neo2 | Realme GT Neo 3T
 Realme GT 5G | Realme GT Neo2T | Realme Q3 Pro 5G
 Oppo A54 5G | Oppo A74 5G
 Oppo Find X5 Lite | Oppo Reno7 5G
-WEAK Oppo Reno7 Z 5G | Oppo Reno7 Lite | Oppo Reno8 Lite
 Oppo A57 | Oppo A77 | Realme V23
 vivo Y21 (2021) | vivo Y21s | vivo Y33s
 vivo Y20 | vivo Y20s | vivo Y11s
@@ -687,24 +686,20 @@ WEAK vivo Y51 Pro | vivo Y500i | vivo T5x | vivo iQOO Z11x
 WEAK OnePlus Nord 6 | OnePlus Turbo 6 | OnePlus Turbo 6V
 WEAK vivo V70 | vivo S50
 WEAK Poco F7 Ultra | Redmi K80 Pro
-WEAK Oppo Reno12 F | Oppo F27
-WEAK vivo S19 Pro | vivo V40 | vivo V40 Pro
-WEAK Oppo Reno11 F | Oppo F25 Pro
-WEAK vivo S18 | vivo S18 Pro | vivo V30 | vivo V30 Pro
-WEAK vivo V29e | vivo Y200
+Oppo Reno12 F | Oppo F27
+vivo S19 Pro | vivo V40 | vivo V40 Pro
+Oppo Reno11 F | Oppo F25 Pro
+vivo S18 | vivo S18 Pro | vivo V30 | vivo V30 Pro
+vivo V29e | vivo Y200
 WEAK vivo S17 | vivo S17 Pro
 WEAK Oppo A1 | Oppo A98
 WEAK Oppo Reno9 | Oppo Reno9 Pro
 vivo X80 Lite | vivo V25
-WEAK Oppo Reno7 Lite | Oppo Reno7 Z 5G | OnePlus Nord N20 5G
-WEAK vivo Y76 5G | vivo Y76s | vivo Y74s
+vivo Y76 5G | vivo Y76s | vivo Y74s
 WEAK vivo V23 5G | vivo S12
 WEAK Lenovo Tab P11 | Lenovo Pad Plus
 WEAK Oppo A16 | Oppo A53s 5G | Oppo A55 5G
-WEAK Oppo A74 | Oppo F19
 WEAK Oppo Find X3 | Oppo Find X3 Pro
-WEAK Oppo A53 5G | Oppo A73 5G
-WEAK Poco M3 | Redmi 9 Power
 WEAK vivo X50 Pro | vivo X51 5G
 WEAK LG K42 | LG K52 | LG K62
 WEAK Oppo F17 | Oppo A73
@@ -850,7 +845,7 @@ Realme X3 SuperZoom | Realme X3
 Realme 12 | Realme 12x | Realme Narzo 70x | Realme C65 5G
 vivo T4x | vivo iQOO Z10x | vivo Y31 Pro
 Redmi A7 Pro | Poco C85x | Poco C81
-WEAK Galaxy A07 4G | Galaxy M07 | Galaxy F07
+Galaxy A07 4G | Galaxy M07 | Galaxy F07
 WEAK Redmi 13C | Redmi 13C 5G | Poco C65 | Poco M6
 Oppo A5x | Oppo A5x 4G
 Realme 13+ | Realme P1 Speed
@@ -893,3 +888,8 @@ Realme 5 | Realme 5s | Realme 5i | Realme C3 | Realme 6i | Realme Narzo 10 | Rea
 vivo V20 | vivo Y73
 vivo V70 | vivo V70 Elite
 vivo S17 | vivo V29 | vivo V29 Pro
+OnePlus Turbo 6 | OnePlus Turbo 6V
+Poco M3 | Redmi 9T | Redmi 9 Power | Redmi Note 9 4G
+Oppo A74 | Oppo F19 | Oppo Reno6 Lite
+Oppo A53 5G | Oppo A72 5G | Oppo A73 5G
+Oppo Reno7 Lite | Oppo Reno7 Z 5G | OnePlus Nord N20 5G | Oppo Reno8 Lite
