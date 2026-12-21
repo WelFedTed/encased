@@ -130,3 +130,4 @@ Still to do:
 - Round 31: 8 more searches, 7 upgrades (Honor 9X joins P Smart Z, Narzo 30 joins Realme 7, 8s 5G joins Realme 8 5G, V21e joins V20 / Y73, A53s 5G and A55 5G join A16, Reno3 joins A91 / F15, K42 joins K52). Redmi 14C / Poco C75 were already together.
 - Round 32: 8 more searches, 7 upgrades. Weak: Galaxy A02 / A02s (several listings say they need separate cases).
 - Round 33: 8 more searches, 5 upgrades. Honor 9X / 9X Pro kept weak: "Honor 9X" listings mix the global model (P Smart Z twin) with the China model (Y9s twin). Redmi A1 / A2 and Moto G Play (2023) / G Pure were already together.
+- Round 34: 8 more searches, 7 upgrades. TCL 30 XE / 30 V kept weak: listings pair them, but the catalogue sizes differ by 1.8 mm in length (check the sizes before merging).

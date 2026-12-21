@@ -267,8 +267,8 @@ Xperia XZ | Xperia XZs
 Huawei P Smart Z | Huawei Y9 Prime (2019) | Honor 9X
 Huawei P40 lite | Huawei nova 6 SE | Huawei nova 7i
 Huawei P30 lite | Huawei nova 4e
-WEAK LG G8X ThinQ | LG V50S ThinQ 5G
-WEAK LG Q Stylus | LG Q Stylo 4
+LG G8X ThinQ | LG V50S ThinQ 5G
+LG Q Stylus | LG Q Stylo 4
 Redmi K20 | Redmi K20 Pro | Xiaomi Mi 9T | Xiaomi Mi 9T Pro
 Redmi K30 | Poco X2
 Redmi K30 Pro | Poco F2 Pro
@@ -347,7 +347,6 @@ nubia Red Magic 11 Pro | nubia RedMagic 11S Pro
 WEAK nubia Red Magic 6 | nubia Red Magic 6 Pro | nubia Red Magic 6s Pro
 WEAK nubia Red Magic 7 | nubia Red Magic 7S
 Infinix Hot 40 | Infinix Hot 40 Pro | Tecno Spark 20 Pro
-WEAK Infinix Smart 8 HD | Infinix Smart 8 Pro
 Infinix Note 40 Pro | Infinix Note 40 Pro+
 WEAK ZTE Blade A72 | ZTE Blade V40 Vita
 WEAK Blackview BV4900 | Blackview BV4900 Pro | Blackview BV4900s
@@ -371,7 +370,7 @@ WEAK BlackBerry Curve 9220 | BlackBerry Curve 9320
 WEAK BlackBerry Pearl 8120 | BlackBerry Pearl 8130
 WEAK BlackBerry 8800 | BlackBerry 8830 World Edition
 Nokia G42 | Nokia G310
-WEAK Nokia 8.3 5G | Nokia 8 V 5G UW
+Nokia 8.3 5G | Nokia 8 V 5G UW
 Huawei nova 5T | Honor 20
 Honor 50 | Huawei nova 9
 Honor 50 Lite | Huawei nova 8i
@@ -448,7 +447,7 @@ WEAK Redmi 9A | Redmi 9AT | Redmi 9i | Redmi 9A Sport | Redmi 9i Sport
 Redmi 8 | Redmi 8A
 Redmi 7 | Redmi Y3
 WEAK Redmi 3 | Redmi 3s | Redmi 3 Pro
-WEAK Xiaomi Mi A3 | Xiaomi Mi CC9e
+Xiaomi Mi A3 | Xiaomi Mi CC9e
 Galaxy XCover6 Pro | Galaxy XCover7 Pro
 Galaxy XCover 4 | Galaxy XCover 4s
 Galaxy M21 | Galaxy M30s
@@ -480,7 +479,7 @@ Galaxy A22 5G | Galaxy F42 5G
 WEAK Galaxy A17 | Galaxy A17 4G | Galaxy M17
 Moto G4 | Moto G4 Plus
 Moto G6 Play | Moto E5
-WEAK Moto E5 Play | Moto E5 Cruise
+Moto E5 Play | Moto E5 Cruise
 HTC Desire 530 | HTC Desire 630
 HTC Desire 10 Lifestyle | HTC Desire 825
 LG K10 (2018) | LG K11 Plus
@@ -768,7 +767,7 @@ Oppo A16K | Oppo A16e
 vivo T1 5G | vivo Y75 5G
 vivo V21e | vivo Y73
 WEAK Xperia 10 VII | Xperia 10 VIII
-WEAK Alcatel 1S (2021) | Alcatel 3L (2021)
+Alcatel 1S (2021) | Alcatel 3L (2021)
 WEAK Redmi 17C 4G | Redmi 14C | Poco C75
 vivo Y200 Pro | vivo Y300 Plus
 vivo Y03 | vivo Y18e | vivo Y18 | vivo T3 Lite | vivo Y28s | vivo iQOO Z9 Lite
@@ -893,3 +892,4 @@ Realme C61 | Realme C63 | Realme Note 60
 Nokia C10 | Nokia C20 | Nokia C21
 vivo S1 | vivo iQOO Neo | vivo V17 Neo | vivo Z5
 Poco M6 | Redmi 13C 5G | Redmi 13R
+Infinix Smart 8 HD | Infinix Smart 8 | Infinix Smart 8 Pro | Infinix Smart 8 Plus
