@@ -1029,3 +1029,9 @@ Xiaomi Mi Pad 2 | Xiaomi Mi Pad 3
 Poco Pad C1 | Redmi Pad 2 9.7
 Redmi K Pad | Xiaomi Pad Mini
 Motorola XOOM 2 Media Edition MZ607 | Motorola DROID XYBOARD 8.2 MZ609
+Anbernic RG Vita | Anbernic RG Vita Pro
+OneXPlayer X1 | OneXPlayer X1 Pro
+TrimUI Brick | TrimUI Brick Hammer
+WEAK GPD XP | GPD XP Plus
+WEAK GPD XD | GPD XD Plus
+WEAK Legion Go S | Legion Go S (SteamOS)

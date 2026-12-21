@@ -478,13 +478,13 @@ Anbernic RG476H,C-ANB-4040,Anbernic,Handheld,2025-09,,4.7in,176 x 86 x 16,P-ANB-
 Anbernic RG DS,C-ANB-4041,Anbernic,Handheld,2025-12,,4in,160 x 91 x 21.5,P-ANB-4042
 Anbernic RG477V,C-ANB-4042,Anbernic,Handheld,2025-12,,4.7in,153 x 105.7 x 23,P-ANB-4041
 Anbernic RG Vita,C-ANB-4043,Anbernic,Handheld,2026-03,,5.46in,206 x 84 x 18.6,P-ANB-4043
-Anbernic RG Vita Pro,C-ANB-4044,Anbernic,Handheld,2026-03,,5.5in,206 x 84 x 18.6,P-ANB-4044
-Anbernic RG Rotate,C-ANB-4045,Anbernic,Handheld,2026-05,,3.5in,130 x 80 x 21,P-ANB-4045
-Anbernic RG 55G1,C-ANB-4046,Anbernic,Handheld,2026-08,,,,P-ANB-4047
-Anbernic RG SP,C-ANB-4047,Anbernic,Handheld,2026-08,,3.4in,83 x 82 x 24,P-ANB-4046
-Anbernic RG 35,C-ANB-4048,Anbernic,Handheld,2026-09,,,,P-ANB-4048
-Anbernic RG DS Plus,C-ANB-4049,Anbernic,Handheld,2026-09,,4.3in,166.5 x 95.5 x 23.5,P-ANB-4049
-Anbernic RG DDS,C-ANB-4050,Anbernic,Handheld,2026-11,,,166 x 93 x 26,P-ANB-4050
+Anbernic RG Vita Pro,C-ANB-4043,Anbernic,Handheld,2026-03,,5.5in,206 x 84 x 18.6,P-ANB-4044
+Anbernic RG Rotate,C-ANB-4044,Anbernic,Handheld,2026-05,,3.5in,130 x 80 x 21,P-ANB-4045
+Anbernic RG 55G1,C-ANB-4045,Anbernic,Handheld,2026-08,,,,P-ANB-4047
+Anbernic RG SP,C-ANB-4046,Anbernic,Handheld,2026-08,,3.4in,83 x 82 x 24,P-ANB-4046
+Anbernic RG 35,C-ANB-4047,Anbernic,Handheld,2026-09,,,,P-ANB-4048
+Anbernic RG DS Plus,C-ANB-4048,Anbernic,Handheld,2026-09,,4.3in,166.5 x 95.5 x 23.5,P-ANB-4049
+Anbernic RG DDS,C-ANB-4049,Anbernic,Handheld,2026-11,,,166 x 93 x 26,P-ANB-4050
 iPod (1st gen),C-APP-0001,Apple,Misc,2001-10,M8541,2in,,P-APP-0001
 iPod (2nd gen),C-APP-0002,Apple,Misc,2002-07,A1019,2in,,P-APP-0002
 iPod (3rd gen),C-APP-0003,Apple,Misc,2003-04,A1040,2in,,P-APP-0003
@@ -7281,17 +7281,17 @@ OneXPlayer 2 Pro,C-ONX-4006,OneXPlayer,Handheld,2023-05,,,,P-ONX-4003
 OneXFly,C-ONX-4007,OneXPlayer,Handheld,2023-09,,7in,263.6 x 98.25 x 22.6,P-ONX-4004
 OneXPlayer 2 Pro (2024),C-ONX-4008,OneXPlayer,Handheld,2024-02,,,,P-ONX-4003
 OneXPlayer X1,C-ONX-4009,OneXPlayer,Handheld,2024-04,,10.95in,252 x 163 x 13,P-ONX-4005
+OneXPlayer X1 Pro,C-ONX-4009,OneXPlayer,Handheld,2025-05,,10.95in,252 x 163 x 13,P-ONX-4005
 OneXFly (8840U),C-ONX-4010,OneXPlayer,Handheld,2024-07,,,,P-ONX-4004
 OneXPlayer X1 Mini,C-ONX-4011,OneXPlayer,Handheld,2024-09,,8.8in,210.6 x 129.2 x 20,P-ONX-4006
 OneXFly F1 Pro,C-ONX-4012,OneXPlayer,Handheld,2024-12,,7in,263.6 x 98.2 x 22.6,P-ONX-4007
 OneXPlayer G1,C-ONX-4013,OneXPlayer,Handheld,2025-03,,8.8in,208 x 146.5 x 32,P-ONX-4008
-OneXPlayer X1 Pro,C-ONX-4014,OneXPlayer,Handheld,2025-05,,10.95in,252 x 163 x 13,P-ONX-4005
-OneXPlayer X1 Air,C-ONX-4015,OneXPlayer,Handheld,2025-10,,,,P-ONX-4009
-OneXFly Apex,C-ONX-4016,OneXPlayer,Handheld,2025-11,,8in,290.15 x 123.5 x 22.5,P-ONX-4010
-OneXPlayer X2 Mini Pro,C-ONX-4017,OneXPlayer,Handheld,2026-05,,,,P-ONX-4011
-OneXPlayer 3,C-ONX-4018,OneXPlayer,Handheld,2026-06,,,,P-ONX-4011
-OneXPlayer X2,C-ONX-4019,OneXPlayer,Handheld,2026-06,,,,P-ONX-4012
-OneXFly Apex Air,C-ONX-4020,OneXPlayer,Handheld,2026-09,,,,P-ONX-4013
+OneXPlayer X1 Air,C-ONX-4014,OneXPlayer,Handheld,2025-10,,,,P-ONX-4009
+OneXFly Apex,C-ONX-4015,OneXPlayer,Handheld,2025-11,,8in,290.15 x 123.5 x 22.5,P-ONX-4010
+OneXPlayer X2 Mini Pro,C-ONX-4016,OneXPlayer,Handheld,2026-05,,,,P-ONX-4011
+OneXPlayer 3,C-ONX-4017,OneXPlayer,Handheld,2026-06,,,,P-ONX-4011
+OneXPlayer X2,C-ONX-4018,OneXPlayer,Handheld,2026-06,,,,P-ONX-4012
+OneXFly Apex Air,C-ONX-4019,OneXPlayer,Handheld,2026-09,,,,P-ONX-4013
 Opel EasySmart,C-OPE-1001,Opel Mobile,Phone,2019-01,,,,P-OPE-1001
 Opel EasySmart 2,C-OPE-1002,Opel Mobile,Phone,2020-01,,,,P-OPE-1002
 Opel S55,C-OPE-1003,Opel Mobile,Phone,2021-01,,,,P-OPE-1003
@@ -11060,10 +11060,10 @@ TrimUI Model S,C-TRI-4001,TrimUI,Handheld,2021-06,,2in,106.5 x 56.5 x 10,P-TRI-4
 TrimUI Smart,C-TRI-4002,TrimUI,Handheld,2022-12,,2.4in,110 x 58 x 15,P-TRI-4002
 TrimUI Smart Pro,C-TRI-4003,TrimUI,Handheld,2023-12,,4.96in,188 x 80 x 17,P-TRI-4003
 TrimUI Brick,C-TRI-4004,TrimUI,Handheld,2024-10,,3.2in,109.9 x 73.2 x 11.8,P-TRI-4004
-TrimUI Brick Hammer,C-TRI-4005,TrimUI,Handheld,2024-10,,3.2in,109.9 x 73.2 x 11.8,P-TRI-4004
-TrimUI Smart Pro S,C-TRI-4006,TrimUI,Handheld,2026-02,,4.96in,187.4 x 79.8 x 17.2,P-TRI-4005
-TrimUI Brick Pro,C-TRI-4007,TrimUI,Handheld,2026-03,,3.95in,,P-TRI-4006
-TrimUI Brick Hammer Pro U,C-TRI-4008,TrimUI,Handheld,2026-06,,3.95in,,P-TRI-4007
+TrimUI Brick Hammer,C-TRI-4004,TrimUI,Handheld,2024-10,,3.2in,109.9 x 73.2 x 11.8,P-TRI-4004
+TrimUI Smart Pro S,C-TRI-4005,TrimUI,Handheld,2026-02,,4.96in,187.4 x 79.8 x 17.2,P-TRI-4005
+TrimUI Brick Pro,C-TRI-4006,TrimUI,Handheld,2026-03,,3.95in,,P-TRI-4006
+TrimUI Brick Hammer Pro U,C-TRI-4007,TrimUI,Handheld,2026-06,,3.95in,,P-TRI-4007
 Ulefone Armor 2,C-ULE-1001,Ulefone,Phone,2017-08,,5.0in,159 x 78.3 x 14.5,P-ULE-1001
 Ulefone Armor X,C-ULE-1002,Ulefone,Phone,2018-04,,5.5in,163 x 76.6 x 13.9,P-ULE-1002
 Ulefone S1,C-ULE-1003,Ulefone,Phone,2018-08,,5.5in,148.6 x 70.7 x 9.6,P-ULE-1003
