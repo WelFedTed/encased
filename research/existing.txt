@@ -117,7 +117,7 @@ Galaxy Buds | Galaxy Buds+
 WEAK Pixel Buds (2nd gen) | Pixel Buds A-Series
 Apple Watch (1st gen) 42mm | Apple Watch Series 1 42mm | Apple Watch Series 2 42mm | Apple Watch Series 3 42mm
 Apple Watch Series 1 38mm | Apple Watch Series 2 38mm | Apple Watch Series 3 38mm
-WEAK Fitbit Charge 5 | Fitbit Charge 6
+Fitbit Charge 5 | Fitbit Charge 6
 WEAK Fitbit Charge 3 | Fitbit Charge 4
 WEAK Fitbit Inspire HR | Fitbit Inspire 2 | Fitbit Inspire 3
 WEAK Amazfit GTR 2 | Amazfit GTR 2e
@@ -160,7 +160,7 @@ WEAK Xiaomi Mi Band 3 | Xiaomi Mi Band 4
 Huawei Band 8 | Huawei Band 9
 Fitbit Alta | Fitbit Alta HR
 WEAK Fitbit Versa | Fitbit Versa Lite
-WEAK Garmin Forerunner 245 | Garmin Forerunner 245 Music
+Garmin Forerunner 245 | Garmin Forerunner 245 Music
 WEAK Galaxy Tab S7 | Galaxy Tab S9
 WEAK Apple Watch SE 3 44mm | Apple Watch Series 9 45mm
 ONEWAY iPhone 11 | iPhone XR
