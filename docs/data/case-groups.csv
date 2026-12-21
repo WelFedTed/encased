@@ -802,9 +802,8 @@ C-ASU-3006,Asus,Wearable,Single,Asus VivoWatch SP,2020-08,,measure,
 C-ASU-3007,Asus,Wearable,Single,Asus VivoWatch 5,2022-06,,,
 C-ASU-4001,Asus,Handheld,Single,ROG Ally,2023-06,,,
 C-ASU-4002,Asus,Handheld,Single,ROG Ally X,2024-07,,,
-C-ASU-4003,Asus,Handheld,Single,ROG Xbox Ally,2025-10,,,
-C-ASU-4004,Asus,Handheld,Single,ROG Xbox Ally X,2025-10,,,
-C-ASU-4005,Asus,Handheld,Single,ROG Xbox Ally X20,2026-10,,measure,
+C-ASU-4003,Asus,Handheld,Shared,ROG Xbox Ally; ROG Xbox Ally X,2025-10,"Many makers sell one fitted case for both, and the sizes are identical",,https://www.amazon.com/Protective-Kickstand-Detachable-Shockproof-Anti-Scratch-Non-Slip/dp/B0G2KWGT6C https://www.amazon.com/EJGAME-Protective-Compatible-Detachable-Design-Black/dp/B0G2GBZL21 https://www.amazon.com/Wanaiha-Protective-Gaming-Handheld-Console-Black/dp/B0FJRJYLRJ https://www.amazon.com/ROG-Xbox-Ally-Protective-Detachable-X/dp/B0HJ4F5DWX
+C-ASU-4004,Asus,Handheld,Single,ROG Xbox Ally X20,2026-10,,measure,
 C-ATA-4001,Atari,Handheld,Single,Atari Lynx,1989-09,,measure,
 C-ATA-4002,Atari,Handheld,Single,Atari Lynx II,1991-07,,measure,
 C-ATT-1001,AT&T,Phone,Single,AT&T 8525,2006-06,,,
@@ -1470,28 +1469,24 @@ C-BOX-2027,Onyx Boox,Tablet,Single,Boox Page,2022-11,Only BOOX's Go 7 Series cas
 C-BOX-2028,Onyx Boox,Tablet,Single,Boox Poke5,2023-01,,,
 C-BOX-2029,Onyx Boox,Tablet,Single,Boox Tab Mini C,2023-05,,,
 C-BOX-2030,Onyx Boox,Tablet,Shared,Boox Palma; Boox Palma 2,2023-07,"Two makers sell one case for both, and the sizes are identical",,https://www.amazon.com/Vane-Oak-Magnetic-Detachable-Leather/dp/B0GL8F5T4G https://www.amazon.com/Magnetic-Detachable-Compatible-Function-OrangePink/dp/B0DYY3PD6N
-C-BOX-2031,Onyx Boox,Tablet,Single,Boox Note Air3,2023-08,,,
-C-BOX-2032,Onyx Boox,Tablet,Single,Boox Note Air3 C,2023-08,,,
-C-BOX-2033,Onyx Boox,Tablet,Single,Boox Tab Ultra C,2023-08,,,
-C-BOX-2034,Onyx Boox,Tablet,Single,Boox Tab Ultra C Pro,2023-08,,,
-C-BOX-2035,Onyx Boox,Tablet,Single,Boox Tab X,2023-11,,,
-C-BOX-2036,Onyx Boox,Tablet,Single,Boox Go 10.3,2024-02,Only BOOX's Go 10.3 Series case names all three,,https://shop.boox.com/collections/accessories/products/go103series-magnetic-case
-C-BOX-2037,Onyx Boox,Tablet,Single,Boox Go 6,2024-02,,,
-C-BOX-2038,Onyx Boox,Tablet,Single,Boox Note Max,2024-03,Only one BOOX keyboard cover names the Note Max and Tab X C,,https://shop.boox.com/collections/accessories/products/note-max-magnetic-keyboard-cover
-C-BOX-2039,Onyx Boox,Tablet,Single,Boox Go 7,2024-04,Only BOOX's Go 7 Series case names all four,,https://shop.boox.com/collections/accessories/products/go7series-magnetic-case
-C-BOX-2040,Onyx Boox,Tablet,Single,Boox Go Color 7,2024-04,Only BOOX's Go 7 Series case names all four,,https://shop.boox.com/collections/accessories/products/go7series-magnetic-case
-C-BOX-2041,Onyx Boox,Tablet,Single,Boox Note Air4 C,2024-09,,,
-C-BOX-2042,Onyx Boox,Tablet,Single,Boox Go 7 (2025),2025-04,,measure,
-C-BOX-2043,Onyx Boox,Tablet,Single,Boox Go Color 7 Gen II,2025-04,Only BOOX's Go 7 Series case names all four,,https://shop.boox.com/collections/accessories/products/go7series-magnetic-case
-C-BOX-2044,Onyx Boox,Tablet,Single,Boox Tab X C,2025-04,Only one BOOX keyboard cover names the Note Max and Tab X C,,https://shop.boox.com/collections/accessories/products/note-max-magnetic-keyboard-cover
-C-BOX-2045,Onyx Boox,Tablet,Shared,Boox Note Air5 C; Boox Note Air6 C,2025-09,"BOOX sells two cover lines, each one SKU for the Note Air6 C and Note Air5 C",,https://shop.boox.com/collections/accessories/products/note-air6-c-magnetic-protective-case https://shop.boox.com/collections/accessories/products/magnetic-keyboard-cover-for-note-air-6-c
-C-BOX-2046,Onyx Boox,Tablet,Single,Boox Palma 2 Pro,2025-09,,,
-C-BOX-2047,Onyx Boox,Tablet,Single,Boox Go 10.3 Gen II,2026-03,Only BOOX's Go 10.3 Series case names all three,,https://shop.boox.com/collections/accessories/products/go103series-magnetic-case
-C-BOX-2048,Onyx Boox,Tablet,Single,Boox Go 10.3 Gen II Lumi,2026-03,Only BOOX's Go 10.3 Series case names all three,measure,https://shop.boox.com/collections/accessories/products/go103series-magnetic-case
-C-BOX-2049,Onyx Boox,Tablet,Single,Boox Go 6 Gen II,2026-06,,,
-C-BOX-2050,Onyx Boox,Tablet,Single,Boox Note Mini C,2026-09,,,
-C-BOX-2051,Onyx Boox,Tablet,Single,Boox Palma 3,2026-10,,,
-C-BOX-2052,Onyx Boox,Tablet,Single,Boox Picco,2026-10,,,
+C-BOX-2031,Onyx Boox,Tablet,Shared,Boox Note Air3; Boox Note Air3 C; Boox Note Air4 C,2023-08,"Many makers sell one case for all three, and the sizes are identical",,https://www.amazon.com/NET-CASE-Upgraded-Design-Degree-Rotating/dp/B0CNP6MMV7 https://www.amazon.com/Xuanbeier-Tablet-Protection-Tri-Fold-Transparent/dp/B0CRKJ5S78 https://www.amazon.com/CoBak-Released-Tablet-ePaper-Built/dp/B0D632XFMN https://www.amazon.com/BOZHUORUI-Stand-Case-Boox-Note/dp/B0CPJ4Q54T
+C-BOX-2032,Onyx Boox,Tablet,Single,Boox Tab Ultra C,2023-08,,,
+C-BOX-2033,Onyx Boox,Tablet,Single,Boox Tab Ultra C Pro,2023-08,,,
+C-BOX-2034,Onyx Boox,Tablet,Single,Boox Tab X,2023-11,,,
+C-BOX-2035,Onyx Boox,Tablet,Single,Boox Go 10.3,2024-02,Only BOOX's Go 10.3 Series case names all three,,https://shop.boox.com/collections/accessories/products/go103series-magnetic-case
+C-BOX-2036,Onyx Boox,Tablet,Single,Boox Go 6,2024-02,,,
+C-BOX-2037,Onyx Boox,Tablet,Single,Boox Note Max,2024-03,Only one BOOX keyboard cover names the Note Max and Tab X C,,https://shop.boox.com/collections/accessories/products/note-max-magnetic-keyboard-cover
+C-BOX-2038,Onyx Boox,Tablet,Shared,Boox Go 7; Boox Go Color 7; Boox Go Color 7 Gen II,2024-04,"Only BOOX's Go 7 Series case names all four. Many makers, and Boox itself, sell one case for the Go 7 and both Go Color 7 generations, and the sizes are identical",,https://shop.boox.com/collections/accessories/products/go7series-magnetic-case https://www.amazon.com/BOZHUORUI-Magnetic-Tablet-Color-Reader/dp/B0D1QCQ7Y5 https://www.amazon.com/Color-Magnetic-Closure-Sleep-Shockproof/dp/B0H2HB928M https://www.amazon.com/clp/B0F99YYZ2J https://www.amazon.com/Color-Magnetic-Detachable-Kickstand-Cover/dp/B0DDT88NLN https://www.amazon.com/clp/B0FF8YBBW3
+C-BOX-2039,Onyx Boox,Tablet,Single,Boox Go 7 (2025),2025-04,,measure,
+C-BOX-2040,Onyx Boox,Tablet,Single,Boox Tab X C,2025-04,Only one BOOX keyboard cover names the Note Max and Tab X C,,https://shop.boox.com/collections/accessories/products/note-max-magnetic-keyboard-cover
+C-BOX-2041,Onyx Boox,Tablet,Shared,Boox Note Air5 C; Boox Note Air6 C,2025-09,"BOOX sells two cover lines, each one SKU for the Note Air6 C and Note Air5 C",,https://shop.boox.com/collections/accessories/products/note-air6-c-magnetic-protective-case https://shop.boox.com/collections/accessories/products/magnetic-keyboard-cover-for-note-air-6-c
+C-BOX-2042,Onyx Boox,Tablet,Single,Boox Palma 2 Pro,2025-09,,,
+C-BOX-2043,Onyx Boox,Tablet,Single,Boox Go 10.3 Gen II,2026-03,Only BOOX's Go 10.3 Series case names all three,,https://shop.boox.com/collections/accessories/products/go103series-magnetic-case
+C-BOX-2044,Onyx Boox,Tablet,Single,Boox Go 10.3 Gen II Lumi,2026-03,Only BOOX's Go 10.3 Series case names all three,measure,https://shop.boox.com/collections/accessories/products/go103series-magnetic-case
+C-BOX-2045,Onyx Boox,Tablet,Single,Boox Go 6 Gen II,2026-06,,,
+C-BOX-2046,Onyx Boox,Tablet,Single,Boox Note Mini C,2026-09,,,
+C-BOX-2047,Onyx Boox,Tablet,Single,Boox Palma 3,2026-10,,,
+C-BOX-2048,Onyx Boox,Tablet,Single,Boox Picco,2026-10,,,
 C-BQX-1001,BQ,Phone,Single,BQ Aquaris E5s,2015-06,,,
 C-BQX-1002,BQ,Phone,Single,BQ Aquaris M4.5,2015-06,,,
 C-BQX-1003,BQ,Phone,Single,BQ Aquaris M5,2015-06,,,
@@ -8220,15 +8215,14 @@ C-RET-4006,Retroid,Handheld,Single,Retroid Pocket 2S,2023-07,,,
 C-RET-4007,Retroid,Handheld,Single,Retroid Pocket Flip,2023-10,,,
 C-RET-4008,Retroid,Handheld,Shared,Retroid Pocket 4; Retroid Pocket 4 Pro,2024-01,Retroid's official grip and a TPU grip are each one SKU for the Pocket 4 and 4 Pro,,https://droix.net/product/retroid-pocket-4-grip/ https://www.ebay.de/itm/388526385330
 C-RET-4009,Retroid,Handheld,Shared,Retroid Pocket 5; Retroid Pocket G2,2024-09,Retroid's own grip and a third-party grip are each one SKU for the Pocket 5 and G2,,https://www.shopabunda.com/products/official-retroid-grip-for-retroid-pocket-5-retroid-pocket-g2-handheld-gaming-consoles-tpu-material-black https://www.desertcart.lk/products/718691471-felt-grip-2-in-1-for-retroid-pocket-5-g2
-C-RET-4010,Retroid,Handheld,Single,Retroid Pocket Mini,2024-12,,,
+C-RET-4010,Retroid,Handheld,Shared,Retroid Pocket Mini; Retroid Pocket Mini V2,2024-12,"Two makers, one of them Retroid, sell one fitted case for both, and the sizes are identical",,https://www.amazon.com/Retroid-Reversible-Comfort-Ergonomic-Handheld/dp/B0FP5TGCPR https://www.amazon.com/Mini-Shell-Protector-Retroid-Pocket/dp/B0GNJW3KSR
 C-RET-4011,Retroid,Handheld,Single,Retroid Pocket Classic,2025-04,,,
 C-RET-4012,Retroid,Handheld,Single,Retroid Pocket Flip 2,2025-04,,,
-C-RET-4013,Retroid,Handheld,Single,Retroid Pocket Mini V2,2025-06,,,
-C-RET-4014,Retroid,Handheld,Single,Retroid Pocket 6,2025-10,,,
-C-RET-4015,Retroid,Handheld,Single,Retroid Pocket Nova,2026-07,,,
-C-RET-4016,Retroid,Handheld,Single,Retroid Pocket Duo,2026-09,,,
-C-RET-4017,Retroid,Handheld,Single,Retroid Pocket Duo Lite,2026-09,,,
-C-RET-4018,Retroid,Handheld,Single,Retroid Pocket Duo Lite+,2026-09,,measure,
+C-RET-4013,Retroid,Handheld,Single,Retroid Pocket 6,2025-10,,,
+C-RET-4014,Retroid,Handheld,Single,Retroid Pocket Nova,2026-07,,,
+C-RET-4015,Retroid,Handheld,Single,Retroid Pocket Duo,2026-09,,,
+C-RET-4016,Retroid,Handheld,Single,Retroid Pocket Duo Lite,2026-09,,,
+C-RET-4017,Retroid,Handheld,Single,Retroid Pocket Duo Lite+,2026-09,,measure,
 C-RMK-2001,reMarkable,Tablet,Single,reMarkable (1st gen),2017-11,,measure,
 C-RMK-2002,reMarkable,Tablet,Single,reMarkable 2,2020-03,,,
 C-RMK-2003,reMarkable,Tablet,Single,reMarkable Paper Pro,2024-09,,measure,
@@ -9383,13 +9377,12 @@ C-SON-3002,Sony,Wearable,Single,Sony SmartWatch 2 SW2,2013-06,,,
 C-SON-3003,Sony,Wearable,Single,Sony SmartWatch 3 SWR50,2014-02,,,
 C-SON-3004,Sony,Wearable,Single,Sony SmartBand Talk SWR30,2014-09,,measure,
 C-SON-4001,Sony,Handheld,Single,PSP-1000,2004-12,,,
-C-SON-4002,Sony,Handheld,Single,PSP-2000 (Slim),2007-09,,,
-C-SON-4003,Sony,Handheld,Single,PSP-3000,2008-10,,,
-C-SON-4004,Sony,Handheld,Single,PSP Go,2009-10,,,
-C-SON-4005,Sony,Handheld,Single,PSP Street (E1000),2011-10,,,
-C-SON-4006,Sony,Handheld,Single,PS Vita (PCH-1000),2011-12,,,
-C-SON-4007,Sony,Handheld,Single,PS Vita Slim (PCH-2000),2013-10,,,
-C-SON-4008,Sony,Handheld,Single,PlayStation Portal,2023-11,,measure,
+C-SON-4002,Sony,Handheld,Shared,PSP-2000 (Slim); PSP-3000,2007-09,"Many makers sell one fitted case for both, and the sizes are identical",,https://us.amazon.com/Protective-Soft-Silicone-Case-Cover-Black/dp/B01HUYYL5S https://www.amazon.com/Protective-Compatible-Protects-Viewing-Reduction/dp/B0C5RS2GVF https://www.amazon.com/Snap-Crystal-Clear-Protector-Sony-PSP/dp/B07FNW5LY1 https://us.amazon.com/clp/B0F3CWZVBG
+C-SON-4003,Sony,Handheld,Single,PSP Go,2009-10,,,
+C-SON-4004,Sony,Handheld,Single,PSP Street (E1000),2011-10,,,
+C-SON-4005,Sony,Handheld,Single,PS Vita (PCH-1000),2011-12,,,
+C-SON-4006,Sony,Handheld,Single,PS Vita Slim (PCH-2000),2013-10,,,
+C-SON-4007,Sony,Handheld,Single,PlayStation Portal,2023-11,,measure,
 C-SON-6001,Sony,Earbuds,Single,Sony WF-1000XM3,2019-07,,,
 C-SON-6002,Sony,Earbuds,Single,Sony WF-1000XM4,2021-06,,,
 C-SON-6003,Sony,Earbuds,Single,Sony LinkBuds,2022-02,,,

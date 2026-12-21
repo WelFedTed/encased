@@ -991,8 +991,8 @@ Asus VivoWatch 5,C-ASU-3007,Asus,Wearable,2022-06,,1.34in,53.5 x 47 x 13.5,P-ASU
 ROG Ally,C-ASU-4001,Asus,Handheld,2023-06,,7in,280 x 111 x 21.2,P-ASU-4001
 ROG Ally X,C-ASU-4002,Asus,Handheld,2024-07,,7in,280 x 111 x 24.7,P-ASU-4001
 ROG Xbox Ally,C-ASU-4003,Asus,Handheld,2025-10,,7in,290 x 121 x 27.5,P-ASU-4001
-ROG Xbox Ally X,C-ASU-4004,Asus,Handheld,2025-10,,7in,290 x 121 x 27.5,P-ASU-4001
-ROG Xbox Ally X20,C-ASU-4005,Asus,Handheld,2026-10,,,,P-ASU-4002
+ROG Xbox Ally X,C-ASU-4003,Asus,Handheld,2025-10,,7in,290 x 121 x 27.5,P-ASU-4001
+ROG Xbox Ally X20,C-ASU-4004,Asus,Handheld,2026-10,,,,P-ASU-4002
 Atari Lynx,C-ATA-4001,Atari,Handheld,1989-09,,3.5in,,P-ATA-4001
 Atari Lynx II,C-ATA-4002,Atari,Handheld,1991-07,,,,P-ATA-4002
 AT&T 8525,C-ATT-1001,AT&T,Phone,2006-06,,2.8in,113 x 58 x 22,P-OTW-1008
@@ -1682,28 +1682,28 @@ Boox Tab Mini C,C-BOX-2029,Onyx Boox,Tablet,2023-05,,7.8in,194 x 136.5 x 8.3,P-B
 Boox Palma,C-BOX-2030,Onyx Boox,Tablet,2023-07,,6.13in,159 x 80 x 8,P-BOX-2029
 Boox Palma 2,C-BOX-2030,Onyx Boox,Tablet,2024-09,,6.13in,159 x 80 x 8,P-BOX-2038
 Boox Note Air3,C-BOX-2031,Onyx Boox,Tablet,2023-08,,10.3in,226 x 193 x 5.8,P-BOX-2030
-Boox Note Air3 C,C-BOX-2032,Onyx Boox,Tablet,2023-08,,10.3in,226 x 193 x 5.8,P-BOX-2030
-Boox Tab Ultra C,C-BOX-2033,Onyx Boox,Tablet,2023-08,,10.3in,225 x 184.5 x 6.7,P-BOX-2031
-Boox Tab Ultra C Pro,C-BOX-2034,Onyx Boox,Tablet,2023-08,,10.3in,225 x 184.5 x 6.6,P-BOX-2031
-Boox Tab X,C-BOX-2035,Onyx Boox,Tablet,2023-11,,13.3in,310 x 228 x 6.8,P-BOX-2032
-Boox Go 10.3,C-BOX-2036,Onyx Boox,Tablet,2024-02,,10.3in,235 x 183 x 4.6,P-BOX-2034
-Boox Go 6,C-BOX-2037,Onyx Boox,Tablet,2024-02,,6in,148 x 108 x 6.8,P-BOX-2033
-Boox Note Max,C-BOX-2038,Onyx Boox,Tablet,2024-03,,13.3in,287.5 x 243 x 4.6,P-BOX-2035
-Boox Go 7,C-BOX-2039,Onyx Boox,Tablet,2024-04,,7in,156 x 137 x 6.4,P-BOX-2036
-Boox Go Color 7,C-BOX-2040,Onyx Boox,Tablet,2024-04,,7in,156 x 137 x 6.4,P-BOX-2036
-Boox Note Air4 C,C-BOX-2041,Onyx Boox,Tablet,2024-09,,10.3in,226 x 193 x 5.8,P-BOX-2037
-Boox Go 7 (2025),C-BOX-2042,Onyx Boox,Tablet,2025-04,,,,P-BOX-2039
-Boox Go Color 7 Gen II,C-BOX-2043,Onyx Boox,Tablet,2025-04,,7in,156 x 137 x 6.4,P-BOX-2039
-Boox Tab X C,C-BOX-2044,Onyx Boox,Tablet,2025-04,,13.3in,287.5 x 243 x 5.3,P-BOX-2040
-Boox Note Air5 C,C-BOX-2045,Onyx Boox,Tablet,2025-09,,10.3in,225 x 192 x 5.8,P-BOX-2041
-Boox Note Air6 C,C-BOX-2045,Onyx Boox,Tablet,2026-09,,10.3in,225 x 192 x 5.8,P-BOX-2046
-Boox Palma 2 Pro,C-BOX-2046,Onyx Boox,Tablet,2025-09,,6.13in,159 x 80 x 8.8,P-BOX-2042
-Boox Go 10.3 Gen II,C-BOX-2047,Onyx Boox,Tablet,2026-03,,10.3in,235 x 183 x 4.8,P-BOX-2043
-Boox Go 10.3 Gen II Lumi,C-BOX-2048,Onyx Boox,Tablet,2026-03,,10.3in,,P-BOX-2044
-Boox Go 6 Gen II,C-BOX-2049,Onyx Boox,Tablet,2026-06,,6in,149 x 109 x 6.8,P-BOX-2045
-Boox Note Mini C,C-BOX-2050,Onyx Boox,Tablet,2026-09,,8.52in,187.7 x 156 x 6,P-BOX-2047
-Boox Palma 3,C-BOX-2051,Onyx Boox,Tablet,2026-10,,6.13in,159 x 78 x 7.8,P-BOX-2048
-Boox Picco,C-BOX-2052,Onyx Boox,Tablet,2026-10,,3.97in,105.5 x 62 x 5.5,P-BOX-2049
+Boox Note Air3 C,C-BOX-2031,Onyx Boox,Tablet,2023-08,,10.3in,226 x 193 x 5.8,P-BOX-2030
+Boox Note Air4 C,C-BOX-2031,Onyx Boox,Tablet,2024-09,,10.3in,226 x 193 x 5.8,P-BOX-2037
+Boox Tab Ultra C,C-BOX-2032,Onyx Boox,Tablet,2023-08,,10.3in,225 x 184.5 x 6.7,P-BOX-2031
+Boox Tab Ultra C Pro,C-BOX-2033,Onyx Boox,Tablet,2023-08,,10.3in,225 x 184.5 x 6.6,P-BOX-2031
+Boox Tab X,C-BOX-2034,Onyx Boox,Tablet,2023-11,,13.3in,310 x 228 x 6.8,P-BOX-2032
+Boox Go 10.3,C-BOX-2035,Onyx Boox,Tablet,2024-02,,10.3in,235 x 183 x 4.6,P-BOX-2034
+Boox Go 6,C-BOX-2036,Onyx Boox,Tablet,2024-02,,6in,148 x 108 x 6.8,P-BOX-2033
+Boox Note Max,C-BOX-2037,Onyx Boox,Tablet,2024-03,,13.3in,287.5 x 243 x 4.6,P-BOX-2035
+Boox Go 7,C-BOX-2038,Onyx Boox,Tablet,2024-04,,7in,156 x 137 x 6.4,P-BOX-2036
+Boox Go Color 7,C-BOX-2038,Onyx Boox,Tablet,2024-04,,7in,156 x 137 x 6.4,P-BOX-2036
+Boox Go Color 7 Gen II,C-BOX-2038,Onyx Boox,Tablet,2025-04,,7in,156 x 137 x 6.4,P-BOX-2039
+Boox Go 7 (2025),C-BOX-2039,Onyx Boox,Tablet,2025-04,,,,P-BOX-2039
+Boox Tab X C,C-BOX-2040,Onyx Boox,Tablet,2025-04,,13.3in,287.5 x 243 x 5.3,P-BOX-2040
+Boox Note Air5 C,C-BOX-2041,Onyx Boox,Tablet,2025-09,,10.3in,225 x 192 x 5.8,P-BOX-2041
+Boox Note Air6 C,C-BOX-2041,Onyx Boox,Tablet,2026-09,,10.3in,225 x 192 x 5.8,P-BOX-2046
+Boox Palma 2 Pro,C-BOX-2042,Onyx Boox,Tablet,2025-09,,6.13in,159 x 80 x 8.8,P-BOX-2042
+Boox Go 10.3 Gen II,C-BOX-2043,Onyx Boox,Tablet,2026-03,,10.3in,235 x 183 x 4.8,P-BOX-2043
+Boox Go 10.3 Gen II Lumi,C-BOX-2044,Onyx Boox,Tablet,2026-03,,10.3in,,P-BOX-2044
+Boox Go 6 Gen II,C-BOX-2045,Onyx Boox,Tablet,2026-06,,6in,149 x 109 x 6.8,P-BOX-2045
+Boox Note Mini C,C-BOX-2046,Onyx Boox,Tablet,2026-09,,8.52in,187.7 x 156 x 6,P-BOX-2047
+Boox Palma 3,C-BOX-2047,Onyx Boox,Tablet,2026-10,,6.13in,159 x 78 x 7.8,P-BOX-2048
+Boox Picco,C-BOX-2048,Onyx Boox,Tablet,2026-10,,3.97in,105.5 x 62 x 5.5,P-BOX-2049
 BQ Aquaris E5s,C-BQX-1001,BQ,Phone,2015-06,,5.0in,143.2 x 72.2 x 8.7,P-BQX-1001
 BQ Aquaris M4.5,C-BQX-1002,BQ,Phone,2015-06,,4.5in,131.8 x 63.5 x 8.8,P-BQX-1002
 BQ Aquaris M5,C-BQX-1003,BQ,Phone,2015-06,Aquaris M5,5.0in,143 x 69.4 x 8.4,P-BQX-1003
@@ -8910,14 +8910,14 @@ Retroid Pocket 4 Pro,C-RET-4008,Retroid,Handheld,2024-01,,4.7in,184.8 x 82.6 x 1
 Retroid Pocket 5,C-RET-4009,Retroid,Handheld,2024-09,,5.5in,199.2 x 78.5 x 15.6,P-RET-4006
 Retroid Pocket G2,C-RET-4009,Retroid,Handheld,2025-11,,5.5in,199.2 x 78.5 x 15.6,P-RET-4006
 Retroid Pocket Mini,C-RET-4010,Retroid,Handheld,2024-12,,3.7in,165.28 x 77.62 x 16.5,P-RET-4007
+Retroid Pocket Mini V2,C-RET-4010,Retroid,Handheld,2025-06,,3.92in,165.28 x 77.62 x 16.5,P-RET-4010
 Retroid Pocket Classic,C-RET-4011,Retroid,Handheld,2025-04,,3.92in,138 x 89.9 x 26,P-RET-4009
 Retroid Pocket Flip 2,C-RET-4012,Retroid,Handheld,2025-04,,5.5in,199 x 78 x 15.6,P-RET-4008
-Retroid Pocket Mini V2,C-RET-4013,Retroid,Handheld,2025-06,,3.92in,165.28 x 77.62 x 16.5,P-RET-4010
-Retroid Pocket 6,C-RET-4014,Retroid,Handheld,2025-10,,5.5in,205.5 x 80.5 x 17.2,P-RET-4011
-Retroid Pocket Nova,C-RET-4015,Retroid,Handheld,2026-07,,4.5in,169.9 x 84.1 x 15.6,P-RET-4012
-Retroid Pocket Duo,C-RET-4016,Retroid,Handheld,2026-09,,5.5in,162 x 95.5 x 22.4,P-RET-4013
-Retroid Pocket Duo Lite,C-RET-4017,Retroid,Handheld,2026-09,,5.5in,158 x 95 x 23.2,P-RET-4014
-Retroid Pocket Duo Lite+,C-RET-4018,Retroid,Handheld,2026-09,,,,P-RET-4014
+Retroid Pocket 6,C-RET-4013,Retroid,Handheld,2025-10,,5.5in,205.5 x 80.5 x 17.2,P-RET-4011
+Retroid Pocket Nova,C-RET-4014,Retroid,Handheld,2026-07,,4.5in,169.9 x 84.1 x 15.6,P-RET-4012
+Retroid Pocket Duo,C-RET-4015,Retroid,Handheld,2026-09,,5.5in,162 x 95.5 x 22.4,P-RET-4013
+Retroid Pocket Duo Lite,C-RET-4016,Retroid,Handheld,2026-09,,5.5in,158 x 95 x 23.2,P-RET-4014
+Retroid Pocket Duo Lite+,C-RET-4017,Retroid,Handheld,2026-09,,,,P-RET-4014
 reMarkable (1st gen),C-RMK-2001,reMarkable,Tablet,2017-11,,,,P-RMK-2001
 reMarkable 2,C-RMK-2002,reMarkable,Tablet,2020-03,,10.3in,246 x 187 x 4.7,P-RMK-2002
 reMarkable Paper Pro,C-RMK-2003,reMarkable,Tablet,2024-09,,11.8in,,P-RMK-2003
@@ -10210,12 +10210,12 @@ Sony SmartWatch 3 SWR50,C-SON-3003,Sony,Wearable,2014-02,,1.6in,51 x 36 x 10,P-S
 Sony SmartBand Talk SWR30,C-SON-3004,Sony,Wearable,2014-09,,,,P-SON-3004
 PSP-1000,C-SON-4001,Sony,Handheld,2004-12,,4.3in,170 x 74 x 23,P-SON-4001
 PSP-2000 (Slim),C-SON-4002,Sony,Handheld,2007-09,,4.3in,169 x 71 x 19,P-SON-4001
-PSP-3000,C-SON-4003,Sony,Handheld,2008-10,,4.3in,169 x 71 x 19,P-SON-4001
-PSP Go,C-SON-4004,Sony,Handheld,2009-10,,3.8in,128 x 69 x 16.5,P-SON-4002
-PSP Street (E1000),C-SON-4005,Sony,Handheld,2011-10,,4.3in,172.4 x 73.4 x 21.6,P-SON-4003
-PS Vita (PCH-1000),C-SON-4006,Sony,Handheld,2011-12,,5in,182 x 83.55 x 18.6,P-SON-4004
-PS Vita Slim (PCH-2000),C-SON-4007,Sony,Handheld,2013-10,,5in,183.6 x 85.1 x 15,P-SON-4005
-PlayStation Portal,C-SON-4008,Sony,Handheld,2023-11,,8in,,P-SON-4006
+PSP-3000,C-SON-4002,Sony,Handheld,2008-10,,4.3in,169 x 71 x 19,P-SON-4001
+PSP Go,C-SON-4003,Sony,Handheld,2009-10,,3.8in,128 x 69 x 16.5,P-SON-4002
+PSP Street (E1000),C-SON-4004,Sony,Handheld,2011-10,,4.3in,172.4 x 73.4 x 21.6,P-SON-4003
+PS Vita (PCH-1000),C-SON-4005,Sony,Handheld,2011-12,,5in,182 x 83.55 x 18.6,P-SON-4004
+PS Vita Slim (PCH-2000),C-SON-4006,Sony,Handheld,2013-10,,5in,183.6 x 85.1 x 15,P-SON-4005
+PlayStation Portal,C-SON-4007,Sony,Handheld,2023-11,,8in,,P-SON-4006
 Sony WF-1000XM3,C-SON-6001,Sony,Earbuds,2019-07,,,,
 Sony WF-1000XM4,C-SON-6002,Sony,Earbuds,2021-06,,,,
 Sony LinkBuds,C-SON-6003,Sony,Earbuds,2022-02,,,,

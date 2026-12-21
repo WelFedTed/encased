@@ -930,3 +930,8 @@ WEAK Xiaomi Watch Color 2 | Xiaomi Watch S1 Active
 WEAK Redmi Watch | Xiaomi Mi Watch Lite
 WEAK Polar Vantage M | Polar Vantage M2
 WEAK Huawei Watch GT Runner | Huawei Watch GT 3 SE
+Boox Note Air3 | Boox Note Air3 C | Boox Note Air4 C
+Boox Go 7 | Boox Go Color 7 | Boox Go Color 7 Gen II
+ROG Xbox Ally | ROG Xbox Ally X
+Retroid Pocket Mini | Retroid Pocket Mini V2
+PSP-2000 (Slim) | PSP-3000
