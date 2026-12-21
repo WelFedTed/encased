@@ -6035,14 +6035,13 @@ C-MOT-2002,Motorola,Tablet,Single,Motorola XOOM MZ601,2011-02,,,
 C-MOT-2003,Motorola,Tablet,Single,Motorola XOOM MZ604,2011-02,,,
 C-MOT-2004,Motorola,Tablet,Single,Motorola XOOM Media Edition MZ505,2011-10,,,
 C-MOT-2005,Motorola,Tablet,Single,Motorola XOOM 2 MZ615,2011-11,,,
-C-MOT-2006,Motorola,Tablet,Single,Motorola XOOM 2 Media Edition MZ607,2011-11,,,
+C-MOT-2006,Motorola,Tablet,Shared,Motorola XOOM 2 Media Edition MZ607; Motorola DROID XYBOARD 8.2 MZ609,2011-11,"Two makers sell one case for the Xoom 2 Media Edition and Droid Xyboard 8.2, and the sizes are identical",,https://www.amazon.com/JKase-Motorola-Ultra-Slim-Multi-Angle-Rotating/dp/B007JPJKRS https://www.amazon.co.uk/Motorola-Android-Leather-Rotational-Texture/dp/B008MY5FVA
 C-MOT-2007,Motorola,Tablet,Single,Motorola DROID XYBOARD 10.1 MZ617,2011-12,,,
-C-MOT-2008,Motorola,Tablet,Single,Motorola DROID XYBOARD 8.2 MZ609,2011-12,,,
-C-MOT-2009,Motorola,Tablet,Single,Motorola XOOM 2 3G MZ616,2011-12,,,
-C-MOT-2010,Motorola,Tablet,Single,Motorola XOOM 2 Media Edition 3G MZ608,2011-12,,,
-C-MOT-2011,Motorola,Tablet,Single,Motorola Tab G20,2021-09,,,
-C-MOT-2012,Motorola,Tablet,Single,Moto Tab G62,2022-08,,,
-C-MOT-2013,Motorola,Tablet,Single,Moto Pad (2026),2026-04,Only ProCase so far,,https://procase.com/products/tempered-glass-screen-protector-for-lenovo-tab-m11-tab-k11-lte-2024-procase
+C-MOT-2008,Motorola,Tablet,Single,Motorola XOOM 2 3G MZ616,2011-12,,,
+C-MOT-2009,Motorola,Tablet,Single,Motorola XOOM 2 Media Edition 3G MZ608,2011-12,,,
+C-MOT-2010,Motorola,Tablet,Single,Motorola Tab G20,2021-09,,,
+C-MOT-2011,Motorola,Tablet,Single,Moto Tab G62,2022-08,,,
+C-MOT-2012,Motorola,Tablet,Single,Moto Pad (2026),2026-04,Only ProCase so far,,https://procase.com/products/tempered-glass-screen-protector-for-lenovo-tab-m11-tab-k11-lte-2024-procase
 C-MOT-3001,Motorola,Wearable,Single,Moto 360 (1st gen),2014-09,,,
 C-MOT-3002,Motorola,Wearable,Single,Moto 360 42mm (2nd gen),2015-09,,,
 C-MOT-3003,Motorola,Wearable,Single,Moto 360 46mm (2nd gen),2015-09,,,
@@ -11549,20 +11548,19 @@ C-XIA-2014,Xiaomi / Redmi / Poco,Tablet,Shared,Xiaomi Pad 7; Xiaomi Pad 7 Pro; P
 C-XIA-2015,Xiaomi / Redmi / Poco,Tablet,Single,Black Shark Pad 6,2024-11,,,
 C-XIA-2016,Xiaomi / Redmi / Poco,Tablet,Single,Xiaomi Pad 7 Ultra,2025-05,,,
 C-XIA-2017,Xiaomi / Redmi / Poco,Tablet,Shared,Poco Pad M1; Redmi Pad 2 Pro,2025-06,Cases are sold for the Redmi Pad 2 Pro and Poco Pad M1,,https://www.amazon.com/HUKWIMO-12-1inchs-Lightweight-Shockproof-Multi-Angle/dp/B0FSKT4ZWD
-C-XIA-2018,Xiaomi / Redmi / Poco,Tablet,Single,Redmi K Pad,2025-06,,,
+C-XIA-2018,Xiaomi / Redmi / Poco,Tablet,Shared,Redmi K Pad; Xiaomi Pad Mini,2025-06,"Two makers sell one case for both, and the sizes are identical",,https://www.amazon.com/nincyee-Silicone-Shockproof-Shoulder-Kickstand/dp/B0G2RPWZQB https://www.amazon.com/HUKWIMO-Case-Xiaomi-Mini-Redmi/dp/B0FJFST5M4
 C-XIA-2019,Xiaomi / Redmi / Poco,Tablet,Single,Redmi Pad 2,2025-06,,,
 C-XIA-2020,Xiaomi / Redmi / Poco,Tablet,Single,Xiaomi Pad 7S Pro 12.5,2025-06,,,
 C-XIA-2021,Xiaomi / Redmi / Poco,Tablet,Shared,Xiaomi Pad 8; Xiaomi Pad 8 Pro,2025-09,Cases are sold for the Pad 8 and Pad 8 Pro,,https://www.amazon.com/Shockproof-Protection-Adjustable-Strap-Multi-Angle-Anti-Drop/dp/B0GH181XLT
-C-XIA-2022,Xiaomi / Redmi / Poco,Tablet,Single,Xiaomi Pad Mini,2025-09,,,
-C-XIA-2023,Xiaomi / Redmi / Poco,Tablet,Single,Black Shark Pad 7,2025-10,,measure,
-C-XIA-2024,Xiaomi / Redmi / Poco,Tablet,Single,Black Shark Pad 7 Pro,2025-10,,measure,
-C-XIA-2025,Xiaomi / Redmi / Poco,Tablet,Single,Black Shark Gaming Tablet,2026-02,,measure,
-C-XIA-2026,Xiaomi / Redmi / Poco,Tablet,Single,Black Shark Pad SE,2026-03,,,
-C-XIA-2027,Xiaomi / Redmi / Poco,Tablet,Shared,Poco Pad C1; Redmi Pad 2 9.7,2026-05,"One maker sells two case lines for both, and the sizes are identical",,https://www.amazon.com/Gylint-Carbon-Xiaomi-Pencil-Holder/dp/B0H3BQ94JZ https://www.amazon.com/Gylint-Shockproof-Xiaomi-Redmi-Black/dp/B0H5862LT3
-C-XIA-2028,Xiaomi / Redmi / Poco,Tablet,Single,Redmi K Pad 2,2026-05,,,
-C-XIA-2029,Xiaomi / Redmi / Poco,Tablet,Single,Xiaomi Pad 9,2026-09,,,
-C-XIA-2030,Xiaomi / Redmi / Poco,Tablet,Single,Xiaomi Pad 9 Pro,2026-09,,,
-C-XIA-2031,Xiaomi / Redmi / Poco,Tablet,Single,Xiaomi Pad 9 Pro Max,2026-09,,measure,
+C-XIA-2022,Xiaomi / Redmi / Poco,Tablet,Single,Black Shark Pad 7,2025-10,,measure,
+C-XIA-2023,Xiaomi / Redmi / Poco,Tablet,Single,Black Shark Pad 7 Pro,2025-10,,measure,
+C-XIA-2024,Xiaomi / Redmi / Poco,Tablet,Single,Black Shark Gaming Tablet,2026-02,,measure,
+C-XIA-2025,Xiaomi / Redmi / Poco,Tablet,Single,Black Shark Pad SE,2026-03,,,
+C-XIA-2026,Xiaomi / Redmi / Poco,Tablet,Shared,Poco Pad C1; Redmi Pad 2 9.7,2026-05,"One maker sells two case lines for both, and the sizes are identical",,https://www.amazon.com/Gylint-Carbon-Xiaomi-Pencil-Holder/dp/B0H3BQ94JZ https://www.amazon.com/Gylint-Shockproof-Xiaomi-Redmi-Black/dp/B0H5862LT3
+C-XIA-2027,Xiaomi / Redmi / Poco,Tablet,Single,Redmi K Pad 2,2026-05,,,
+C-XIA-2028,Xiaomi / Redmi / Poco,Tablet,Single,Xiaomi Pad 9,2026-09,,,
+C-XIA-2029,Xiaomi / Redmi / Poco,Tablet,Single,Xiaomi Pad 9 Pro,2026-09,,,
+C-XIA-2030,Xiaomi / Redmi / Poco,Tablet,Single,Xiaomi Pad 9 Pro Max,2026-09,,measure,
 C-XIA-3001,Xiaomi / Redmi / Poco,Wearable,Single,Xiaomi Mi Band 2,2016-06,,,
 C-XIA-3002,Xiaomi / Redmi / Poco,Wearable,Single,Xiaomi Mi Band 3,2018-05,Only one cover adds the Mi Band 3,,https://homescreen.pl/en/archives/29511-tech-protect-defense360-xiaomi-mi-band-34566-nfc-black-9589046920141.html
 C-XIA-3003,Xiaomi / Redmi / Poco,Wearable,Shared,Xiaomi Mi Band 4; Xiaomi Mi Band 5; Xiaomi Mi Smart Band 6,2019-06,"Techsuit and Tech-Protect sell one cover for the Mi Band 4, 5 and 6. Only one cover adds the Mi Band 3",measure,https://www.digitec.ch/en/s1/product/techsuit-defense360-pro-xiaomi-mi-band-4-5-5-nfc-6-6-nfc-black-smart-watch-accessories-56359362 https://homescreen.pl/en/archives/29511-tech-protect-defense360-xiaomi-mi-band-34566-nfc-black-9589046920141.html

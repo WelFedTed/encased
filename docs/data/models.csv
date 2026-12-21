@@ -6559,13 +6559,13 @@ Motorola XOOM MZ604,C-MOT-2003,Motorola,Tablet,2011-02,,10.1in,249.1 x 167.8 x 1
 Motorola XOOM Media Edition MZ505,C-MOT-2004,Motorola,Tablet,2011-10,,10.1in,260 x 177 x 11.4,P-MOT-2002
 Motorola XOOM 2 MZ615,C-MOT-2005,Motorola,Tablet,2011-11,MZ615,10.1in,253.9 x 173.6 x 8.8,P-MOT-2003
 Motorola XOOM 2 Media Edition MZ607,C-MOT-2006,Motorola,Tablet,2011-11,MZ607,8.2in,216 x 139 x 9,P-MOT-2004
+Motorola DROID XYBOARD 8.2 MZ609,C-MOT-2006,Motorola,Tablet,2011-12,,8.2in,216 x 139 x 9,P-MOT-2004
 Motorola DROID XYBOARD 10.1 MZ617,C-MOT-2007,Motorola,Tablet,2011-12,,10.1in,259.9 x 173.6 x 8.8,P-MOT-2005
-Motorola DROID XYBOARD 8.2 MZ609,C-MOT-2008,Motorola,Tablet,2011-12,,8.2in,216 x 139 x 9,P-MOT-2004
-Motorola XOOM 2 3G MZ616,C-MOT-2009,Motorola,Tablet,2011-12,,10.1in,253.9 x 173.6 x 8.8,P-MOT-2003
-Motorola XOOM 2 Media Edition 3G MZ608,C-MOT-2010,Motorola,Tablet,2011-12,,8.2in,216 x 139 x 9,P-MOT-2004
-Motorola Tab G20,C-MOT-2011,Motorola,Tablet,2021-09,,8.0in,199.1 x 121.8 x 8.2,P-LEN-2044
-Moto Tab G62,C-MOT-2012,Motorola,Tablet,2022-08,,10.6in,251.2 x 158.8 x 7.5,P-MOT-2006
-Moto Pad (2026),C-MOT-2013,Motorola,Tablet,2026-04,,11.0in,254.6 x 166.2 x 7,P-MOT-2007
+Motorola XOOM 2 3G MZ616,C-MOT-2008,Motorola,Tablet,2011-12,,10.1in,253.9 x 173.6 x 8.8,P-MOT-2003
+Motorola XOOM 2 Media Edition 3G MZ608,C-MOT-2009,Motorola,Tablet,2011-12,,8.2in,216 x 139 x 9,P-MOT-2004
+Motorola Tab G20,C-MOT-2010,Motorola,Tablet,2021-09,,8.0in,199.1 x 121.8 x 8.2,P-LEN-2044
+Moto Tab G62,C-MOT-2011,Motorola,Tablet,2022-08,,10.6in,251.2 x 158.8 x 7.5,P-MOT-2006
+Moto Pad (2026),C-MOT-2012,Motorola,Tablet,2026-04,,11.0in,254.6 x 166.2 x 7,P-MOT-2007
 Moto 360 (1st gen),C-MOT-3001,Motorola,Wearable,2014-09,,1.56in,46 x 46 x 11.5,P-MOT-3001
 Moto 360 42mm (2nd gen),C-MOT-3002,Motorola,Wearable,2015-09,,1.37in,42 x 42 x 11.4,P-MOT-3003
 Moto 360 46mm (2nd gen),C-MOT-3003,Motorola,Wearable,2015-09,,1.56in,46 x 46 x 11.4,P-MOT-3002
@@ -12768,21 +12768,21 @@ Xiaomi Pad 7 Ultra,C-XIA-2016,Xiaomi / Redmi / Poco,Tablet,2025-05,,14.0in,305.8
 Poco Pad M1,C-XIA-2017,Xiaomi / Redmi / Poco,Tablet,2025-06,2509ARPBDG,12.1in,279.8 x 181.7 x 7.5,P-XIA-2012
 Redmi Pad 2 Pro,C-XIA-2017,Xiaomi / Redmi / Poco,Tablet,2025-07,"25099RP13G, 2509BRP2DG",12.1in,279.8 x 181.7 x 7.5,P-XIA-2012
 Redmi K Pad,C-XIA-2018,Xiaomi / Redmi / Poco,Tablet,2025-06,,8.8in,205.1 x 132 x 6.5,P-XIA-2018
+Xiaomi Pad Mini,C-XIA-2018,Xiaomi / Redmi / Poco,Tablet,2025-09,25079RPDCG,8.8in,205.1 x 132 x 6.5,P-XIA-2018
 Redmi Pad 2,C-XIA-2019,Xiaomi / Redmi / Poco,Tablet,2025-06,"25040RP0AG, 25040RP0AI",11.0in,254.6 x 166 x 7.4,P-XIA-2017
 Xiaomi Pad 7S Pro 12.5,C-XIA-2020,Xiaomi / Redmi / Poco,Tablet,2025-06,,12.5in,279.1 x 192 x 5.8,P-XIA-2019
 Xiaomi Pad 8,C-XIA-2021,Xiaomi / Redmi / Poco,Tablet,2025-09,25091RP04G,11.2in,251.2 x 173.4 x 5.8,P-XIA-2014
 Xiaomi Pad 8 Pro,C-XIA-2021,Xiaomi / Redmi / Poco,Tablet,2025-09,25097RP43G,11.2in,251.2 x 173.4 x 5.8,P-XIA-2014
-Xiaomi Pad Mini,C-XIA-2022,Xiaomi / Redmi / Poco,Tablet,2025-09,25079RPDCG,8.8in,205.1 x 132 x 6.5,P-XIA-2018
-Black Shark Pad 7,C-XIA-2023,Xiaomi / Redmi / Poco,Tablet,2025-10,,11.0in,,P-XIA-2020
-Black Shark Pad 7 Pro,C-XIA-2024,Xiaomi / Redmi / Poco,Tablet,2025-10,,11.0in,,P-XIA-2021
-Black Shark Gaming Tablet,C-XIA-2025,Xiaomi / Redmi / Poco,Tablet,2026-02,,8.8in,,P-XIA-2022
-Black Shark Pad SE,C-XIA-2026,Xiaomi / Redmi / Poco,Tablet,2026-03,,10.1in,255 x 167 x 7.4,P-XIA-2023
-Poco Pad C1,C-XIA-2027,Xiaomi / Redmi / Poco,Tablet,2026-05,,9.7in,226.5 x 148 x 7.4,P-XIA-2025
-Redmi Pad 2 9.7,C-XIA-2027,Xiaomi / Redmi / Poco,Tablet,2026-05,,9.7in,226.5 x 148 x 7.4,P-XIA-2025
-Redmi K Pad 2,C-XIA-2028,Xiaomi / Redmi / Poco,Tablet,2026-05,,8.8in,205 x 133.8 x 6.6,P-XIA-2024
-Xiaomi Pad 9,C-XIA-2029,Xiaomi / Redmi / Poco,Tablet,2026-09,,11.2in,251.2 x 173.42 x 5.75,P-XIA-2027
-Xiaomi Pad 9 Pro,C-XIA-2030,Xiaomi / Redmi / Poco,Tablet,2026-09,,12.5in,279.14 x 191.96 x 5.8,P-XIA-2028
-Xiaomi Pad 9 Pro Max,C-XIA-2031,Xiaomi / Redmi / Poco,Tablet,2026-09,,,,P-XIA-2026
+Black Shark Pad 7,C-XIA-2022,Xiaomi / Redmi / Poco,Tablet,2025-10,,11.0in,,P-XIA-2020
+Black Shark Pad 7 Pro,C-XIA-2023,Xiaomi / Redmi / Poco,Tablet,2025-10,,11.0in,,P-XIA-2021
+Black Shark Gaming Tablet,C-XIA-2024,Xiaomi / Redmi / Poco,Tablet,2026-02,,8.8in,,P-XIA-2022
+Black Shark Pad SE,C-XIA-2025,Xiaomi / Redmi / Poco,Tablet,2026-03,,10.1in,255 x 167 x 7.4,P-XIA-2023
+Poco Pad C1,C-XIA-2026,Xiaomi / Redmi / Poco,Tablet,2026-05,,9.7in,226.5 x 148 x 7.4,P-XIA-2025
+Redmi Pad 2 9.7,C-XIA-2026,Xiaomi / Redmi / Poco,Tablet,2026-05,,9.7in,226.5 x 148 x 7.4,P-XIA-2025
+Redmi K Pad 2,C-XIA-2027,Xiaomi / Redmi / Poco,Tablet,2026-05,,8.8in,205 x 133.8 x 6.6,P-XIA-2024
+Xiaomi Pad 9,C-XIA-2028,Xiaomi / Redmi / Poco,Tablet,2026-09,,11.2in,251.2 x 173.42 x 5.75,P-XIA-2027
+Xiaomi Pad 9 Pro,C-XIA-2029,Xiaomi / Redmi / Poco,Tablet,2026-09,,12.5in,279.14 x 191.96 x 5.8,P-XIA-2028
+Xiaomi Pad 9 Pro Max,C-XIA-2030,Xiaomi / Redmi / Poco,Tablet,2026-09,,,,P-XIA-2026
 Xiaomi Mi Band 2,C-XIA-3001,Xiaomi / Redmi / Poco,Wearable,2016-06,,0.42in,40.3 x 15.7 x 10.5,P-XIA-3001
 Xiaomi Mi Band 3,C-XIA-3002,Xiaomi / Redmi / Poco,Wearable,2018-05,,0.78in,46.9 x 17.9 x 12,P-XIA-3002
 Xiaomi Mi Band 4,C-XIA-3003,Xiaomi / Redmi / Poco,Wearable,2019-06,,0.95in,,P-XIA-3003

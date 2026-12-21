@@ -1027,3 +1027,5 @@ PocketBook 624 Basic Touch | PocketBook 626 Touch Lux 2 | PocketBook 626 Plus To
 PocketBook 622 Touch | PocketBook 623 Touch Lux
 Xiaomi Mi Pad 2 | Xiaomi Mi Pad 3
 Poco Pad C1 | Redmi Pad 2 9.7
+Redmi K Pad | Xiaomi Pad Mini
+Motorola XOOM 2 Media Edition MZ607 | Motorola DROID XYBOARD 8.2 MZ609
