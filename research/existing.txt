@@ -1001,3 +1001,9 @@ TCL Tab 11 FE | TCL Tab 11 Gen 2 | TCL NxtPaper 11 Gen 2
 Doogee T20 Ultra | Doogee T40 Pro
 Doogee T30 Ultra | Doogee T40
 WEAK OnePlus Pad 3 | OnePlus Pad 4
+WEAK Blackview Tab 60 Pro | Blackview Tab 60 WiFi
+Blackview Tab 8 WiFi | Blackview Tab 70 WiFi | Oscal Pad 60
+WEAK Blackview Tab 8 WiFi | Blackview Tab 70 WiFi | Oscal Pad 60 | Oscal Pad 70
+Doogee T20mini | Doogee T20mini Pro
+Doogee Tab A9+ | Doogee Tab A9 Pro+
+WEAK Acer Iconia Tab A1-810 | Acer Iconia Tab A1-811
