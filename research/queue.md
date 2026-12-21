@@ -123,3 +123,4 @@ Still to do:
 - 12 searches so far, 12 upgrades. Still weak: Oppo F17 / A73 (mostly wallets), Tecno Pova 5 / 5 Pro (one listing).
 - Seen in titles, not in the catalogue: Oppo Reno12 FS.
 - Next: the remaining weak notes in build/fits.json, newest first.
+- Round 27: 12 more searches, 11 upgrades. Redmi A1+ / A2+ / Poco C50 / C51 still have only one Amazon listing.

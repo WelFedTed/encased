@@ -680,32 +680,31 @@ WEAK Oppo F35 Pro | Oppo K14 Plus
 WEAK Poco F9 Ultra | Redmi K100 Pro Max
 Redmi Note 17 Pro | Redmi Note 17 Pro Max
 WEAK Realme P4R | Realme C100 4G
-WEAK Oppo Find X9 | Oppo Find X9s
+Oppo Find X9 | Oppo Find X9s
 WEAK Huawei nova 16 Pro | Huawei nova 16 Ultra
 WEAK vivo Y51 Pro | vivo Y500i | vivo T5x | vivo iQOO Z11x
 WEAK OnePlus Nord 6 | OnePlus Turbo 6 | OnePlus Turbo 6V
-WEAK vivo V70 | vivo S50
-WEAK Poco F7 Ultra | Redmi K80 Pro
+vivo V70 | vivo S50
+Poco F7 Ultra | Redmi K80 Pro
 Oppo Reno12 F | Oppo F27
 vivo S19 Pro | vivo V40 | vivo V40 Pro
 Oppo Reno11 F | Oppo F25 Pro
 vivo S18 | vivo S18 Pro | vivo V30 | vivo V30 Pro
 vivo V29e | vivo Y200
 WEAK vivo S17 | vivo S17 Pro
-WEAK Oppo A1 | Oppo A98
-WEAK Oppo Reno9 | Oppo Reno9 Pro
+Oppo Reno9 | Oppo Reno9 Pro
 vivo X80 Lite | vivo V25
 vivo Y76 5G | vivo Y76s | vivo Y74s
-WEAK vivo V23 5G | vivo S12
+vivo V23 5G | vivo S12
 WEAK Lenovo Tab P11 | Lenovo Pad Plus
 WEAK Oppo A16 | Oppo A53s 5G | Oppo A55 5G
-WEAK Oppo Find X3 | Oppo Find X3 Pro
-WEAK vivo X50 Pro | vivo X51 5G
+Oppo Find X3 | Oppo Find X3 Pro
+vivo X50 Pro | vivo X51 5G
 WEAK LG K42 | LG K52 | LG K62
 WEAK Oppo F17 | Oppo A73
 WEAK vivo V19 (Indonesia) | vivo V19 Neo | vivo V17
 WEAK Redmi 10X 5G | Redmi 10X Pro 5G
-WEAK Huawei P Smart S | Huawei Y8p
+Huawei P Smart S | Huawei Y8p
 WEAK Honor 30 Pro | Honor 30 Pro+
 WEAK Honor 9X | Honor 9X Pro
 WEAK vivo S1 | vivo iQOO Neo
@@ -741,8 +740,8 @@ WEAK Redmi Note 14 Pro 5G | Redmi Note 14 Pro+ 5G | Poco X7
 WEAK Poco M8 Pro | Redmi Note 15 Pro 5G
 WEAK Oppo A91 | Oppo Reno3 | Oppo F15
 Moto E15 | Moto G05 | Moto G15 | Moto G15 Power | Moto G17 | Moto G17 Power
-WEAK ZTE Blade A35 | ZTE Blade A55
-WEAK Nokia 3.4 | Nokia 5.4
+ZTE Blade A35 | ZTE Blade A55
+Nokia 3.4 | Nokia 5.4
 TCL 30 | TCL 30 5G | TCL 30+
 WEAK Redmi A1 | Redmi A1+ | Redmi A2
 Galaxy M55 | Galaxy F55 | Galaxy M55s
@@ -893,3 +892,4 @@ Poco M3 | Redmi 9T | Redmi 9 Power | Redmi Note 9 4G
 Oppo A74 | Oppo F19 | Oppo Reno6 Lite
 Oppo A53 5G | Oppo A72 5G | Oppo A73 5G
 Oppo Reno7 Lite | Oppo Reno7 Z 5G | OnePlus Nord N20 5G | Oppo Reno8 Lite
+Oppo A1 | Oppo A98 | Oppo F23
