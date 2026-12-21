@@ -1,0 +1,12 @@
+def S(n,u): return {"name":n,"url":u}
+# Amazon listings found through web search (Amazon's robots.txt blocks AI crawlers, so its pages were not read directly).
+A="https://www.amazon.com/"; U="https://www.amazon.co.uk/"; US="https://us.amazon.com/"; I="https://www.amazon.in/"
+R=[
+(["Kindle DX","Kindle DX Graphite"],0,[S("Amazon (Case Logic)",A+"Case-Logic-Display-Generation-Kindles/dp/B003FZA2SM"),S("Amazon (Incipio underGROUND)",A+"Incipio-underGROUND-Display-Generation-Charcoal/dp/B0026RHUNK"),S("Amazon (Incipio dermaSHOT)",A+"Incipio-dermaSHOT-Display-Generation-Kindles/dp/B003DKJ7TY"),S("Amazon (Patagonia)",A+"dp/B0026PWMVM")],"Several makers list one Kindle DX case for the latest (Graphite) and 2nd-generation DX, and the sizes are identical"),
+(["Amazon Kindle Fire HDX 8.9","Amazon Fire HDX 8.9 (2014)"],0,[S("Amazon (Fintie)",A+"Fintie-Folio-Case-Kindle-Fire/dp/B00FFWHMYK"),S("Amazon (TPU case)",A+"Case-Amazon-Kindle-HDX8-9-Cover/dp/B082ZRBLNF")],"Two makers sell one case for the 2013 and 2014 models, and the sizes are identical"),
+(["Kindle Colorsoft","Kindle Paperwhite (12th gen)","Kindle Paperwhite Signature Edition (12th gen)","Kindle Paperwhite Kids (12th gen)"],0,[S("Amazon (TNP)",A+"TNP-Paperwhite-Generation-Colorsoft-Signature/dp/B0DL5PV1X6"),S("Amazon (ZSLVPN)",A+"clp/B0DKFGKJH2")],"Two makers name the Paperwhite Kids alongside the 12th-gen Paperwhite and Colorsoft"),
+(["Kindle Colorsoft","Kindle Paperwhite (12th gen)","Kindle Paperwhite Signature Edition (12th gen)","Kindle Paperwhite Kids (12th gen)","Kindle Colorsoft Kids"],1,[S("Amazon (ZSLVPN)",A+"clp/B0DKFGKJH2")],"One maker also names the Colorsoft Kids"),
+(["iPad Air 2","iPad Pro 9.7"],0,[S("Amazon (ProCase)",A+"ProCase-Shockproof-Rotatable-Kickstand-Protective/dp/B0CXSG6C1S"),S("Amazon (HXCASEAC)",A+"clp/B08867R5Z5"),S("Amazon (AICase waterproof)",A+"Waterproof-AICase-Resistant-Protective-SlimDust/dp/B074QBQDZX"),S("Amazon (Futurenova)",A+"clp/B0965KN58P")],"Many makers sell one fitted case for both, and the sizes are identical"),
+(["Boox Poke2","Boox Poke3"],0,[S("Amazon (clear TPU case)",A+"Onyx-Boox-Poke-Lite-Anti-Scratch/dp/B0F1LL5SQG"),S("Amazon (BOZHUORUI)",A+"BOZHUORUI-Case-Onyx-Poke-eReader/dp/B0B6T5C7WK"),S("Amazon (BoxWave)",A+"BoxWave-Case-Compatible-Onyx-Poke2/dp/B09ZDJV6KG")],"Several makers sell one case for both, and the sizes are identical"),
+(["Boox Max Lumi","Boox Max Lumi2"],1,[S("Amazon (leather smart cover)",A+"Onyx-Boox-Lumi-13-3-inch/dp/B0CCH8633K")],"One listing names one cover for both"),
+]

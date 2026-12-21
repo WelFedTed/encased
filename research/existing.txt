@@ -238,7 +238,7 @@ Kindle Scribe (3rd gen) | Kindle Scribe Colorsoft | Kindle Scribe (no front ligh
 Galaxy Tab Active5 | Galaxy Tab Active3
 Surface Pro | Surface Pro 2
 WEAK Surface RT | Surface 2
-WEAK Amazon Kindle Fire HDX 8.9 | Amazon Fire HDX 8.9 (2014)
+Amazon Kindle Fire HDX 8.9 | Amazon Fire HDX 8.9 (2014)
 WEAK Kobo Libra H2O | Kobo Libra 2 | Kobo Libra Colour
 Galaxy Tab 4 10.1 | Galaxy Tab 4 10.1 3G | Galaxy Tab 4 10.1 LTE | Galaxy Tab 4 10.1 (2015)
 Galaxy Tab 3 10.1 P5200 | Galaxy Tab 3 10.1 P5210 | Galaxy Tab 3 10.1 P5220
@@ -942,3 +942,9 @@ Boox Nova Air | Boox Nova Air C
 Anbernic RG351P | Anbernic RG351M
 Anbernic RG ARC-D | Anbernic RG ARC-S
 Boox Note Air | Boox Note Air2 | Boox Note Air2 Plus
+Kindle DX | Kindle DX Graphite
+Kindle Colorsoft | Kindle Paperwhite (12th gen) | Kindle Paperwhite Signature Edition (12th gen) | Kindle Paperwhite Kids (12th gen)
+WEAK Kindle Colorsoft | Kindle Paperwhite (12th gen) | Kindle Paperwhite Signature Edition (12th gen) | Kindle Paperwhite Kids (12th gen) | Kindle Colorsoft Kids
+iPad Air 2 | iPad Pro 9.7
+Boox Poke2 | Boox Poke3
+WEAK Boox Max Lumi | Boox Max Lumi2
