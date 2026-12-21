@@ -151,7 +151,7 @@ Galaxy Note7 | Galaxy Note FE
 Galaxy S5 mini | Galaxy S5 mini Duos
 I9300 Galaxy S III | I9300I Galaxy S3 Neo
 WEAK Galaxy S5 | Galaxy S5 Neo | Galaxy S5 Plus
-WEAK I8190 Galaxy S III mini | I8200 Galaxy S III mini VE
+I8190 Galaxy S III mini | I8200 Galaxy S III mini VE
 Galaxy Watch 46mm | Gear S3 frontier | Gear S3 classic
 Garmin Venu Sq | Garmin Venu Sq Music | Garmin Venu Sq 2 | Garmin Venu Sq 2 Music
 Xiaomi Smart Band 8 | Xiaomi Smart Band 9
@@ -975,11 +975,11 @@ Galaxy Tab Pro 10.1 | Galaxy Tab Pro 10.1 LTE
 Galaxy Tab 10.1 P7510 | P7500 Galaxy Tab 10.1 3G
 Galaxy Tab 8.9 P7300 | Galaxy Tab 8.9 P7310
 WEAK Galaxy Tab 8.9 P7300 | Galaxy Tab 8.9 P7310 | Galaxy Tab 8.9 LTE I957 | Galaxy Tab 8.9 4G P7320T
-WEAK P6810 Galaxy Tab 7.7 | P6800 Galaxy Tab 7.7
+P6810 Galaxy Tab 7.7 | P6800 Galaxy Tab 7.7
 P6210 Galaxy Tab 7.0 Plus | P6200 Galaxy Tab 7.0 Plus
 Galaxy Tab 3 7.0 | Galaxy Tab 3 7.0 WiFi
 Galaxy Tab 3 Lite 7.0 | Galaxy Tab 3 Lite 7.0 3G | Galaxy Tab 3 Lite 7.0 VE | Galaxy Tab 3 V
-WEAK Acer Iconia Tab A500 | Acer Iconia Tab A501
+Acer Iconia Tab A500 | Acer Iconia Tab A501
 Asus Transformer Pad TF300T | Asus Transformer Pad TF300TG
 Asus Zenpad 8.0 Z380C | Asus Zenpad 8.0 Z380KL | Asus Zenpad 8.0 Z380M
 Asus Zenpad 10 Z300C | Asus Zenpad 10 Z300M
@@ -1009,7 +1009,7 @@ WEAK Acer Iconia Tab A1-810 | Acer Iconia Tab A1-811
 Umidigi G1 Tab | Umidigi G2 Tab
 WEAK Umidigi G1 Tab | Umidigi G2 Tab | Umidigi G3 Tab Ultra
 Galaxy Note Pro 12.2 | Galaxy Note Pro 12.2 LTE | Galaxy Tab Pro 12.2 | Galaxy Tab Pro 12.2 LTE
-WEAK Galaxy Note Pro 12.2 | Galaxy Note Pro 12.2 3G | Galaxy Note Pro 12.2 LTE
+Galaxy Note Pro 12.2 | Galaxy Note Pro 12.2 3G | Galaxy Note Pro 12.2 LTE
 LG G Pad 10.1 | LG G Pad 10.1 LTE
 WEAK P1000 Galaxy Tab | P1010 Galaxy Tab Wi-Fi
 WEAK Kobo Glo | Kobo Glo HD
