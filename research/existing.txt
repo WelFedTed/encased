@@ -89,7 +89,7 @@ Amazon Fire HD 8 (2020) | Amazon Fire HD 8 Plus (2020) | Amazon Fire HD 8 (2022)
 Amazon Fire HD 10 (2021) | Amazon Fire HD 10 Plus (2021)
 Amazon Fire HD 10 (2017) | Amazon Fire HD 10 (2019)
 Kindle Paperwhite (1st gen) | Kindle Paperwhite (2nd gen) | Kindle Paperwhite (3rd gen)
-WEAK Kindle Oasis (2nd gen) | Kindle Oasis (3rd gen)
+Kindle Oasis (2nd gen) | Kindle Oasis (3rd gen)
 Kindle (11th gen) | Kindle (11th gen, 2024)
 Kobo Clara BW | Kobo Clara Colour
 Surface Go | Surface Go 2 | Surface Go 3 | Surface Go 4
@@ -208,7 +208,7 @@ Lenovo Tab P11 | Lenovo Tab P11 5G
 Lenovo Tab M8 (HD) | Lenovo Tab M8 (FHD) | Lenovo Tab M8 (3rd Gen) | Lenovo Tab M8 (4th Gen)
 Lenovo Tab M7 | Lenovo Tab M7 (3rd Gen)
 Lenovo Tab M11 | Lenovo Tab K11
-WEAK Lenovo Legion Y700 (2023) | Lenovo Legion Y700 (2025)
+Lenovo Legion Y700 (2023) | Lenovo Legion Y700 (2025)
 Xiaomi Pad 5 | Xiaomi Pad 5 Pro
 Xiaomi Pad 6 | Xiaomi Pad 6 Pro
 Xiaomi Pad 7 | Xiaomi Pad 7 Pro
@@ -218,7 +218,7 @@ Redmi Pad 2 Pro | Poco Pad M1
 OnePlus Pad 2 | OnePlus Pad Pro | Oppo Pad 3 Pro
 WEAK OnePlus Pad 3 | OnePlus Pad 2 Pro | Oppo Pad 4 Pro
 OnePlus Pad Lite | Oppo Pad SE
-WEAK Huawei MatePad 11 (2021) | Huawei MatePad 11 (2023)
+Huawei MatePad 11 (2021) | Huawei MatePad 11 (2023)
 Huawei MatePad Pro 11 (2022) | Huawei MatePad Pro 11 (2024)
 Huawei MatePad Air | Huawei MatePad 11.5 S
 Huawei MatePad 11.5 (2025) | Huawei MatePad 11.5 (2026)
@@ -397,7 +397,7 @@ Galaxy Tab 2 7.0 P3100 | Galaxy Tab 2 7.0 P3110
 Boox Note Air6 C | Boox Note Air5 C
 WEAK Boox Go 7 | Boox Go Color 7 | Boox Go Color 7 Gen II | Boox Page
 WEAK Boox Go 10.3 | Boox Go 10.3 Gen II | Boox Go 10.3 Gen II Lumi
-WEAK Boox Palma | Boox Palma 2
+Boox Palma | Boox Palma 2
 WEAK Boox Note Max | Boox Tab X C
 ONEWAY iPhone 11 Pro Max | iPhone XS Max
 ONEWAY iPhone 11 Pro | iPhone X | iPhone XS
@@ -899,3 +899,4 @@ Ulefone Power Armor 18 | Ulefone Power Armor 18T | Ulefone Power Armor 18 Ultra 
 TCL 50 XL | TCL 50 XL NxtPaper | TCL 60 XE NxtPaper
 OnePlus Nord N20 SE | Oppo A57 4G | Oppo A77 4G
 WEAK Honor 600 Lite | Honor 600e
+Kobo Libra 2 | Kobo Libra Colour
