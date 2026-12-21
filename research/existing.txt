@@ -114,7 +114,7 @@ Redmi Note 10 | Redmi Note 10S
 Redmi Note 11 | Redmi Note 11S
 Beats Studio Buds | Beats Studio Buds +
 Galaxy Buds | Galaxy Buds+
-WEAK Pixel Buds (2nd gen) | Pixel Buds A-Series
+Pixel Buds (2nd gen) | Pixel Buds A-Series
 Apple Watch (1st gen) 42mm | Apple Watch Series 1 42mm | Apple Watch Series 2 42mm | Apple Watch Series 3 42mm
 Apple Watch Series 1 38mm | Apple Watch Series 2 38mm | Apple Watch Series 3 38mm
 Fitbit Charge 5 | Fitbit Charge 6
@@ -660,7 +660,7 @@ Honor 300 Pro | Honor 300 Ultra
 Motorola Razr 2024 | Motorola Razr 50 | Motorola Razr 2025 | Motorola Razr 60 | Motorola Razr 2026 | Motorola Razr 70
 vivo X100 Pro | vivo X100s Pro
 WEAK vivo T5 Pro | vivo Y500 | vivo iQOO Z11
-WEAK Motorola Edge 70 Plus | Motorola Edge 70 Neo
+Motorola Edge 70 Plus | Motorola Edge 70 Neo
 WEAK Oppo F35 Pro | Oppo K14 Plus
 WEAK Poco F9 Ultra | Redmi K100 Pro Max
 Redmi Note 17 Pro | Redmi Note 17 Pro Max
@@ -896,7 +896,7 @@ BlackBerry 8800 | BlackBerry 8820 | BlackBerry 8830 World Edition
 Ulefone Power Armor 18 | Ulefone Power Armor 18T | Ulefone Power Armor 18 Ultra | Ulefone Power Armor 18T Ultra | Ulefone Power Armor 19 | Ulefone Power Armor 19T
 TCL 50 XL | TCL 50 XL NxtPaper | TCL 60 XE NxtPaper
 OnePlus Nord N20 SE | Oppo A57 4G | Oppo A77 4G
-WEAK Honor 600 Lite | Honor 600e
+Honor 600 Lite | Honor 600e
 Kobo Libra 2 | Kobo Libra Colour
 Amazfit GTS 2 | Amazfit GTS 2e | Amazfit GTS 3
 Amazfit Bip U | Amazfit Bip U Pro
@@ -1039,3 +1039,4 @@ Galaxy A35 | Galaxy A55
 WEAK Redmi Note 14 Pro 4G | Redmi Note 14 Pro 5G | Redmi Note 14 Pro+ 5G
 Galaxy M13 (India) | Galaxy F13
 Redmi 3s | Redmi 3 Pro
+Boox Go 10.3 Gen II | Boox Go 10.3 Gen II Lumi

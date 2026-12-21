@@ -1700,11 +1700,11 @@ Boox Note Air5 C,C-BOX-2032,Onyx Boox,Tablet,2025-09,,10.3in,225 x 192 x 5.8,P-B
 Boox Note Air6 C,C-BOX-2032,Onyx Boox,Tablet,2026-09,,10.3in,225 x 192 x 5.8,P-BOX-2046
 Boox Palma 2 Pro,C-BOX-2033,Onyx Boox,Tablet,2025-09,,6.13in,159 x 80 x 8.8,P-BOX-2042
 Boox Go 10.3 Gen II,C-BOX-2034,Onyx Boox,Tablet,2026-03,,10.3in,235 x 183 x 4.8,P-BOX-2043
-Boox Go 10.3 Gen II Lumi,C-BOX-2035,Onyx Boox,Tablet,2026-03,,10.3in,,P-BOX-2044
-Boox Go 6 Gen II,C-BOX-2036,Onyx Boox,Tablet,2026-06,,6in,149 x 109 x 6.8,P-BOX-2045
-Boox Note Mini C,C-BOX-2037,Onyx Boox,Tablet,2026-09,,8.52in,187.7 x 156 x 6,P-BOX-2047
-Boox Palma 3,C-BOX-2038,Onyx Boox,Tablet,2026-10,,6.13in,159 x 78 x 7.8,P-BOX-2048
-Boox Picco,C-BOX-2039,Onyx Boox,Tablet,2026-10,,3.97in,105.5 x 62 x 5.5,P-BOX-2049
+Boox Go 10.3 Gen II Lumi,C-BOX-2034,Onyx Boox,Tablet,2026-03,,10.3in,,P-BOX-2044
+Boox Go 6 Gen II,C-BOX-2035,Onyx Boox,Tablet,2026-06,,6in,149 x 109 x 6.8,P-BOX-2045
+Boox Note Mini C,C-BOX-2036,Onyx Boox,Tablet,2026-09,,8.52in,187.7 x 156 x 6,P-BOX-2047
+Boox Palma 3,C-BOX-2037,Onyx Boox,Tablet,2026-10,,6.13in,159 x 78 x 7.8,P-BOX-2048
+Boox Picco,C-BOX-2038,Onyx Boox,Tablet,2026-10,,3.97in,105.5 x 62 x 5.5,P-BOX-2049
 BQ Aquaris E5s,C-BQX-1001,BQ,Phone,2015-06,,5.0in,143.2 x 72.2 x 8.7,P-BQX-1001
 BQ Aquaris M4.5,C-BQX-1002,BQ,Phone,2015-06,,4.5in,131.8 x 63.5 x 8.8,P-BQX-1002
 BQ Aquaris M5,C-BQX-1003,BQ,Phone,2015-06,Aquaris M5,5.0in,143 x 69.4 x 8.4,P-BQX-1003
@@ -2991,10 +2991,10 @@ Pixel Watch 4 45mm,C-GOO-3030,Google,Wearable,2025-08,,1.4in,45 x 45 x 12.3,P-GO
 Pixel Watch 5 45mm,C-GOO-3030,Google,Wearable,2026-08,,1.4in,45 x 45 x 12.3,P-GOO-3033
 Google Fitbit Edge,C-GOO-3031,Google,Wearable,2026-10,,,,P-GOO-3034
 Pixel Buds (2nd gen),C-GOO-6001,Google,Earbuds,2020-04,,,,
-Pixel Buds A-Series,C-GOO-6002,Google,Earbuds,2021-06,,,,
-Pixel Buds Pro,C-GOO-6003,Google,Earbuds,2022-07,,,,
-Pixel Buds Pro 2,C-GOO-6004,Google,Earbuds,2024-09,,,,
-Pixel Buds 2a,C-GOO-6005,Google,Earbuds,2025-08,,,,
+Pixel Buds A-Series,C-GOO-6001,Google,Earbuds,2021-06,,,,
+Pixel Buds Pro,C-GOO-6002,Google,Earbuds,2022-07,,,,
+Pixel Buds Pro 2,C-GOO-6003,Google,Earbuds,2024-09,,,,
+Pixel Buds 2a,C-GOO-6004,Google,Earbuds,2025-08,,,,
 GPD XD,C-GPD-4001,GPD,Handheld,2015-12,,5in,155 x 89 x 24,P-GPD-4001
 GPD Win,C-GPD-4002,GPD,Handheld,2016-10,,5.5in,155 x 97 x 22,P-GPD-4002
 GPD Win 2,C-GPD-4003,GPD,Handheld,2018-05,,6in,162 x 99 x 25,P-GPD-4003
@@ -3291,6 +3291,7 @@ Honor Power2,C-HON-1218,Honor,Phone,2026-01,SER-AN00,6.79in,162.1 x 76.3 x 8,P-H
 Honor X6d,C-HON-1219,Honor,Phone,2026-02,"LNA-NX1, Nala-N31B, Nala-N32E",6.75in,167 x 77 x 7.9,P-HON-1127
 Honor 600 Lite,C-HON-1220,Honor,Phone,2026-03,LNA-NX1,6.6in,157.4 x 75.4 x 7.3,P-HON-1132
 Honor X80i,C-HON-1220,Honor,Phone,2026-04,LNA-AN00,6.6in,157.4 x 75.4 x 7.3,P-HON-1132
+Honor 600e,C-HON-1220,Honor,Phone,2026-05,LNA-NX3,6.6in,157.4 x 75.4 x 7.3,P-HON-1132
 Honor Magic V6,C-HON-1221,Honor,Phone,2026-03,"PNM-N49, PNM-AN10, PNM-AN20",6.52in,156.7 x 74.5 x 8.8,P-HON-1133
 Honor 500 Smart,C-HON-1222,Honor,Phone,2026-04,LNA-NX1,6.75in,167 x 77 x 7.9,P-HON-1127
 Honor 600,C-HON-1223,Honor,Phone,2026-04,VKJ-NX9,6.57in,156 x 74.7 x 7.8,P-HON-1134
@@ -3302,31 +3303,30 @@ Honor X5d Plus,C-HON-1227,Honor,Phone,2026-04,,6.74in,167 x 77 x 7.9,P-HON-1124
 Honor X70 Refresh,C-HON-1228,Honor,Phone,2026-04,,6.79in,161.9 x 76.1 x 7.8,P-HON-1121
 Honor 600 (China),C-HON-1229,Honor,Phone,2026-05,VKJ-AN00,6.57in,156 x 74.7 x 8,P-HON-1136
 Honor 600 Pro (China),C-HON-1230,Honor,Phone,2026-05,VKI-AN00,6.57in,156.1 x 74.8 x 7.9,P-HON-1137
-Honor 600e,C-HON-1231,Honor,Phone,2026-05,LNA-NX3,6.6in,157.4 x 75.4 x 7.3,P-HON-1132
-Honor Play 70C,C-HON-1232,Honor,Phone,2026-05,NLA-AL00,6.75in,167 x 77 x 7.9,P-HON-1127
-Honor Play 80 Plus,C-HON-1233,Honor,Phone,2026-05,LAB-AN00,6.61in,163.9 x 75.9 x 8.3,P-HON-1138
-Honor Play10,C-HON-1234,Honor,Phone,2026-05,LOG-AN10,6.8in,166.9 x 76.8 x 8.2,P-HON-1104
-Honor Play11 Plus,C-HON-1235,Honor,Phone,2026-05,LNA-AN00,6.6in,157.4 x 75.4 x 7.3,P-HON-1132
-Honor Win Turbo,C-HON-1236,Honor,Phone,2026-05,SER-AN00,6.79in,162.1 x 76.3 x 8,P-HON-1121
-Honor X7e,C-HON-1237,Honor,Phone,2026-05,"LAB-LX1, LAB-LX3",6.61in,163.9 x 75.9 x 8.3,P-HON-1138
-Honor 600 Smart,C-HON-1238,Honor,Phone,2026-06,"MRK-NX1, MRK-NX3",6.87in,168.3 x 78.5 x 8.3,P-HON-1139
-Honor X70 Pro Max,C-HON-1239,Honor,Phone,2026-06,MTN-AN00,6.79in,161.9 x 76.1 x 7.8,P-HON-1121
-Honor X80 Pro Max,C-HON-1240,Honor,Phone,2026-06,BSN-AN00,6.8in,162.2 x 77 x 8.1,P-HON-1140
-Honor Robot Phone,C-HON-1241,Honor,Phone,2026-08,,,,P-HON-1141
-Honor Turbo,C-HON-1242,Honor,Phone,2026-08,,,,P-HON-1142
-Honor Magic9,C-HON-1243,Honor,Phone,2026-09,,6.37in,151 x 72.28 x 8.49,P-HON-1143
-Honor Magic9 Pro Max,C-HON-1244,Honor,Phone,2026-09,,6.8in,161.64 x 76.98 x 8.59,P-HON-1145
-Honor Magic9 Super Edition,C-HON-1245,Honor,Phone,2026-09,,,,P-HON-1144
-Honor X9e Pro,C-HON-1246,Honor,Phone,2026-09,,6.8in,162.2 x 77 x 8.08,P-HON-1146
-Honor Win 2,C-HON-1247,Honor,Phone,2026-10,,6.89in,,P-HON-1147
-Honor Win RT 2,C-HON-1248,Honor,Phone,2026-10,,6.89in,,P-HON-1148
-Honor Win Turbo 2,C-HON-1249,Honor,Phone,2026-10,,6.89in,,P-HON-1149
-Honor X8e,C-HON-1250,Honor,Phone,2026-10,,6.87in,,P-HON-1150
-Honor X9e s,C-HON-1251,Honor,Phone,2026-10,,,,P-HON-1151
-Honor 700,C-HON-1252,Honor,Phone,2026-11,,,,P-HON-1153
-Honor 700 Pro,C-HON-1253,Honor,Phone,2026-11,,,,P-HON-1154
-Honor 700S,C-HON-1254,Honor,Phone,2026-11,,,,P-HON-1155
-Honor Choice T20,C-HON-1255,Honor,Phone,2026-11,,6.78in,,P-HON-1152
+Honor Play 70C,C-HON-1231,Honor,Phone,2026-05,NLA-AL00,6.75in,167 x 77 x 7.9,P-HON-1127
+Honor Play 80 Plus,C-HON-1232,Honor,Phone,2026-05,LAB-AN00,6.61in,163.9 x 75.9 x 8.3,P-HON-1138
+Honor Play10,C-HON-1233,Honor,Phone,2026-05,LOG-AN10,6.8in,166.9 x 76.8 x 8.2,P-HON-1104
+Honor Play11 Plus,C-HON-1234,Honor,Phone,2026-05,LNA-AN00,6.6in,157.4 x 75.4 x 7.3,P-HON-1132
+Honor Win Turbo,C-HON-1235,Honor,Phone,2026-05,SER-AN00,6.79in,162.1 x 76.3 x 8,P-HON-1121
+Honor X7e,C-HON-1236,Honor,Phone,2026-05,"LAB-LX1, LAB-LX3",6.61in,163.9 x 75.9 x 8.3,P-HON-1138
+Honor 600 Smart,C-HON-1237,Honor,Phone,2026-06,"MRK-NX1, MRK-NX3",6.87in,168.3 x 78.5 x 8.3,P-HON-1139
+Honor X70 Pro Max,C-HON-1238,Honor,Phone,2026-06,MTN-AN00,6.79in,161.9 x 76.1 x 7.8,P-HON-1121
+Honor X80 Pro Max,C-HON-1239,Honor,Phone,2026-06,BSN-AN00,6.8in,162.2 x 77 x 8.1,P-HON-1140
+Honor Robot Phone,C-HON-1240,Honor,Phone,2026-08,,,,P-HON-1141
+Honor Turbo,C-HON-1241,Honor,Phone,2026-08,,,,P-HON-1142
+Honor Magic9,C-HON-1242,Honor,Phone,2026-09,,6.37in,151 x 72.28 x 8.49,P-HON-1143
+Honor Magic9 Pro Max,C-HON-1243,Honor,Phone,2026-09,,6.8in,161.64 x 76.98 x 8.59,P-HON-1145
+Honor Magic9 Super Edition,C-HON-1244,Honor,Phone,2026-09,,,,P-HON-1144
+Honor X9e Pro,C-HON-1245,Honor,Phone,2026-09,,6.8in,162.2 x 77 x 8.08,P-HON-1146
+Honor Win 2,C-HON-1246,Honor,Phone,2026-10,,6.89in,,P-HON-1147
+Honor Win RT 2,C-HON-1247,Honor,Phone,2026-10,,6.89in,,P-HON-1148
+Honor Win Turbo 2,C-HON-1248,Honor,Phone,2026-10,,6.89in,,P-HON-1149
+Honor X8e,C-HON-1249,Honor,Phone,2026-10,,6.87in,,P-HON-1150
+Honor X9e s,C-HON-1250,Honor,Phone,2026-10,,,,P-HON-1151
+Honor 700,C-HON-1251,Honor,Phone,2026-11,,,,P-HON-1153
+Honor 700 Pro,C-HON-1252,Honor,Phone,2026-11,,,,P-HON-1154
+Honor 700S,C-HON-1253,Honor,Phone,2026-11,,,,P-HON-1155
+Honor Choice T20,C-HON-1254,Honor,Phone,2026-11,,6.78in,,P-HON-1152
 Honor Pad 2,C-HON-2001,Honor,Tablet,2016-10,,8.0in,209.3 x 123 x 8.1,P-HON-2001
 Honor Tab 5,C-HON-2002,Honor,Tablet,2019-03,"JDN2-W09HN, JDN2-W09",8.0in,204.2 x 122.2 x 8.2,P-HON-2002
 Honor Pad 5 10.1,C-HON-2003,Honor,Tablet,2019-06,AGS2-AL00HN,10.1in,243 x 164 x 7.8,P-HUA-2028
@@ -6550,9 +6550,9 @@ Motorola Razr Fold,C-MOT-1383,Motorola,Phone,2026-04,"XT2651, XT2651-1",6.6in,16
 Motorola Edge (2026),C-MOT-1384,Motorola,Phone,2026-05,,6.3in,152.3 x 72 x 7.2,P-MOT-1269
 Moto G77 Power,C-MOT-1385,Motorola,Phone,2026-07,,6.72in,166.2 x 76.5 x 8.9,P-MOT-1271
 Motorola Edge 70 Plus,C-MOT-1386,Motorola,Phone,2026-09,,6.78in,162.7 x 75.7 x 8.5,P-MOT-1266
+Motorola Edge 70 Neo,C-MOT-1386,Motorola,Phone,2026-10,,6.8in,162.7 x 75.7 x 8.49,P-MOT-1273
 Motorola Signature 27,C-MOT-1387,Motorola,Phone,2026-09,,6.78in,162.01 x 77.04 x 7.99,P-MOT-1272
 Moto G47 Power,C-MOT-1388,Motorola,Phone,2026-10,,6.67in,,P-MOT-1274
-Motorola Edge 70 Neo,C-MOT-1389,Motorola,Phone,2026-10,,6.8in,162.7 x 75.7 x 8.49,P-MOT-1273
 Motorola XOOM MZ600,C-MOT-2001,Motorola,Tablet,2011-02,,10.1in,249.1 x 167.8 x 12.9,P-MOT-2001
 Motorola XOOM MZ601,C-MOT-2002,Motorola,Tablet,2011-02,,10.1in,249.1 x 167.8 x 12.9,P-MOT-2001
 Motorola XOOM MZ604,C-MOT-2003,Motorola,Tablet,2011-02,,10.1in,249.1 x 167.8 x 12.9,P-MOT-2001
