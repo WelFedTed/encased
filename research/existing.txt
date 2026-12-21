@@ -173,7 +173,7 @@ OnePlus 3 | OnePlus 3T
 OnePlus 10R | OnePlus Ace
 OnePlus 12R | OnePlus Ace 3
 OnePlus 11R | OnePlus Ace 2
-WEAK Asus Zenfone 9 | Asus Zenfone 10
+Asus Zenfone 9 | Asus Zenfone 10
 Asus Zenfone 7 | Asus Zenfone 7 Pro
 Motorola Edge+ 5G UW (2022) | Motorola Edge 30 Pro
 Moto G10 | Moto G20 | Moto G30
@@ -348,7 +348,7 @@ WEAK nubia Red Magic 6 | nubia Red Magic 6 Pro | nubia Red Magic 6s Pro
 WEAK nubia Red Magic 7 | nubia Red Magic 7S
 Infinix Hot 40 | Infinix Hot 40 Pro | Tecno Spark 20 Pro
 Infinix Note 40 Pro | Infinix Note 40 Pro+
-WEAK ZTE Blade A72 | ZTE Blade V40 Vita
+ZTE Blade A72 | ZTE Blade V40 Vita
 WEAK Blackview BV4900 | Blackview BV4900 Pro | Blackview BV4900s
 WEAK Ulefone Power Armor 18 | Ulefone Power Armor 18T
 HMD Pulse | HMD Pulse+ | HMD Pulse Pro
@@ -682,7 +682,7 @@ vivo S19 Pro | vivo V40 | vivo V40 Pro
 Oppo Reno11 F | Oppo F25 Pro
 vivo S18 | vivo S18 Pro | vivo V30 | vivo V30 Pro
 vivo V29e | vivo Y200
-WEAK vivo S17 | vivo S17 Pro
+vivo S17 | vivo S17 Pro
 Oppo Reno9 | Oppo Reno9 Pro
 vivo X80 Lite | vivo V25
 vivo Y76 5G | vivo Y76s | vivo Y74s
@@ -747,7 +747,7 @@ Realme GT 7 | Realme GT 7T
 Realme 5 | Realme 5i | Realme 5s
 WEAK TCL 50 XL NxtPaper | TCL 60 XE NxtPaper
 WEAK Galaxy F17 | Galaxy M17 | Galaxy A17 | Galaxy A18
-WEAK vivo V5 | vivo V5s
+vivo V5 | vivo V5s
 vivo V9 | vivo V9 Youth
 WEAK Lenovo Idea Tab 11 | Moto Pad (2026)
 Galaxy F17 | Galaxy M17 | Galaxy A17
