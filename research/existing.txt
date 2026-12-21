@@ -923,3 +923,5 @@ Garmin Descent G1 | Garmin Descent G1 Solar | Garmin Descent G2
 Garmin Instinct 3 AMOLED 50mm | Garmin Instinct 3 Solar 50mm
 Garmin fenix 7 | Garmin fenix 7 Solar | Garmin fenix 7 Sapphire Solar
 WEAK Garmin fenix 7 | Garmin epix (Gen 2) | Garmin fenix E 47mm
+Garmin fenix 7X | Garmin fenix 7X Solar | Garmin fenix 7X Sapphire Solar
+Garmin fenix 7S | Garmin fenix 7S Solar | Garmin fenix 7S Sapphire Solar
