@@ -1007,3 +1007,10 @@ WEAK Blackview Tab 8 WiFi | Blackview Tab 70 WiFi | Oscal Pad 60 | Oscal Pad 70
 Doogee T20mini | Doogee T20mini Pro
 Doogee Tab A9+ | Doogee Tab A9 Pro+
 WEAK Acer Iconia Tab A1-810 | Acer Iconia Tab A1-811
+Umidigi G1 Tab | Umidigi G2 Tab
+WEAK Umidigi G1 Tab | Umidigi G2 Tab | Umidigi G3 Tab Ultra
+Galaxy Note Pro 12.2 | Galaxy Note Pro 12.2 LTE | Galaxy Tab Pro 12.2 | Galaxy Tab Pro 12.2 LTE
+WEAK Galaxy Note Pro 12.2 | Galaxy Note Pro 12.2 3G | Galaxy Note Pro 12.2 LTE
+LG G Pad 10.1 | LG G Pad 10.1 LTE
+WEAK P1000 Galaxy Tab | P1010 Galaxy Tab Wi-Fi
+WEAK Kobo Glo | Kobo Glo HD

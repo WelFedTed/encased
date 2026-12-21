@@ -4299,7 +4299,7 @@ C-KOB-2001,Kobo,Tablet,Single,Kobo eReader,2010-05,,,
 C-KOB-2002,Kobo,Tablet,Single,Kobo Wi-Fi,2010-10,,measure,
 C-KOB-2003,Kobo,Tablet,Single,Kobo Touch,2011-06,,,
 C-KOB-2004,Kobo,Tablet,Single,Kobo Vox,2011-10,,measure,
-C-KOB-2005,Kobo,Tablet,Single,Kobo Glo,2012-09,,,
+C-KOB-2005,Kobo,Tablet,Single,Kobo Glo,2012-09,One listing names one case for both,,https://www.amazon.com/HAPPYA-Ultra-Leather-Reader-Universal/dp/B09VGJZ5G1
 C-KOB-2006,Kobo,Tablet,Single,Kobo Mini,2012-09,,,
 C-KOB-2007,Kobo,Tablet,Single,Kobo Arc,2012-11,,,
 C-KOB-2008,Kobo,Tablet,Single,Kobo Aura HD,2013-04,,,
@@ -4307,7 +4307,7 @@ C-KOB-2009,Kobo,Tablet,Single,Kobo Aura,2013-09,,,
 C-KOB-2010,Kobo,Tablet,Single,Kobo Arc 10HD,2013-10,,,
 C-KOB-2011,Kobo,Tablet,Single,Kobo Arc 7,2013-10,,,
 C-KOB-2012,Kobo,Tablet,Single,Kobo Aura H2O,2014-10,,,
-C-KOB-2013,Kobo,Tablet,Single,Kobo Glo HD,2015-05,,,
+C-KOB-2013,Kobo,Tablet,Single,Kobo Glo HD,2015-05,One listing names one case for both,,https://www.amazon.com/HAPPYA-Ultra-Leather-Reader-Universal/dp/B09VGJZ5G1
 C-KOB-2014,Kobo,Tablet,Single,Kobo Touch 2.0,2015-05,,,
 C-KOB-2015,Kobo,Tablet,Single,Kobo Aura One,2016-08,,,
 C-KOB-2016,Kobo,Tablet,Single,Kobo Aura Edition 2,2016-09,,,
@@ -5197,21 +5197,20 @@ C-LGE-2001,LG,Tablet,Single,LG Optimus Pad V900,2011-02,,,
 C-LGE-2002,LG,Tablet,Single,LG Optimus Pad LTE,2012-01,,,
 C-LGE-2003,LG,Tablet,Single,LG G Pad 8.3,2013-09,,,
 C-LGE-2004,LG,Tablet,Single,LG G Pad 8.3 LTE,2014-03,,,
-C-LGE-2005,LG,Tablet,Single,LG G Pad 10.1,2014-05,,,
+C-LGE-2005,LG,Tablet,Shared,LG G Pad 10.1; LG G Pad 10.1 LTE,2014-05,"Several makers sell one case for the V700 and VK700 LTE, and the sizes are identical",,https://www.amazon.com/Fintie-10-1-Smart-Shell-Case/dp/B00N3N4DO0 https://www.amazon.com/10-1-LG-Pad-V700-VK700/dp/B00NTK4HB6 https://www.amazon.com/Verizon-Pad-10-1-Folio-Case/dp/B01DOHZPVO
 C-LGE-2006,LG,Tablet,Single,LG G Pad 7.0,2014-05,,,
 C-LGE-2007,LG,Tablet,Single,LG G Pad 8.0,2014-05,,,
-C-LGE-2008,LG,Tablet,Single,LG G Pad 10.1 LTE,2014-07,,,
-C-LGE-2009,LG,Tablet,Single,LG G Pad 7.0 LTE,2014-08,,,
-C-LGE-2010,LG,Tablet,Single,LG G Pad 8.0 LTE,2014-08,,,
-C-LGE-2011,LG,Tablet,Single,LG G Pad II 10.1,2015-08,,,
-C-LGE-2012,LG,Tablet,Single,LG G Pad II 8.0 LTE,2015-08,,,
-C-LGE-2013,LG,Tablet,Single,LG G Pad II 8.3 LTE,2015-12,,,
-C-LGE-2014,LG,Tablet,Single,LG G Pad III 8.0 FHD,2016-05,,,
-C-LGE-2015,LG,Tablet,Single,LG G Pad X 8.0,2016-06,,,
-C-LGE-2016,LG,Tablet,Single,LG G Pad III 10.1 FHD,2016-12,,,
-C-LGE-2017,LG,Tablet,Single,LG G Pad IV 8.0 FHD,2017-07,,,
-C-LGE-2018,LG,Tablet,Single,LG G Pad 5 10.1,2019-10,,,
-C-LGE-2019,LG,Tablet,Single,LG Ultra Tab,2022-08,,,
+C-LGE-2008,LG,Tablet,Single,LG G Pad 7.0 LTE,2014-08,,,
+C-LGE-2009,LG,Tablet,Single,LG G Pad 8.0 LTE,2014-08,,,
+C-LGE-2010,LG,Tablet,Single,LG G Pad II 10.1,2015-08,,,
+C-LGE-2011,LG,Tablet,Single,LG G Pad II 8.0 LTE,2015-08,,,
+C-LGE-2012,LG,Tablet,Single,LG G Pad II 8.3 LTE,2015-12,,,
+C-LGE-2013,LG,Tablet,Single,LG G Pad III 8.0 FHD,2016-05,,,
+C-LGE-2014,LG,Tablet,Single,LG G Pad X 8.0,2016-06,,,
+C-LGE-2015,LG,Tablet,Single,LG G Pad III 10.1 FHD,2016-12,,,
+C-LGE-2016,LG,Tablet,Single,LG G Pad IV 8.0 FHD,2017-07,,,
+C-LGE-2017,LG,Tablet,Single,LG G Pad 5 10.1,2019-10,,,
+C-LGE-2018,LG,Tablet,Single,LG Ultra Tab,2022-08,,,
 C-LGE-3001,LG,Wearable,Single,LG G Watch W100,2014-06,,,
 C-LGE-3002,LG,Wearable,Single,LG Watch Urbane LTE,2015-03,,measure,
 C-LGE-3003,LG,Wearable,Single,LG G Watch R W110,2015-10,,,
@@ -8903,13 +8902,13 @@ C-SAM-1730,Samsung,Phone,Single,Galaxy F70,2026-10,,measure,
 C-SAM-1731,Samsung,Phone,Single,Galaxy M08,2026-10,,measure,
 C-SAM-1732,Samsung,Phone,Single,Samsung W27,2026-11,,foldable measure,
 C-SAM-2001,Samsung,Tablet,Single,Galaxy Tab CDMA P100,2010-09,,,
-C-SAM-2002,Samsung,Tablet,Single,P1000 Galaxy Tab,2010-09,,,
+C-SAM-2002,Samsung,Tablet,Single,P1000 Galaxy Tab,2010-09,One listing names one case for both,,https://www.amazon.co.uk/EMARTBUY-SAMSUNG-GALAXY-SILICON-PROTECTOR/dp/B004G6OEME
 C-SAM-2003,Samsung,Tablet,Single,Galaxy Tab T-Mobile T849,2010-11,,,
 C-SAM-2004,Samsung,Tablet,Single,Galaxy Tab 4G LTE,2011-01,,,
 C-SAM-2005,Samsung,Tablet,Single,P7100 Galaxy Tab 10.1v,2011-02,,,
 C-SAM-2006,Samsung,Tablet,Shared,Galaxy Tab 10.1 P7510; P7500 Galaxy Tab 10.1 3G,2011-03,"Several makers sell one case for the P7500 and P7510, and the sizes are identical",,https://www.amazon.com/INSOLKIDON-Compatible-Samsung-Coverage-Protective/dp/B0D2589DF9 https://www.amazon.co.uk/Luxury-Samsung-10-1-P7500-360-Degrees-Rotation-black/dp/B008290JWK https://www.amazon.co.uk/Samsung-10-1-inch-Rotating-Bracket-Leather/dp/B0C19DZSVZ
 C-SAM-2007,Samsung,Tablet,Shared,Galaxy Tab 8.9 P7300; Galaxy Tab 8.9 P7310,2011-03,"Two makers sell one case for the P7300 and P7310, and the sizes are identical. One listing also names the LTE models",,https://www.amazon.com/Protective-Silicone-Samsung-Galaxy-P7310/dp/B00MSI38EM https://www.amazon.co.uk/Quality-GT-P7300-GT-P7310-GT-P7320-SGH-I957/dp/B00K9D00SK
-C-SAM-2008,Samsung,Tablet,Single,P1010 Galaxy Tab Wi-Fi,2011-03,,,
+C-SAM-2008,Samsung,Tablet,Single,P1010 Galaxy Tab Wi-Fi,2011-03,One listing names one case for both,,https://www.amazon.co.uk/EMARTBUY-SAMSUNG-GALAXY-SILICON-PROTECTOR/dp/B004G6OEME
 C-SAM-2009,Samsung,Tablet,Shared,P6210 Galaxy Tab 7.0 Plus; P6200 Galaxy Tab 7.0 Plus,2011-06,"Two makers sell one case for the P6200 and P6210, and the sizes are identical",,https://www.amazon.com/Galaxy-Tab-7-0-Butterfly-Samsung/dp/B0CPJ1KXB3 https://www.amazon.co.uk/Friendly-Lightweight-Butterfly-Protection-Shockproof/dp/B0BZQ9Z6NV
 C-SAM-2010,Samsung,Tablet,Single,P6810 Galaxy Tab 7.7,2011-06,One maker lists one case for both,,https://www.amazon.co.uk/Croco-CAS2842-Tough-Samsung-Galaxy/dp/B00B4FXC14
 C-SAM-2011,Samsung,Tablet,Single,Galaxy Tab 10.1 LTE I905,2011-07,,,
@@ -8927,65 +8926,62 @@ C-SAM-2022,Samsung,Tablet,Shared,Galaxy Tab 3 7.0; Galaxy Tab 3 7.0 WiFi,2013-04
 C-SAM-2023,Samsung,Tablet,Shared,Galaxy Tab 3 10.1 P5200; Galaxy Tab 3 10.1 P5210; Galaxy Tab 3 10.1 P5220,2013-06,"Many makers sell one case for all three, and the sizes are identical",,https://www.amazon.com/Compatible-Samsung-Galaxy-GT-P5200-Leather/dp/B0C78FWMQR https://www.amazon.com/Galaxy-10-1-case-GT-P5210ZWYXAR-GT-P5200ZWADBT/dp/B073HNZGP1 https://www.amazon.com/Rugged-Samsung-GT-P5200-GT-P5210-GT-P5220/dp/B00EMY8I0Y
 C-SAM-2024,Samsung,Tablet,Single,Galaxy Tab 3 8.0,2013-06,,,
 C-SAM-2025,Samsung,Tablet,Single,Galaxy Note 10.1 (2014),2013-09,,,
-C-SAM-2026,Samsung,Tablet,Single,Galaxy Note Pro 12.2,2014-01,,,
-C-SAM-2027,Samsung,Tablet,Single,Galaxy Note Pro 12.2 3G,2014-01,,,
-C-SAM-2028,Samsung,Tablet,Single,Galaxy Note Pro 12.2 LTE,2014-01,,,
-C-SAM-2029,Samsung,Tablet,Shared,Galaxy Tab 3 Lite 7.0; Galaxy Tab 3 Lite 7.0 3G; Galaxy Tab 3 Lite 7.0 VE; Galaxy Tab 3 V,2014-01,"Several makers sell one case for the SM-T110, T111, T113 and T116, and the sizes are identical",,https://www.amazon.com/Case-Samsung-Galaxy-Lite-SM-T110/dp/B0BX5397RX https://www.amazon.com/Leather-Samsung-SM-T110-Multi-Angle-Full-Protective/dp/B0D7KYMSNT https://www.amazon.com/SM-T110-Dteck-Leather-inch-Purple-Butterfly/dp/B071XWWQ55
-C-SAM-2030,Samsung,Tablet,Shared,Galaxy Tab Pro 10.1; Galaxy Tab Pro 10.1 LTE,2014-01,"Many makers sell one case for the SM-T520 and SM-T525, and the sizes are identical",,https://www.amazon.com/ProCase-Galaxy-Tablet-Bonus-Stylus/dp/B00JEPZNGS https://www.amazon.com/ProCase-SlimSnug-Samsung-Galaxy-SM-T520/dp/B00JEPZOV2 https://www.amazon.com/PT-Premium-Rotating-Leather-Multi-Angle/dp/B01FLL5AAC https://www.amazon.com/Generic-Stand-Lightweight-Navy-Blue/dp/B0D185T1D8
-C-SAM-2031,Samsung,Tablet,Single,Galaxy Tab Pro 12.2,2014-01,,,
-C-SAM-2032,Samsung,Tablet,Single,Galaxy Tab Pro 12.2 3G,2014-01,,,
-C-SAM-2033,Samsung,Tablet,Single,Galaxy Tab Pro 12.2 LTE,2014-01,,,
-C-SAM-2034,Samsung,Tablet,Shared,Galaxy Tab Pro 8.4; Galaxy Tab Pro 8.4 3G/LTE,2014-01,"Many makers sell one case for the SM-T320 and SM-T325, and the sizes are identical",,https://www.amazon.com/Samsung-Lightweight-Leather-SM-T320-Ro-Black/dp/B0BQBRNVZC https://www.amazon.com/PMPLBEBAZ-Leather-Suitable-Samsung-Rotating/dp/B0DJB9939N https://www.amazon.com/PT-Lightweight-Smart-Shell-Rotating-Protective/dp/B01FD7288Q https://www.amazon.com/DAMINFE-Samsung-SM-T320-Colorful-Butterfly/dp/B00ZL4YQ7I
-C-SAM-2035,Samsung,Tablet,Shared,Galaxy Tab 4 10.1; Galaxy Tab 4 10.1 3G; Galaxy Tab 4 10.1 LTE; Galaxy Tab 4 10.1 (2015),2014-04,"subtel lists SM-T530/T531/T533/T535 on one case, and Casewilla and a Best Buy case list T530 with T531/T535",,https://www.subtel.nl/en/case-for-samsung-galaxy-tab-4-10-1-sm-t530-sm-t531-sm-t533-sm-t535-artificial-leather-bla-920865.html https://www.flipkart.com/casewilla-book-cover-samsung-galaxy-tab-4-10-1-inch-sm-t530-sm-t535/p/itmf2f82rxnxj76e https://www.bestbuy.ca/en-ca/product/case-for-samsung-galaxy-tab-4-10-1-inch-sm-t530-sm-t531-sm-t535-360-degree-rotating-stand-case-full-protective/18889276
-C-SAM-2036,Samsung,Tablet,Shared,Galaxy Tab 4 7.0; Galaxy Tab 4 7.0 3G; Galaxy Tab 4 7.0 LTE,2014-04,"Many makers sell one case for the Wi-Fi (T230), 3G (T231) and LTE (T235) models, and the sizes are identical",,https://www.amazon.com/Samsung-Galaxy-Tablet-Lightweight-Leather/dp/B01M0F9AO7 https://www.amazon.com/UUcovers-Samsung-SM-T230NU-Magnetic-Butterfly/dp/B084ZLFKXR https://www.amazon.com/Samsung-Resistant-Defender-Shock-Absorption-Kickstand/dp/B0C6FR8GM8
-C-SAM-2037,Samsung,Tablet,Shared,Galaxy Tab 4 8.0; Galaxy Tab 4 8.0 3G; Galaxy Tab 4 8.0 LTE,2014-04,"Many makers sell one case for the Wi-Fi (T330), 3G (T331) and LTE (T335) models, and the sizes are identical",,https://www.amazon.com/Mobi7e-Tablet-Galaxy-SM-T330-T337A/dp/B0G7NCWS9Z https://www.amazon.com/Galaxy-SM-T330-Dteck-Leather-Samsung/dp/B08PPH39G6 https://www.amazon.com/SM-T330-Friendly-Non-Toxic-Shockproof-Shoulder/dp/B08CZGM48P
-C-SAM-2038,Samsung,Tablet,Shared,Galaxy Tab S 10.5; Galaxy Tab S 10.5 LTE,2014-06,"Many makers sell one case for the Wi-Fi (T800) and LTE (T805) models, and the sizes are identical",,https://www.amazon.com/Samsung-Lightweight-Leather-SM-T805C-Li-Purple/dp/B0BQBNYLVL https://www.amazon.com/QYiiD-SM-T800-Leather-2-Folding-LightBlue/dp/B08FXJ6Q75 https://www.amazon.com/Rugged-Samsung-SM-T800-SM-T805-SM-T807/dp/B00MHX6XCM
-C-SAM-2039,Samsung,Tablet,Shared,Galaxy Tab S 8.4; Galaxy Tab S 8.4 LTE,2014-06,"Many makers sell one case for the SM-T700 and SM-T705, and the sizes are identical",,https://www.amazon.com/Generic-Leather-Rotating-Protective-Purple/dp/B0CZ77QRV9 https://www.amazon.com/UHCOM-Samsung-Galaxy-Shockproof-Handle/dp/B0BFQRZX5X https://www.amazon.com/RONYDCI-Compatible-Samsung-Rotating-Protective/dp/B0FDW7XJPM https://www.amazon.com/Samsung-Leather-Butterfly-Glitter-Protective/dp/B00RL9UNDC
-C-SAM-2040,Samsung,Tablet,Single,Galaxy Tab Active,2014-09,,,
-C-SAM-2041,Samsung,Tablet,Single,Galaxy Tab Active LTE,2014-09,,,
-C-SAM-2042,Samsung,Tablet,Single,Galaxy Tab A 8.0 & S Pen (2015),2015-03,Only one branded case names both,,https://www.fintie.com/products/galaxy-tab-a-8-0-2015-slim-trifold-case
-C-SAM-2043,Samsung,Tablet,Single,Galaxy Tab A 8.0 (2015),2015-03,Only one branded case names both,,https://www.fintie.com/products/galaxy-tab-a-8-0-2015-slim-trifold-case
-C-SAM-2044,Samsung,Tablet,Shared,Galaxy Tab A 9.7; Galaxy Tab A 9.7 & S Pen,2015-03,Two Fintie lines and a rugged case each fit SM-T550 and SM-P550,,https://www.fintie.com/products/galaxy-tab-a-9-7-sm-t550-slim-case https://www.fintie.com/collections/newest-products/products/fintie-folio-case-for-galaxy-tab-a-9-7-2015 https://www.walmart.com/ip/Samsung-Galaxy-Tab-A-9-7-Case-SM-T550-SM-T555-SM-P550-Full-Body-Shock-Proof-Protective-Cover-with-Kickstand-Hand-Strap-and-Shoulder-Strap/2597211157
-C-SAM-2045,Samsung,Tablet,Single,Galaxy Tab E 9.6,2015-06,,,
-C-SAM-2046,Samsung,Tablet,Single,Galaxy Tab S2 8.0,2015-07,,,
-C-SAM-2047,Samsung,Tablet,Single,Galaxy Tab S2 9.7,2015-07,,,
-C-SAM-2048,Samsung,Tablet,Single,Galaxy View,2015-10,,,
-C-SAM-2049,Samsung,Tablet,Single,Galaxy Tab E 8.0,2016-01,,,
-C-SAM-2050,Samsung,Tablet,Single,Galaxy Tab A 7.0 (2016),2016-03,,,
-C-SAM-2051,Samsung,Tablet,Single,Galaxy Tab A 10.1 (2016),2016-05,,,
-C-SAM-2052,Samsung,Tablet,Single,Galaxy Tab J,2016-07,,,
-C-SAM-2053,Samsung,Tablet,Single,Galaxy Tab S3 9.7,2017-02,,,
-C-SAM-2054,Samsung,Tablet,Single,Galaxy Tab A 8.0 (2017),2017-09,Only eBay listings name both,,https://www.ebay.com/itm/273452975089
-C-SAM-2055,Samsung,Tablet,Single,Galaxy Tab Active2,2017-10,,,
-C-SAM-2056,Samsung,Tablet,Single,Galaxy Tab A 10.5,2018-08,,,
-C-SAM-2057,Samsung,Tablet,Single,Galaxy Tab S4 10.5,2018-08,,,
-C-SAM-2058,Samsung,Tablet,Single,Galaxy Tab A 8.0 (2018),2018-09,Only eBay listings name both,,https://www.ebay.com/itm/273452975089
-C-SAM-2059,Samsung,Tablet,Single,Galaxy Tab Advanced2,2018-11,,,
-C-SAM-2060,Samsung,Tablet,Single,Galaxy Tab A 10.1 (2019),2019-02,,,
-C-SAM-2061,Samsung,Tablet,Single,Galaxy Tab S5e,2019-02,,,
-C-SAM-2062,Samsung,Tablet,Single,Galaxy Tab A 8.0 & S Pen (2019),2019-03,,,
-C-SAM-2063,Samsung,Tablet,Single,Galaxy View2,2019-04,,,
-C-SAM-2064,Samsung,Tablet,Single,Galaxy Tab A 8.0 (2019),2019-07,,,
-C-SAM-2065,Samsung,Tablet,Single,Galaxy Tab S6,2019-07,Only eSTUFF names both,,https://www.digitec.ch/en/s1/product/estuff-samsung-galaxy-tab-s6s6-5g-galaxy-tab-s6-tablet-cases-31810618
-C-SAM-2066,Samsung,Tablet,Shared,Galaxy Tab Active Pro; Galaxy Tab Active4 Pro; Galaxy Tab Active5 Pro,2019-09,"Targus sells one case for the Tab Active5 Pro and Active4 Pro. Many makers sell one case for both, and the sizes match within 0.6 mm",,https://us.targus.com/products/field-ready-case-for-samsung-galaxy-tab-active5-pro-and-tab-active4-pro-thd975glz https://www.amazon.com/XYX-Samsung-Active4Pro-Shockproof-Shoulder/dp/B0FFM3185S https://www.amazon.com/ZenRich-Rugged-Case-Galaxy-Active/dp/B085SXLCRJ https://www.amazon.com/SM-T540-T545-T547-360%C2%B0Rotatable-Tablet-Black/dp/B0897FPZ65 https://www.amazon.com/MobileDemand-Rugged-Samsung-Galaxy-Active4/dp/B0BSNYXBG7 https://www.amazon.com/TABcare-Locking-Anti-Theft-Samsung-Active4/dp/B0CRRG9B7Q
-C-SAM-2067,Samsung,Tablet,Single,Galaxy Tab S6 5G,2020-01,Only eSTUFF names both,,https://www.digitec.ch/en/s1/product/estuff-samsung-galaxy-tab-s6s6-5g-galaxy-tab-s6-tablet-cases-31810618
-C-SAM-2068,Samsung,Tablet,Single,Galaxy Tab A 8.4 (2020),2020-03,,,
-C-SAM-2069,Samsung,Tablet,Shared,Galaxy Tab S6 Lite (2020); Galaxy Tab S6 Lite (2022); Galaxy Tab S6 Lite (2024),2020-04,Cases are sold for all three Tab S6 Lite models,,https://www.bestbuy.ca/en-ca/product/military-grade-case-for-galaxy-tab-s6-lite-10-4-inch-2024-2022-2020-kids-shockproof-cover-with-360-rotating-handle-kickstand-hand-strap-pen-holder-black/17981692 https://www.walmart.com/ip/18879160202
-C-SAM-2070,Samsung,Tablet,Shared,Galaxy Tab S7; Galaxy Tab S8,2020-08,"Spigen sells one case for the Tab S8 and S7. One Strike case lists the Tab S7, S8, S9 and S9 FE, but most makers sell S9 cases separately",,https://www.galaxus.de/en/s1/product/spigen-rugged-armor-pro-galaxy-tab-s8-galaxy-tab-s7-tablet-cases-18311714 https://www.pbtech.co.nz/product/MPPSTK6334390/Strike-Protector-Case-for-Samsung-Galaxy-Tab-S7S8S
-C-SAM-2071,Samsung,Tablet,Shared,Galaxy Tab S7+; Galaxy Tab S7 FE; Galaxy Tab S8+,2020-08,"Spigen sells one case for the Tab S8+ and S7+, and Samsung's own Book Cover is for the Tab S8+ and S7 FE",,https://partners.spigen.com/products/galaxy-tab-s8-plus-case-tough-armor-pro https://www.samsung.com/uk/mobile-accessories/galaxy-tab-s7-fe-book-cover-black-ef-bt730pbegeu/
-C-SAM-2072,Samsung,Tablet,Shared,Galaxy Tab A7 10.4 (2020); Galaxy Tab A7 10.4 (2022),2020-09,Cases are sold for the 2020 and 2022 Tab A7 10.4,,https://www.bestbuy.ca/en-ca/product/ztotopcase-for-samsung-galaxy-tab-a7-case-10-4-2020-2022-dual-layer-shockproof-full-body-cover-for-galaxy-tab-a7-sm-t500/16472402
-C-SAM-2073,Samsung,Tablet,Shared,Galaxy Tab Active3; Galaxy Tab Active5,2020-09,"Targus, FJLBDE and ZFBASCENTGO each sell one case for the Tab Active5 and Active3",,https://ap.targus.com/products/field-ready-tablet-case-for-samsung-galaxy-tab-active5-and-tab-active3-black https://www.walmart.com/ip/18356800983 https://www.newegg.com/p/2RC-0F0Z-001H6
-C-SAM-2074,Samsung,Tablet,Single,Galaxy Tab A7 Lite,2021-05,,,
-C-SAM-2075,Samsung,Tablet,Single,Galaxy Tab A8 10.5 (2021),2021-12,,,
-C-SAM-2076,Samsung,Tablet,Shared,Galaxy Tab S8 Ultra; Galaxy Tab S9 Ultra; Galaxy Tab S10 Ultra,2022-02,"Spigen sells one case for the Tab S10 Ultra, S9 Ultra and S8 Ultra",,https://www.jbhifi.com.au/products/spigen-samsung-galaxy-tab-s10-ultra-s9-ultra-s8-ultra-14-6-rugged-armor-pro-case-black
-C-SAM-2077,Samsung,Tablet,Shared,Galaxy Tab S9; Galaxy Tab S9 FE; Galaxy Tab S10 FE; Galaxy Tab S10 Lite,2023-07,"Spigen sells one case for the Tab S10 FE and S9 FE. Spigen sells one case for the Tab S10 FE and Tab S9, and another for the Tab S10 FE and S9 FE. One Strike case lists the Tab S7, S8, S9 and S9 FE, but most makers sell S9 cases separately. Several brands sell one case for the Tab S10 Lite, S10 FE and S9 FE. Only Targus adds the Tab S11; Spigen sells S11 cases on their own",,https://www.verizon.com/products/spigen-core-armor-pro-case-for-galaxy-tab-10-fe-and-s9-fe https://www.bestbuy.ca/en-ca/product/spigen-for-galaxy-tab-s10-fe-case-2025-galaxy-tab-s9-case-2023-ultra-hybrid-pro-protective-tri-fold-cover-with-tra/19631985 https://www.jbhifi.com.au/products/spigen-samsung-galaxy-tab-s10-fe-10-9-tab-s9-rugged-armor-pro-case-black https://www.pbtech.co.nz/product/MPPSTK6334390/Strike-Protector-Case-for-Samsung-Galaxy-Tab-S7S8S https://www.seymac.com/collections/galaxy-tab-s9-s9fe https://www.amazon.com/Fintie-Samsung-Multiple-Portfolio-Business/dp/B0CLV3FL43 https://us.targus.com/products/click-in-case-for-samsung-galaxy-tab-s11-tab-s10-lite-tab-s10-fe-tab-s9-fe-and-tab-s9-black-thz876gl
-C-SAM-2078,Samsung,Tablet,Shared,Galaxy Tab S9+; Galaxy Tab S9 FE+; Galaxy Tab S10+,2023-07,"Spigen sells one case for the Tab S10+ and S9+. Samsung sells one Smart Book Cover for the Tab S10+, S9+ and S9 FE+",,https://spigen.in/products/spigen-rugged-armor-pro-full-cover-folio-case-for-galaxy-tab-s10-plus-s9-plus-12-4inch-s-pen-storage-trifold-stand-black https://www.samsung.com/us/mobile-accessories/smart-book-cover-galaxy-tab-s10-plus-s10-plus-5g-s9-plus-s9-plus-5g-s9-fe-plus-s9-fe-plus-5g-sku-ef-bx810poeguj/
-C-SAM-2079,Samsung,Tablet,Shared,Galaxy Tab A9; Galaxy Tab A11,2023-10,Several brands sell one case for the 8.7in Tab A11 and A9,,https://www.amazon.com/CoBak-Samsung-Galaxy-Protective-Tablet/dp/B0CDBXTKRJ
-C-SAM-2080,Samsung,Tablet,Shared,Galaxy Tab A9+; Galaxy Tab A11+,2023-10,Targus sells one case for the Tab A11+ and A9+,,https://www.ldlc.com/en/product/PB00727475.html
-C-SAM-2081,Samsung,Tablet,Single,Galaxy Tab S10 FE+,2025-04,,,
-C-SAM-2082,Samsung,Tablet,Single,Galaxy Tab S11,2025-09,Only Targus adds the Tab S11; Spigen sells S11 cases on their own,,https://us.targus.com/products/click-in-case-for-samsung-galaxy-tab-s11-tab-s10-lite-tab-s10-fe-tab-s9-fe-and-tab-s9-black-thz876gl
-C-SAM-2083,Samsung,Tablet,Shared,Galaxy Tab S11 Ultra; Galaxy Tab S12 Ultra,2025-09,Spigen sells one case for the Tab S12 Ultra and S11 Ultra,measure,https://www.jbhifi.com.au/products/spigen-samsung-galaxy-tab-s11-ultra-s12-ultra-14-6-rugged-armor-pro-case-black
-C-SAM-2084,Samsung,Tablet,Single,Galaxy Tab S12+,2026-10,,measure,
+C-SAM-2026,Samsung,Tablet,Shared,Galaxy Note Pro 12.2; Galaxy Note Pro 12.2 LTE; Galaxy Tab Pro 12.2; Galaxy Tab Pro 12.2 LTE,2014-01,Several makers sell one case for the Note Pro 12.2 and Tab Pro 12.2. One listing also names the 3G P901,,https://www.amazon.com/Fintie-Slim-Shell-Samsung-Galaxy/dp/B00LVW06P0 https://www.amazon.com/Ratesell-Samsung-Galaxy-Rotating-Cover/dp/B00KLBOKCM https://www.amazon.com/Generic-Leather-Rotating-Protective-Black/dp/B0CZ8S6559 https://www.amazon.co.uk/Samsung-Galaxy-12-2-inch-Rotating-Leather/dp/B0F61DJ85S
+C-SAM-2027,Samsung,Tablet,Single,Galaxy Note Pro 12.2 3G,2014-01,One listing also names the 3G P901,,https://www.amazon.co.uk/Samsung-Galaxy-12-2-inch-Rotating-Leather/dp/B0F61DJ85S
+C-SAM-2028,Samsung,Tablet,Shared,Galaxy Tab 3 Lite 7.0; Galaxy Tab 3 Lite 7.0 3G; Galaxy Tab 3 Lite 7.0 VE; Galaxy Tab 3 V,2014-01,"Several makers sell one case for the SM-T110, T111, T113 and T116, and the sizes are identical",,https://www.amazon.com/Case-Samsung-Galaxy-Lite-SM-T110/dp/B0BX5397RX https://www.amazon.com/Leather-Samsung-SM-T110-Multi-Angle-Full-Protective/dp/B0D7KYMSNT https://www.amazon.com/SM-T110-Dteck-Leather-inch-Purple-Butterfly/dp/B071XWWQ55
+C-SAM-2029,Samsung,Tablet,Shared,Galaxy Tab Pro 10.1; Galaxy Tab Pro 10.1 LTE,2014-01,"Many makers sell one case for the SM-T520 and SM-T525, and the sizes are identical",,https://www.amazon.com/ProCase-Galaxy-Tablet-Bonus-Stylus/dp/B00JEPZNGS https://www.amazon.com/ProCase-SlimSnug-Samsung-Galaxy-SM-T520/dp/B00JEPZOV2 https://www.amazon.com/PT-Premium-Rotating-Leather-Multi-Angle/dp/B01FLL5AAC https://www.amazon.com/Generic-Stand-Lightweight-Navy-Blue/dp/B0D185T1D8
+C-SAM-2030,Samsung,Tablet,Single,Galaxy Tab Pro 12.2 3G,2014-01,,,
+C-SAM-2031,Samsung,Tablet,Shared,Galaxy Tab Pro 8.4; Galaxy Tab Pro 8.4 3G/LTE,2014-01,"Many makers sell one case for the SM-T320 and SM-T325, and the sizes are identical",,https://www.amazon.com/Samsung-Lightweight-Leather-SM-T320-Ro-Black/dp/B0BQBRNVZC https://www.amazon.com/PMPLBEBAZ-Leather-Suitable-Samsung-Rotating/dp/B0DJB9939N https://www.amazon.com/PT-Lightweight-Smart-Shell-Rotating-Protective/dp/B01FD7288Q https://www.amazon.com/DAMINFE-Samsung-SM-T320-Colorful-Butterfly/dp/B00ZL4YQ7I
+C-SAM-2032,Samsung,Tablet,Shared,Galaxy Tab 4 10.1; Galaxy Tab 4 10.1 3G; Galaxy Tab 4 10.1 LTE; Galaxy Tab 4 10.1 (2015),2014-04,"subtel lists SM-T530/T531/T533/T535 on one case, and Casewilla and a Best Buy case list T530 with T531/T535",,https://www.subtel.nl/en/case-for-samsung-galaxy-tab-4-10-1-sm-t530-sm-t531-sm-t533-sm-t535-artificial-leather-bla-920865.html https://www.flipkart.com/casewilla-book-cover-samsung-galaxy-tab-4-10-1-inch-sm-t530-sm-t535/p/itmf2f82rxnxj76e https://www.bestbuy.ca/en-ca/product/case-for-samsung-galaxy-tab-4-10-1-inch-sm-t530-sm-t531-sm-t535-360-degree-rotating-stand-case-full-protective/18889276
+C-SAM-2033,Samsung,Tablet,Shared,Galaxy Tab 4 7.0; Galaxy Tab 4 7.0 3G; Galaxy Tab 4 7.0 LTE,2014-04,"Many makers sell one case for the Wi-Fi (T230), 3G (T231) and LTE (T235) models, and the sizes are identical",,https://www.amazon.com/Samsung-Galaxy-Tablet-Lightweight-Leather/dp/B01M0F9AO7 https://www.amazon.com/UUcovers-Samsung-SM-T230NU-Magnetic-Butterfly/dp/B084ZLFKXR https://www.amazon.com/Samsung-Resistant-Defender-Shock-Absorption-Kickstand/dp/B0C6FR8GM8
+C-SAM-2034,Samsung,Tablet,Shared,Galaxy Tab 4 8.0; Galaxy Tab 4 8.0 3G; Galaxy Tab 4 8.0 LTE,2014-04,"Many makers sell one case for the Wi-Fi (T330), 3G (T331) and LTE (T335) models, and the sizes are identical",,https://www.amazon.com/Mobi7e-Tablet-Galaxy-SM-T330-T337A/dp/B0G7NCWS9Z https://www.amazon.com/Galaxy-SM-T330-Dteck-Leather-Samsung/dp/B08PPH39G6 https://www.amazon.com/SM-T330-Friendly-Non-Toxic-Shockproof-Shoulder/dp/B08CZGM48P
+C-SAM-2035,Samsung,Tablet,Shared,Galaxy Tab S 10.5; Galaxy Tab S 10.5 LTE,2014-06,"Many makers sell one case for the Wi-Fi (T800) and LTE (T805) models, and the sizes are identical",,https://www.amazon.com/Samsung-Lightweight-Leather-SM-T805C-Li-Purple/dp/B0BQBNYLVL https://www.amazon.com/QYiiD-SM-T800-Leather-2-Folding-LightBlue/dp/B08FXJ6Q75 https://www.amazon.com/Rugged-Samsung-SM-T800-SM-T805-SM-T807/dp/B00MHX6XCM
+C-SAM-2036,Samsung,Tablet,Shared,Galaxy Tab S 8.4; Galaxy Tab S 8.4 LTE,2014-06,"Many makers sell one case for the SM-T700 and SM-T705, and the sizes are identical",,https://www.amazon.com/Generic-Leather-Rotating-Protective-Purple/dp/B0CZ77QRV9 https://www.amazon.com/UHCOM-Samsung-Galaxy-Shockproof-Handle/dp/B0BFQRZX5X https://www.amazon.com/RONYDCI-Compatible-Samsung-Rotating-Protective/dp/B0FDW7XJPM https://www.amazon.com/Samsung-Leather-Butterfly-Glitter-Protective/dp/B00RL9UNDC
+C-SAM-2037,Samsung,Tablet,Single,Galaxy Tab Active,2014-09,,,
+C-SAM-2038,Samsung,Tablet,Single,Galaxy Tab Active LTE,2014-09,,,
+C-SAM-2039,Samsung,Tablet,Single,Galaxy Tab A 8.0 & S Pen (2015),2015-03,Only one branded case names both,,https://www.fintie.com/products/galaxy-tab-a-8-0-2015-slim-trifold-case
+C-SAM-2040,Samsung,Tablet,Single,Galaxy Tab A 8.0 (2015),2015-03,Only one branded case names both,,https://www.fintie.com/products/galaxy-tab-a-8-0-2015-slim-trifold-case
+C-SAM-2041,Samsung,Tablet,Shared,Galaxy Tab A 9.7; Galaxy Tab A 9.7 & S Pen,2015-03,Two Fintie lines and a rugged case each fit SM-T550 and SM-P550,,https://www.fintie.com/products/galaxy-tab-a-9-7-sm-t550-slim-case https://www.fintie.com/collections/newest-products/products/fintie-folio-case-for-galaxy-tab-a-9-7-2015 https://www.walmart.com/ip/Samsung-Galaxy-Tab-A-9-7-Case-SM-T550-SM-T555-SM-P550-Full-Body-Shock-Proof-Protective-Cover-with-Kickstand-Hand-Strap-and-Shoulder-Strap/2597211157
+C-SAM-2042,Samsung,Tablet,Single,Galaxy Tab E 9.6,2015-06,,,
+C-SAM-2043,Samsung,Tablet,Single,Galaxy Tab S2 8.0,2015-07,,,
+C-SAM-2044,Samsung,Tablet,Single,Galaxy Tab S2 9.7,2015-07,,,
+C-SAM-2045,Samsung,Tablet,Single,Galaxy View,2015-10,,,
+C-SAM-2046,Samsung,Tablet,Single,Galaxy Tab E 8.0,2016-01,,,
+C-SAM-2047,Samsung,Tablet,Single,Galaxy Tab A 7.0 (2016),2016-03,,,
+C-SAM-2048,Samsung,Tablet,Single,Galaxy Tab A 10.1 (2016),2016-05,,,
+C-SAM-2049,Samsung,Tablet,Single,Galaxy Tab J,2016-07,,,
+C-SAM-2050,Samsung,Tablet,Single,Galaxy Tab S3 9.7,2017-02,,,
+C-SAM-2051,Samsung,Tablet,Single,Galaxy Tab A 8.0 (2017),2017-09,Only eBay listings name both,,https://www.ebay.com/itm/273452975089
+C-SAM-2052,Samsung,Tablet,Single,Galaxy Tab Active2,2017-10,,,
+C-SAM-2053,Samsung,Tablet,Single,Galaxy Tab A 10.5,2018-08,,,
+C-SAM-2054,Samsung,Tablet,Single,Galaxy Tab S4 10.5,2018-08,,,
+C-SAM-2055,Samsung,Tablet,Single,Galaxy Tab A 8.0 (2018),2018-09,Only eBay listings name both,,https://www.ebay.com/itm/273452975089
+C-SAM-2056,Samsung,Tablet,Single,Galaxy Tab Advanced2,2018-11,,,
+C-SAM-2057,Samsung,Tablet,Single,Galaxy Tab A 10.1 (2019),2019-02,,,
+C-SAM-2058,Samsung,Tablet,Single,Galaxy Tab S5e,2019-02,,,
+C-SAM-2059,Samsung,Tablet,Single,Galaxy Tab A 8.0 & S Pen (2019),2019-03,,,
+C-SAM-2060,Samsung,Tablet,Single,Galaxy View2,2019-04,,,
+C-SAM-2061,Samsung,Tablet,Single,Galaxy Tab A 8.0 (2019),2019-07,,,
+C-SAM-2062,Samsung,Tablet,Single,Galaxy Tab S6,2019-07,Only eSTUFF names both,,https://www.digitec.ch/en/s1/product/estuff-samsung-galaxy-tab-s6s6-5g-galaxy-tab-s6-tablet-cases-31810618
+C-SAM-2063,Samsung,Tablet,Shared,Galaxy Tab Active Pro; Galaxy Tab Active4 Pro; Galaxy Tab Active5 Pro,2019-09,"Targus sells one case for the Tab Active5 Pro and Active4 Pro. Many makers sell one case for both, and the sizes match within 0.6 mm",,https://us.targus.com/products/field-ready-case-for-samsung-galaxy-tab-active5-pro-and-tab-active4-pro-thd975glz https://www.amazon.com/XYX-Samsung-Active4Pro-Shockproof-Shoulder/dp/B0FFM3185S https://www.amazon.com/ZenRich-Rugged-Case-Galaxy-Active/dp/B085SXLCRJ https://www.amazon.com/SM-T540-T545-T547-360%C2%B0Rotatable-Tablet-Black/dp/B0897FPZ65 https://www.amazon.com/MobileDemand-Rugged-Samsung-Galaxy-Active4/dp/B0BSNYXBG7 https://www.amazon.com/TABcare-Locking-Anti-Theft-Samsung-Active4/dp/B0CRRG9B7Q
+C-SAM-2064,Samsung,Tablet,Single,Galaxy Tab S6 5G,2020-01,Only eSTUFF names both,,https://www.digitec.ch/en/s1/product/estuff-samsung-galaxy-tab-s6s6-5g-galaxy-tab-s6-tablet-cases-31810618
+C-SAM-2065,Samsung,Tablet,Single,Galaxy Tab A 8.4 (2020),2020-03,,,
+C-SAM-2066,Samsung,Tablet,Shared,Galaxy Tab S6 Lite (2020); Galaxy Tab S6 Lite (2022); Galaxy Tab S6 Lite (2024),2020-04,Cases are sold for all three Tab S6 Lite models,,https://www.bestbuy.ca/en-ca/product/military-grade-case-for-galaxy-tab-s6-lite-10-4-inch-2024-2022-2020-kids-shockproof-cover-with-360-rotating-handle-kickstand-hand-strap-pen-holder-black/17981692 https://www.walmart.com/ip/18879160202
+C-SAM-2067,Samsung,Tablet,Shared,Galaxy Tab S7; Galaxy Tab S8,2020-08,"Spigen sells one case for the Tab S8 and S7. One Strike case lists the Tab S7, S8, S9 and S9 FE, but most makers sell S9 cases separately",,https://www.galaxus.de/en/s1/product/spigen-rugged-armor-pro-galaxy-tab-s8-galaxy-tab-s7-tablet-cases-18311714 https://www.pbtech.co.nz/product/MPPSTK6334390/Strike-Protector-Case-for-Samsung-Galaxy-Tab-S7S8S
+C-SAM-2068,Samsung,Tablet,Shared,Galaxy Tab S7+; Galaxy Tab S7 FE; Galaxy Tab S8+,2020-08,"Spigen sells one case for the Tab S8+ and S7+, and Samsung's own Book Cover is for the Tab S8+ and S7 FE",,https://partners.spigen.com/products/galaxy-tab-s8-plus-case-tough-armor-pro https://www.samsung.com/uk/mobile-accessories/galaxy-tab-s7-fe-book-cover-black-ef-bt730pbegeu/
+C-SAM-2069,Samsung,Tablet,Shared,Galaxy Tab A7 10.4 (2020); Galaxy Tab A7 10.4 (2022),2020-09,Cases are sold for the 2020 and 2022 Tab A7 10.4,,https://www.bestbuy.ca/en-ca/product/ztotopcase-for-samsung-galaxy-tab-a7-case-10-4-2020-2022-dual-layer-shockproof-full-body-cover-for-galaxy-tab-a7-sm-t500/16472402
+C-SAM-2070,Samsung,Tablet,Shared,Galaxy Tab Active3; Galaxy Tab Active5,2020-09,"Targus, FJLBDE and ZFBASCENTGO each sell one case for the Tab Active5 and Active3",,https://ap.targus.com/products/field-ready-tablet-case-for-samsung-galaxy-tab-active5-and-tab-active3-black https://www.walmart.com/ip/18356800983 https://www.newegg.com/p/2RC-0F0Z-001H6
+C-SAM-2071,Samsung,Tablet,Single,Galaxy Tab A7 Lite,2021-05,,,
+C-SAM-2072,Samsung,Tablet,Single,Galaxy Tab A8 10.5 (2021),2021-12,,,
+C-SAM-2073,Samsung,Tablet,Shared,Galaxy Tab S8 Ultra; Galaxy Tab S9 Ultra; Galaxy Tab S10 Ultra,2022-02,"Spigen sells one case for the Tab S10 Ultra, S9 Ultra and S8 Ultra",,https://www.jbhifi.com.au/products/spigen-samsung-galaxy-tab-s10-ultra-s9-ultra-s8-ultra-14-6-rugged-armor-pro-case-black
+C-SAM-2074,Samsung,Tablet,Shared,Galaxy Tab S9; Galaxy Tab S9 FE; Galaxy Tab S10 FE; Galaxy Tab S10 Lite,2023-07,"Spigen sells one case for the Tab S10 FE and S9 FE. Spigen sells one case for the Tab S10 FE and Tab S9, and another for the Tab S10 FE and S9 FE. One Strike case lists the Tab S7, S8, S9 and S9 FE, but most makers sell S9 cases separately. Several brands sell one case for the Tab S10 Lite, S10 FE and S9 FE. Only Targus adds the Tab S11; Spigen sells S11 cases on their own",,https://www.verizon.com/products/spigen-core-armor-pro-case-for-galaxy-tab-10-fe-and-s9-fe https://www.bestbuy.ca/en-ca/product/spigen-for-galaxy-tab-s10-fe-case-2025-galaxy-tab-s9-case-2023-ultra-hybrid-pro-protective-tri-fold-cover-with-tra/19631985 https://www.jbhifi.com.au/products/spigen-samsung-galaxy-tab-s10-fe-10-9-tab-s9-rugged-armor-pro-case-black https://www.pbtech.co.nz/product/MPPSTK6334390/Strike-Protector-Case-for-Samsung-Galaxy-Tab-S7S8S https://www.seymac.com/collections/galaxy-tab-s9-s9fe https://www.amazon.com/Fintie-Samsung-Multiple-Portfolio-Business/dp/B0CLV3FL43 https://us.targus.com/products/click-in-case-for-samsung-galaxy-tab-s11-tab-s10-lite-tab-s10-fe-tab-s9-fe-and-tab-s9-black-thz876gl
+C-SAM-2075,Samsung,Tablet,Shared,Galaxy Tab S9+; Galaxy Tab S9 FE+; Galaxy Tab S10+,2023-07,"Spigen sells one case for the Tab S10+ and S9+. Samsung sells one Smart Book Cover for the Tab S10+, S9+ and S9 FE+",,https://spigen.in/products/spigen-rugged-armor-pro-full-cover-folio-case-for-galaxy-tab-s10-plus-s9-plus-12-4inch-s-pen-storage-trifold-stand-black https://www.samsung.com/us/mobile-accessories/smart-book-cover-galaxy-tab-s10-plus-s10-plus-5g-s9-plus-s9-plus-5g-s9-fe-plus-s9-fe-plus-5g-sku-ef-bx810poeguj/
+C-SAM-2076,Samsung,Tablet,Shared,Galaxy Tab A9; Galaxy Tab A11,2023-10,Several brands sell one case for the 8.7in Tab A11 and A9,,https://www.amazon.com/CoBak-Samsung-Galaxy-Protective-Tablet/dp/B0CDBXTKRJ
+C-SAM-2077,Samsung,Tablet,Shared,Galaxy Tab A9+; Galaxy Tab A11+,2023-10,Targus sells one case for the Tab A11+ and A9+,,https://www.ldlc.com/en/product/PB00727475.html
+C-SAM-2078,Samsung,Tablet,Single,Galaxy Tab S10 FE+,2025-04,,,
+C-SAM-2079,Samsung,Tablet,Single,Galaxy Tab S11,2025-09,Only Targus adds the Tab S11; Spigen sells S11 cases on their own,,https://us.targus.com/products/click-in-case-for-samsung-galaxy-tab-s11-tab-s10-lite-tab-s10-fe-tab-s9-fe-and-tab-s9-black-thz876gl
+C-SAM-2080,Samsung,Tablet,Shared,Galaxy Tab S11 Ultra; Galaxy Tab S12 Ultra,2025-09,Spigen sells one case for the Tab S12 Ultra and S11 Ultra,measure,https://www.jbhifi.com.au/products/spigen-samsung-galaxy-tab-s11-ultra-s12-ultra-14-6-rugged-armor-pro-case-black
+C-SAM-2081,Samsung,Tablet,Single,Galaxy Tab S12+,2026-10,,measure,
 C-SAM-3001,Samsung,Wearable,Single,Samsung S9110,2009-07,,,
 C-SAM-3002,Samsung,Wearable,Single,Galaxy Gear,2013-09,,,
 C-SAM-3003,Samsung,Wearable,Single,Gear 2 Neo,2014-02,,,
@@ -10345,13 +10341,12 @@ C-UMI-2001,Umidigi,Tablet,Single,Umidigi A11 Tab,2021-06,,,
 C-UMI-2002,Umidigi,Tablet,Single,Umidigi G3 Tab,2021-06,,,
 C-UMI-2003,Umidigi,Tablet,Single,Umidigi A15 Tab,2023-06,,,
 C-UMI-2004,Umidigi,Tablet,Single,Umidigi Active T1,2023-06,,,
-C-UMI-2005,Umidigi,Tablet,Single,Umidigi G1 Tab,2023-06,,,
-C-UMI-2006,Umidigi,Tablet,Single,Umidigi G2 Tab,2023-06,,,
-C-UMI-2007,Umidigi,Tablet,Single,Umidigi G5 Tab,2023-06,,,
-C-UMI-2008,Umidigi,Tablet,Single,Umidigi G1 Tab Mini,2024-06,,,
-C-UMI-2009,Umidigi,Tablet,Single,Umidigi G3 Tab Ultra,2024-06,,,
-C-UMI-2010,Umidigi,Tablet,Single,Umidigi G7 Tab Pro,2024-09,,,
-C-UMI-2011,Umidigi,Tablet,Single,Umidigi G9 Tab,2024-09,,,
+C-UMI-2005,Umidigi,Tablet,Shared,Umidigi G1 Tab; Umidigi G2 Tab,2023-06,"Many makers sell one case for both, and the sizes are identical. One maker also lists the G3 Tab Ultra",,https://www.amazon.com/AKNICI-UMIDIGI-Android-Premium-Protective/dp/B0CMJJNLYC https://www.amazon.com/UMIDIGI-Tablet-Transwon-Case-Android/dp/B0CKYW824K https://www.amazon.com/HminSen-G1-Friendly-Silicone-Adjustable/dp/B0CP7MP9XV https://us.amazon.com/G2-UYRUREL-Silicone-Adjustable-Lightweight/dp/B0FFH5GFVT https://www.amazon.com/Doemoil-UMIDIGI-Screen-Protector-Tablet/dp/B0D49ZGS3Q
+C-UMI-2006,Umidigi,Tablet,Single,Umidigi G5 Tab,2023-06,,,
+C-UMI-2007,Umidigi,Tablet,Single,Umidigi G1 Tab Mini,2024-06,,,
+C-UMI-2008,Umidigi,Tablet,Single,Umidigi G3 Tab Ultra,2024-06,One maker also lists the G3 Tab Ultra,,https://www.amazon.com/Doemoil-UMIDIGI-Screen-Protector-Tablet/dp/B0D49ZGS3Q
+C-UMI-2009,Umidigi,Tablet,Single,Umidigi G7 Tab Pro,2024-09,,,
+C-UMI-2010,Umidigi,Tablet,Single,Umidigi G9 Tab,2024-09,,,
 C-UNN-1001,Unnecto,Phone,Single,Unnecto Drift,2011-06,,,
 C-UNN-1002,Unnecto,Phone,Single,Unnecto Eco,2011-06,,,
 C-UNN-1003,Unnecto,Phone,Single,Unnecto Edge,2011-06,,,
