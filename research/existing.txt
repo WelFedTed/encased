@@ -961,3 +961,10 @@ Lenovo Tab 2 A8-50 | Lenovo Tab3 8
 TCL NxtPaper 11 | TCL Tab 11
 PocketBook 740 InkPad 3 | PocketBook 740 InkPad 3 Pro | PocketBook 741 InkPad Color
 NVIDIA Shield Tablet | NVIDIA Shield Tablet K1
+PocketBook 743 InkPad 4 | PocketBook 743C InkPad Color 2
+PocketBook 629 Verse | PocketBook 634 Verse Pro | PocketBook 634K3 Verse Pro Color
+PocketBook 700 Era | PocketBook 700K3 Era Color
+PocketBook 616 Basic Lux 2 | PocketBook 627 Touch Lux 4 | PocketBook 628 Touch Lux 5 | PocketBook 632 Touch HD 3 | PocketBook 633 Color
+WEAK Huawei MatePad Pro 12.2 (2024) | Huawei MatePad Pro 12.2 (2025)
+Lenovo Tab 2 A10-70 | Lenovo Tab3 10
+Ulefone Tab A11 | Ulefone Tab A11 Pro
