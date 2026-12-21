@@ -627,7 +627,7 @@ OnePlus Nord CE3 | Oppo K11
 Honor Magic6 Lite | Honor X50 | Honor X9b
 vivo iQOO Neo9 | vivo iQOO Neo9 Pro
 WEAK nubia Z70 Ultra | nubia Z70S Ultra
-WEAK vivo X9 | vivo X9s
+vivo X9 | vivo X9s
 WEAK vivo Z1 | vivo Z1i
 WEAK Meizu 18 | Meizu 18s
 WEAK Meizu 18 Pro | Meizu 18s Pro
@@ -896,3 +896,4 @@ vivo V17 | vivo V19 (Indonesia)
 Oppo A5 4G | Oppo A5 5G
 Redmi K50 | Redmi K50 Pro | Redmi K60E
 nubia Red Magic 6 | nubia Red Magic 6 Pro | nubia Red Magic 6s | nubia Red Magic 6s Pro
+Redmi 3 | Redmi 3s | Redmi 3s Prime
