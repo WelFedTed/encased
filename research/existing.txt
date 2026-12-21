@@ -954,3 +954,10 @@ Blackview Tab 12 | Blackview Tab 12 Pro
 Blackview Tab 8 | Blackview Tab 8E
 Doogee U10 | Doogee U10 Pro | Doogee U9
 Honor MagicPad 2 12.3 | Honor Pad GT Pro
+Huawei MatePad Pro 13.2 | Huawei MatePad Pro 13.2 (2025)
+Huawei MatePad Air (2024) | Huawei MatePad 12 X
+WEAK Huawei MatePad Air (2024) | Huawei MatePad 12 X | Huawei MatePad Air (2025) | Huawei MatePad 12 X (2025)
+Lenovo Tab 2 A8-50 | Lenovo Tab3 8
+TCL NxtPaper 11 | TCL Tab 11
+PocketBook 740 InkPad 3 | PocketBook 740 InkPad 3 Pro | PocketBook 741 InkPad Color
+NVIDIA Shield Tablet | NVIDIA Shield Tablet K1
