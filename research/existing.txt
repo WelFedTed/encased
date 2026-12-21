@@ -603,7 +603,7 @@ WEAK Realme 14x | Realme C75 4G
 Moto G86 | Moto G86 Power
 WEAK Poco F7 Pro | Poco F7 Ultra
 Redmi 14C | Redmi A4 5G
-WEAK Realme C61 | Realme C63 | Realme Narzo N63
+Realme C61 | Realme C63 | Realme Narzo N63
 Moto E15 | Moto G05 | Moto G15 | Moto G15 Power
 WEAK OnePlus Watch 3 | Oppo Watch X2
 WEAK OnePlus Watch Lite | Oppo Watch S
@@ -617,7 +617,6 @@ Galaxy Z Fold7 | Galaxy Z Fold8 Ultra
 WEAK Galaxy S24+ | Galaxy S25+
 Galaxy A07 | Galaxy A08
 Honor 90 Lite | Honor X50i
-WEAK Realme C53 | Realme Narzo N53
 WEAK Huawei nova 11 Pro | Huawei nova 11 Ultra
 WEAK Poco M6 | Redmi 13R
 Poco M6 | Redmi 13C 5G
@@ -690,7 +689,6 @@ WEAK vivo V70 | vivo S50
 WEAK Poco F7 Ultra | Redmi K80 Pro
 WEAK Oppo Reno12 F | Oppo F27
 WEAK vivo S19 Pro | vivo V40 | vivo V40 Pro
-WEAK Realme 12 | Realme 12x | Realme C65 5G | Realme Narzo N65
 WEAK Oppo Reno11 F | Oppo F25 Pro
 WEAK vivo S18 | vivo S18 Pro | vivo V30 | vivo V30 Pro
 WEAK vivo V29e | vivo Y200
@@ -855,5 +853,27 @@ Realme 12 | Realme 12x | Realme Narzo 70x | Realme C65 5G
 vivo T4x | vivo iQOO Z10x | vivo Y31 Pro
 Redmi A7 Pro | Poco C85x | Poco C81
 WEAK Galaxy A07 4G | Galaxy M07 | Galaxy F07
-WEAK Realme 14x | Realme P3x | Realme Narzo 80x | Realme C75
 WEAK Redmi 13C | Redmi 13C 5G | Poco C65 | Poco M6
+Oppo A5x | Oppo A5x 4G
+Realme 13+ | Realme P1 Speed
+Infinix S5 | Infinix S5 lite
+Realme C53 | Realme C51 | Realme Narzo N53
+Oppo A3 Pro | Oppo K12x
+Realme C35 | Realme Narzo 50A Prime
+Oppo A57 | Realme V23 | Oppo A77 | Oppo A57 4G | Oppo A77 4G | Oppo A77s | Realme Narzo 50 5G
+Realme 5 | Realme 5s | Realme 5i | Realme C3 | Realme 6i | Realme Narzo 10
+vivo T3x | vivo Y38 | vivo Y58
+Tecno Spark 5 | Tecno Spark 5 pro
+Infinix Smart 8 | Tecno Spark 20C | Tecno Spark Go 2024 | Infinix Hot 40i | Infinix Smart 8 HD | Tecno Spark 20 | Tecno Pop 8
+Realme 14x | Realme P3x | Realme C75 | Realme C73 | Realme Narzo 80 Lite 5G | Realme Narzo 80x
+Realme C30 | Realme Narzo 50i Prime | Realme C30s
+vivo iQOO Z6 Pro | vivo T1 Pro
+Tecno Camon 16 Pro | Tecno Camon 16
+Infinix Hot 10 Play | Infinix Hot 11 Play
+vivo X200s | vivo X200T
+Motorola Edge 70 Pro | Motorola Edge 70 Pro+
+vivo V23e | vivo V23e 5G | vivo Y75
+Redmi 9C | Redmi 10A | Poco C31 | Redmi 9 Activ
+Realme 12 | Realme 12x | Realme C65 5G | Realme Narzo 70x | Realme Narzo N65 | Realme C65 5G
+vivo Y300 Pro | vivo T4 | vivo iQOO Z10
+WEAK Tecno Pova 5 | Tecno Pova 5 Pro

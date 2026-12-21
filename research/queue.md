@@ -107,3 +107,9 @@ Still to do:
 - Weak: Galaxy A07 4G with M07 / F07, because sellers write only "A07" and that may be the thicker 5G model. Realme Narzo 80x with 14x / P3x / C75. Redmi 13C / C65 with 13C 5G / Poco M6, one seller only.
 - Oppo A7 is still left out of the A12 / A11k group.
 - Possibly missing from the catalogue, seen in titles: Redmi Note 14 SE, vivo Y28e.
+
+## Round 24: third batch of Flipkart search pages
+- 329 more pages, one server error, none refused. Same rule: four sellers for every pair and matching sizes.
+- vivo iQOO Z10 (the India model, 163.4 x 76.4 x 7.9) joins the Y300 Pro and T4. Round 22 left it out only because some titles mean the Z10R.
+- Dropped: Oppo A7 with A12 / Realme 2, Oppo F9 with Realme 2 Pro (0.5 mm thicker), Oppo A5 with A5 5G and Infinix Note 30 with Note 30 5G (misread names).
+- Weak: Tecno Pova 5 with Pova 5 Pro, three sellers.
