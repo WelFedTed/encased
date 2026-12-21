@@ -913,3 +913,9 @@ WEAK Garmin Instinct 2 | Garmin Instinct 2 Solar
 WEAK Garmin Forerunner 645 | Garmin Forerunner 645 Music
 Garmin Forerunner 255S | Garmin Forerunner 255S Music
 Garmin fenix 6S | Garmin fenix 6S Pro
+Garmin Instinct | Garmin Instinct Solar
+Garmin Instinct 3 AMOLED 45mm | Garmin Instinct 3 Solar 45mm
+Garmin fenix 5X | Garmin fenix 5X Plus
+Garmin Forerunner 165 | Garmin Forerunner 165 Music
+Garmin Forerunner 45 | Garmin Swim 2
+WEAK Garmin Instinct 2S | Garmin Instinct 2S Solar
