@@ -968,3 +968,8 @@ PocketBook 616 Basic Lux 2 | PocketBook 627 Touch Lux 4 | PocketBook 628 Touch L
 WEAK Huawei MatePad Pro 12.2 (2024) | Huawei MatePad Pro 12.2 (2025)
 Lenovo Tab 2 A10-70 | Lenovo Tab3 10
 Ulefone Tab A11 | Ulefone Tab A11 Pro
+Galaxy Tab Pro 8.4 | Galaxy Tab Pro 8.4 3G/LTE
+Galaxy Tab S 8.4 | Galaxy Tab S 8.4 LTE
+Galaxy Note 8.0 | Galaxy Note 8.0 Wi-Fi
+Galaxy Note 10.1 N8000 | Galaxy Note 10.1 N8010 | Galaxy Note LTE 10.1 N8020
+Galaxy Tab Pro 10.1 | Galaxy Tab Pro 10.1 LTE
