@@ -264,7 +264,7 @@ LG G7 ThinQ | LG G7 One
 Huawei P smart 2019 | Honor 10 Lite
 Huawei P30 lite | Huawei P30 lite New Edition
 Xperia XZ | Xperia XZs
-WEAK Huawei P Smart Z | Huawei Y9 Prime (2019) | Honor 9X
+Huawei P Smart Z | Huawei Y9 Prime (2019) | Honor 9X
 Huawei P40 lite | Huawei nova 6 SE | Huawei nova 7i
 Huawei P30 lite | Huawei nova 4e
 WEAK LG G8X ThinQ | LG V50S ThinQ 5G
@@ -693,10 +693,8 @@ vivo X80 Lite | vivo V25
 vivo Y76 5G | vivo Y76s | vivo Y74s
 vivo V23 5G | vivo S12
 WEAK Lenovo Tab P11 | Lenovo Pad Plus
-WEAK Oppo A16 | Oppo A53s 5G | Oppo A55 5G
 Oppo Find X3 | Oppo Find X3 Pro
 vivo X50 Pro | vivo X51 5G
-WEAK LG K42 | LG K52 | LG K62
 WEAK Oppo F17 | Oppo A73
 WEAK vivo V19 (Indonesia) | vivo V19 Neo | vivo V17
 WEAK Redmi 10X 5G | Redmi 10X Pro 5G
@@ -734,7 +732,7 @@ Xperia M5 | Xperia M5 Dual
 Poco X3 | Poco X3 Pro
 WEAK Redmi Note 14 Pro 5G | Redmi Note 14 Pro+ 5G | Poco X7
 WEAK Poco M8 Pro | Redmi Note 15 Pro 5G
-WEAK Oppo A91 | Oppo Reno3 | Oppo F15
+Oppo A91 | Oppo Reno3 | Oppo F15
 Moto E15 | Moto G05 | Moto G15 | Moto G15 Power | Moto G17 | Moto G17 Power
 ZTE Blade A35 | ZTE Blade A55
 Nokia 3.4 | Nokia 5.4
@@ -769,11 +767,10 @@ Realme C25 | Realme C25s
 Realme C61 | Realme C63 | Realme Note 60x
 WEAK Realme C61 | Realme C63 | Realme Note 60x | Realme Note 60
 vivo Y1s | vivo Y90 | vivo Y91i | vivo Y91i (India)
-WEAK Realme 7 | Realme Narzo 20 Pro
-WEAK Realme 8 5G | Realme 8s 5G
+Realme 8 5G | Realme 8s 5G
 WEAK Oppo A16K | Oppo A16e
 vivo T1 5G | vivo Y75 5G
-WEAK vivo V21e | vivo Y73
+vivo V21e | vivo Y73
 WEAK Xperia 10 VII | Xperia 10 VIII
 WEAK Alcatel 1S (2021) | Alcatel 3L (2021)
 WEAK Redmi 17C 4G | Redmi 14C | Poco C75
@@ -893,3 +890,6 @@ Motorola One 5G | Motorola One 5G UW | Moto G 5G Plus
 Oppo A53 | Oppo A33 (2020) | Oppo A53s | Oppo A32
 Oppo Reno5 5G | Oppo Reno5 K | Oppo Find X3 Lite
 Realme C30 | Realme C30s | Realme C33 | Realme Narzo 50i Prime
+Realme 7 | Realme Narzo 20 Pro | Realme Narzo 30
+Oppo A16 | Oppo A16s | Oppo A54s | Oppo A53s 5G | Oppo A55 5G
+LG K42 | LG K52 | LG K62 | LG Q52
