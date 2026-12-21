@@ -349,7 +349,6 @@ Infinix Hot 40 | Infinix Hot 40 Pro | Tecno Spark 20 Pro
 Infinix Note 40 Pro | Infinix Note 40 Pro+
 ZTE Blade A72 | ZTE Blade V40 Vita
 WEAK Blackview BV4900 | Blackview BV4900 Pro | Blackview BV4900s
-WEAK Ulefone Power Armor 18 | Ulefone Power Armor 18T
 HMD Pulse | HMD Pulse+ | HMD Pulse Pro
 Fairphone 3 | Fairphone 3+
 Fairphone 6 | Fairphone 6+
@@ -363,11 +362,9 @@ BlackBerry Bold Touch 9900 | BlackBerry Bold Touch 9930
 BlackBerry Torch 9800 | BlackBerry Torch 9810
 BlackBerry Torch 9850 | BlackBerry Torch 9860
 BlackBerry Curve 9350 | BlackBerry Curve 9360 | BlackBerry Curve 9370
-WEAK BlackBerry Storm2 9520 | BlackBerry Storm2 9550
-WEAK BlackBerry Tour 9630 | BlackBerry Bold 9650
+BlackBerry Storm2 9520 | BlackBerry Storm2 9550
+BlackBerry Tour 9630 | BlackBerry Bold 9650
 BlackBerry Curve 9220 | BlackBerry Curve 9320
-WEAK BlackBerry Pearl 8120 | BlackBerry Pearl 8130
-WEAK BlackBerry 8800 | BlackBerry 8830 World Edition
 Nokia G42 | Nokia G310
 Nokia 8.3 5G | Nokia 8 V 5G UW
 Huawei nova 5T | Honor 20
@@ -613,7 +610,7 @@ Huawei nova 11 Pro | Huawei nova 11 Ultra
 Poco M6 | Redmi 13C 5G
 Poco C61 | Redmi A3
 WEAK OnePlus Ace 3V | OnePlus Nord CE4
-WEAK Huawei Mate X3 | Huawei Mate X5
+Huawei Mate X3 | Huawei Mate X5
 WEAK Xiaomi 14 Civi | Xiaomi Civi 4 Pro
 WEAK Honor Magic4 Lite | Honor X30 | Honor X9 5G
 Honor Magic7 Lite | Honor X60 Pro | Honor X9c
@@ -897,3 +894,6 @@ Oppo A5 4G | Oppo A5 5G
 Redmi K50 | Redmi K50 Pro | Redmi K60E
 nubia Red Magic 6 | nubia Red Magic 6 Pro | nubia Red Magic 6s | nubia Red Magic 6s Pro
 Redmi 3 | Redmi 3s | Redmi 3s Prime
+BlackBerry Pearl 8110 | BlackBerry Pearl 8120 | BlackBerry Pearl 8130
+BlackBerry 8800 | BlackBerry 8820 | BlackBerry 8830 World Edition
+Ulefone Power Armor 18 | Ulefone Power Armor 18T | Ulefone Power Armor 18 Ultra | Ulefone Power Armor 18T Ultra | Ulefone Power Armor 19 | Ulefone Power Armor 19T
