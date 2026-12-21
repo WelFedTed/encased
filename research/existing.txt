@@ -1022,3 +1022,8 @@ Boox Poke5 | Boox Go 6
 Boox Leaf2 | Boox Page | Boox Go 7 | Boox Go Color 7 | Boox Go Color 7 Gen II
 WEAK Acer Iconia Tab A3-A20 | Acer Iconia Tab A3-A20FHD
 WEAK Toshiba Excite Pro | Toshiba Excite Pure | Toshiba Excite Write
+Kindle Paperwhite (2026) | Kindle Paperwhite Signature Edition (2026)
+PocketBook 624 Basic Touch | PocketBook 626 Touch Lux 2 | PocketBook 626 Plus Touch Lux 3
+PocketBook 622 Touch | PocketBook 623 Touch Lux
+Xiaomi Mi Pad 2 | Xiaomi Mi Pad 3
+Poco Pad C1 | Redmi Pad 2 9.7
