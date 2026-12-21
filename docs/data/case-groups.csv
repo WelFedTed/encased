@@ -3027,21 +3027,19 @@ C-HON-2019,Honor,Tablet,Single,Honor Pad 9,2023-12,,,
 C-HON-2020,Honor,Tablet,Shared,Honor MagicPad 2 12.3; Honor Pad GT Pro,2024-07,"Many makers sell one fitted case for both, and the sizes are identical",,https://www.amazon.com/Pad-Pro-MagicPad-12-3-Transparent/dp/B0DYDYPSG2 https://www.amazon.com/OYNLFWT-Adjustable-Silicone-Friendly-Protective/dp/B0DNQHSWM7 https://www.amazon.com/Shockproof-Protective-Rotating-Handle-Shoulder/dp/B0GTTGHYTS https://www.amazon.in/UniqueTroy-MagicPad-Folding-Magnetic-Leather/dp/B0GG4FQPC9
 C-HON-2021,Honor,Tablet,Single,Honor Pad 9 Pro,2024-07,,,
 C-HON-2022,Honor,Tablet,Single,Honor Pad X8a,2024-08,,,
-C-HON-2023,Honor,Tablet,Single,Honor Pad V9,2024-12,,,
+C-HON-2023,Honor,Tablet,Shared,Honor Pad V9; Honor Pad GT,2024-12,"Two makers sell one case for both, and the sizes are identical",,https://www.amazon.com/Pad-GT-V9-Lightweight-Transparent/dp/B0F6LM8CDD https://www.amazon.com/GT-Leather-Protective-Trifold-Resistant/dp/B0FBWFLTSJ
 C-HON-2024,Honor,Tablet,Single,Honor Pad X9a,2025-03,,,
-C-HON-2025,Honor,Tablet,Single,Honor Pad GT,2025-04,,,
-C-HON-2026,Honor,Tablet,Single,Honor Pad 10,2025-05,,,
-C-HON-2027,Honor,Tablet,Single,Honor MagicPad 3,2025-07,,,
-C-HON-2028,Honor,Tablet,Single,Honor Pad GT2 Pro,2025-07,,,
-C-HON-2029,Honor,Tablet,Single,Honor Pad X7,2025-07,,,
-C-HON-2030,Honor,Tablet,Single,Honor MagicPad3 Pro 13.3,2025-10,,,
-C-HON-2031,Honor,Tablet,Single,Honor MagicPad4,2026-02,,,
-C-HON-2032,Honor,Tablet,Single,Honor Pad X8b,2026-02,,,
-C-HON-2033,Honor,Tablet,Single,Honor MagicPad 3 Pro 12.3,2026-04,,,
-C-HON-2034,Honor,Tablet,Single,Honor Pad 10 Pro,2026-04,,,
-C-HON-2035,Honor,Tablet,Single,Honor Pad 20,2026-05,,,
-C-HON-2036,Honor,Tablet,Single,Honor Tablet X10 Mini,2026-10,,measure,
-C-HON-2037,Honor,Tablet,Single,Honor Win Tablet,2026-10,,,
+C-HON-2025,Honor,Tablet,Shared,Honor Pad 10; Honor Pad 20,2025-05,"Many makers sell one case for both, and the sizes are identical",,https://www.amazon.co.uk/YRH-Degree-Rotating-Protective-tablet/dp/B0FHCT756B https://www.amazon.co.uk/Cicili-Honor-Pad-2025-Multi-Viewing/dp/B0FKH7GCXT https://www.amazon.co.uk/ROSROME-Protector-Shockproof-360%C2%B0Rotating-Shoulder/dp/B0FK4K2QMM https://www.amazon.co.uk/ATOOZ-Silicone-Shockproof-Tablet-Purple/dp/B0FDWL5XF9
+C-HON-2026,Honor,Tablet,Single,Honor MagicPad 3,2025-07,,,
+C-HON-2027,Honor,Tablet,Single,Honor Pad GT2 Pro,2025-07,,,
+C-HON-2028,Honor,Tablet,Single,Honor Pad X7,2025-07,,,
+C-HON-2029,Honor,Tablet,Single,Honor MagicPad3 Pro 13.3,2025-10,,,
+C-HON-2030,Honor,Tablet,Single,Honor MagicPad4,2026-02,,,
+C-HON-2031,Honor,Tablet,Single,Honor Pad X8b,2026-02,,,
+C-HON-2032,Honor,Tablet,Single,Honor MagicPad 3 Pro 12.3,2026-04,,,
+C-HON-2033,Honor,Tablet,Single,Honor Pad 10 Pro,2026-04,,,
+C-HON-2034,Honor,Tablet,Single,Honor Tablet X10 Mini,2026-10,,measure,
+C-HON-2035,Honor,Tablet,Single,Honor Win Tablet,2026-10,,,
 C-HON-3001,Honor,Wearable,Single,Honor Band 4,2018-09,,,
 C-HON-3002,Honor,Wearable,Single,Honor Band 5,2019-07,,,
 C-HON-3003,Honor,Wearable,Single,Honor MagicWatch 2 42mm,2019-11,,measure,
@@ -3759,58 +3757,56 @@ C-HUA-2013,Huawei,Tablet,Single,Huawei MediaPad M1,2014-02,,,
 C-HUA-2014,Huawei,Tablet,Single,Huawei MediaPad X1,2014-02,,,
 C-HUA-2015,Huawei,Tablet,Single,Huawei MediaPad T1 8.0,2014-09,,,
 C-HUA-2016,Huawei,Tablet,Single,Huawei MediaPad T1 10,2015-03,,,
-C-HUA-2017,Huawei,Tablet,Single,Huawei MediaPad T1 7.0,2015-03,,,
+C-HUA-2017,Huawei,Tablet,Shared,Huawei MediaPad T1 7.0; Huawei MediaPad T2 7.0,2015-03,"Two makers sell one case for both, and the sizes are identical",,https://www.amazon.com/Huawei-MediaPad-T1-7-0-inch/dp/B0CPHMBT59 https://www.amazon.com/Huawei-MediaPad-T1-701U-T1-701UA-BGO-DL09/dp/B083G4SDVC
 C-HUA-2018,Huawei,Tablet,Single,Huawei MediaPad X2,2015-03,,,
 C-HUA-2019,Huawei,Tablet,Single,Huawei MediaPad M2 8.0,2015-05,,,
 C-HUA-2020,Huawei,Tablet,Single,Huawei MediaPad M2 10.0,2016-01,,,
 C-HUA-2021,Huawei,Tablet,Single,Huawei MediaPad T1 7.0 Plus,2016-04,,,
-C-HUA-2022,Huawei,Tablet,Single,Huawei MediaPad M2 7.0,2016-05,,,
+C-HUA-2022,Huawei,Tablet,Shared,Huawei MediaPad M2 7.0; Huawei MediaPad T2 7.0 Pro,2016-05,"Two makers sell one case for both, and the sizes are identical",,https://www.amazon.com/ZZOUGYY-MediaPad-BGO-DL09-Lightweight-PLE-701L/dp/B0D2KYBT36 https://www.amazon.co.uk/Case-Huawei-MediaPad-PLE-703L-Cover/dp/B083G4WPFC
 C-HUA-2023,Huawei,Tablet,Single,Huawei MediaPad T2 10.0 Pro,2016-08,,,
-C-HUA-2024,Huawei,Tablet,Single,Huawei MediaPad T2 7.0,2016-08,,,
-C-HUA-2025,Huawei,Tablet,Single,Huawei MediaPad T2 7.0 Pro,2016-08,,,
-C-HUA-2026,Huawei,Tablet,Single,Huawei MediaPad M3 8.4,2016-09,,,
-C-HUA-2027,Huawei,Tablet,Single,Huawei MediaPad T3 7.0,2017-04,,,
-C-HUA-2028,Huawei,Tablet,Single,Huawei MediaPad T3 8.0,2017-04,,,
-C-HUA-2029,Huawei,Tablet,Single,Huawei MediaPad M3 Lite 10,2017-05,,,
-C-HUA-2030,Huawei,Tablet,Single,Huawei MediaPad T3 10,2017-05,,,
-C-HUA-2031,Huawei,Tablet,Single,Huawei MediaPad M3 Lite 8,2017-06,,,
-C-HUA-2032,Huawei,Tablet,Shared,Huawei MediaPad M5 10; Huawei MediaPad M5 10 (Pro),2018-02,"Several makers sell one case for both, and the sizes are identical",,https://www.amazon.com/Huawei-MediaPad-Plastic-Silicone-Shoulder/dp/B0CM6FVXQZ https://www.amazon.co.uk/CASAFUNY-Huawei-MediaPad-Protective-Fontion/dp/B0C5CHKJKR https://www.amazon.com/Tablet-Compatible-MediaPad-Leather-Protective/dp/B0C6HWV3YM
-C-HUA-2033,Huawei,Tablet,Single,Huawei MediaPad M5 8,2018-02,,,
-C-HUA-2034,Huawei,Tablet,Single,Huawei MediaPad T5,2018-08,,,
-C-HUA-2035,Huawei,Tablet,Single,Huawei MediaPad M5 lite,2018-09,,,
-C-HUA-2036,Huawei,Tablet,Single,Huawei MediaPad M5 Lite 8,2019-03,,,
-C-HUA-2037,Huawei,Tablet,Shared,Huawei MediaPad M6 10.8; Huawei MatePad 10.8,2019-06,"Many makers sell one case for both, and the sizes are identical",,https://www.amazon.com/M6-10-8-Multi-Angle-Light-Blue/dp/B0H663C6N5 https://www.amazon.com/MediaPad-Military-Full-Body-Shockproof-Protective/dp/B096ZQ6XG1 https://www.amazon.com/Zrengp-Mediapad-SCM-W09-Lightweight-SCMR-W09/dp/B0CP72VGS5 https://www.amazon.com/Tablet-MatePad-10-8Inch-Tri-Fold-Lightweight/dp/B0CCHPYNSB
-C-HUA-2038,Huawei,Tablet,Single,Huawei MediaPad M6 8.4,2019-06,,,
-C-HUA-2039,Huawei,Tablet,Single,Huawei MediaPad M6 Turbo 8.4,2019-09,,,
-C-HUA-2040,Huawei,Tablet,Shared,Huawei MatePad Pro 10.8 (2019); Huawei MatePad Pro 10.8 (2021),2019-11,"Many makers sell one case for the 2019 and 2021 models, and the sizes are identical",,https://www.amazon.com/Huawei-MatePad-10-8-2019-2021/dp/B0CKTR9DMT https://www.amazon.com/QYiiD-Shockproof-Protective-Shoulder-LightBlue/dp/B0BX94B7HW https://www.amazon.com/Huawei-MatePad-Pro-10-8-inch/dp/B08C5JSXLD https://www.amazon.com/Compatible-Matepad-Lightweight-Protective-Shockproof/dp/B0DS77XW5F
-C-HUA-2041,Huawei,Tablet,Single,Huawei MatePad Pro 10.8 5G (2019),2020-02,,,
-C-HUA-2042,Huawei,Tablet,Shared,Huawei MatePad 10.4; Huawei MatePad 10.4 (2022),2020-04,Many makers sell one case for the 2020 and 2022 models,,https://www.amazon.com/Huawei-Matepad-Multiple-Viewing-Leather/dp/B0CPHT13C1 https://www.amazon.com/PMPLBEBAZ-Suitable-BAH3-W09-BAH4-AL10-Protective/dp/B0F229GGYD https://www.amazon.com/Kepuch-BAH3-AL00-BAH3-W09-Ultra-Thin-PU-Leather/dp/B08FYJKBG5 https://www.amazon.com/Lightweight-Shockproof-Foldable-BAH3-W09-BAH3-AL00/dp/B0B6YSNBC1
-C-HUA-2043,Huawei,Tablet,Single,Huawei MatePad T8,2020-05,,,
-C-HUA-2044,Huawei,Tablet,Shared,Huawei Enjoy Tablet 2; Huawei MatePad T 10s; Huawei MatePad SE,2020-07,"Several makers sell one case for these, and the sizes are identical. One listing names one case for the Honor Pad X8 models and these Huawei tablets",,https://www.amazon.com/clp/B0B1ZXS421 https://www.amazon.com/Anti-Scratch-MatePad-T10-T10S-10-1inch/dp/B0DX76VD5T https://www.amazon.com/FXYJBNJKLV-Premium-Leather-Magnetic-Protective/dp/B0G71J2SC9 https://www.amazon.com/MatePad-AGS3-L09-AGS3-W09-AGR-L09-Tri-Fold/dp/B09MK7VTBF
-C-HUA-2045,Huawei,Tablet,Single,Huawei MatePad 5G,2020-09,,,
-C-HUA-2046,Huawei,Tablet,Single,Huawei MatePad T 10,2021-04,One listing names one case for the Honor Pad X8 models and these Huawei tablets,,https://www.amazon.com/clp/B0B1ZXS421
-C-HUA-2047,Huawei,Tablet,Shared,Huawei MatePad 11 (2021); Huawei MatePad 11 (2023),2021-06,"Many makers sell one case for both, and the sizes match within 0.1 mm",,https://www.amazon.com/Tablet-Huawei-Matepad-Stand-Function/dp/B0CC674K3S https://www.amazon.com/Huawei-Matepad-Smart-Cover-Function/dp/B0CC69DVCC https://www.amazon.com/Tablet-Compatible-MatePad-Release-Shockproof/dp/B0CGWRVYND https://www.amazon.com/Compatible-Huawei-Matepad-Shockproof-Transparent/dp/B0GD88YCGS
-C-HUA-2048,Huawei,Tablet,Single,Huawei MatePad Pro 12.6 (2021),2021-06,,,
-C-HUA-2049,Huawei,Tablet,Shared,Huawei MatePad Pro 11 (2022); Huawei MatePad Pro 11 (2024),2022-07,Several makers sell one case for the 2022 and 2024 MatePad Pro 11,,https://www.amazon.com/Magnetic-Suitable-MatePad-XYAO-W00-Protective/dp/B0DC6RTJLH
-C-HUA-2050,Huawei,Tablet,Single,Huawei MatePad C5e,2022-10,,,
-C-HUA-2051,Huawei,Tablet,Shared,Huawei MatePad Air; Huawei MatePad 11.5 S,2023-05,Cases are sold for the MatePad Air and MatePad 11.5 S,,https://www.amazon.com/YOUULAR-Huawei-MatePad-Air-11-5/dp/B0DGF57X1B
-C-HUA-2052,Huawei,Tablet,Single,Huawei MatePad 11.5,2023-07,,,
-C-HUA-2053,Huawei,Tablet,Shared,Huawei MatePad Pro 13.2; Huawei MatePad Pro 13.2 (2025),2023-09,"Two makers sell one case for the 2023 and 2025 models, and the sizes are identical",,https://www.amazon.com/Compatible-MatePad-Protective-Transparent-Shockproof/dp/B0FJQD1B2P https://www.amazon.com/Anti-Bend-Wraparound-Suitable-13-2inch-Tri-fold/dp/B0F94BYNSW
-C-HUA-2054,Huawei,Tablet,Single,Huawei MatePad SE 11,2024-06,,,
-C-HUA-2055,Huawei,Tablet,Shared,Huawei MatePad Air (2024); Huawei MatePad 12 X,2024-08,"Many makers sell one fitted case for both, and the sizes are identical. One sleeve also names the 2025 models",,https://www.amazon.com/Huawei-Matepad-Shoulder-MatePad-BKY-W20/dp/B0DPVS5XH7 https://www.amazon.com/Compatible-MatePad-Matepad-Shoulder-Colourful/dp/B0DX5ZJPBM https://www.amazon.com/Transparent-Suitable-Matepad-BKY-W00-Slicone/dp/B0F2FF4R8M https://www.amazon.com/MatePad-Matepad-Magnetic-Trifold-Supports/dp/B0FWJMJNWT https://www.amazon.in/HITFIT-Shockproof-Leather-Compatible-MatePad/dp/B0GDVKL3WS
-C-HUA-2056,Huawei,Tablet,Single,Huawei MatePad Pro 12.2 (2024),2024-08,One listing names both model numbers,,https://www.amazon.com/Compatible-MatePad-MRO-W09-MRDI-W09-Rotating/dp/B0G1HKGBP7
-C-HUA-2057,Huawei,Tablet,Single,Huawei MatePad Pro 12.2 (2025),2025-05,One listing names both model numbers,,https://www.amazon.com/Compatible-MatePad-MRO-W09-MRDI-W09-Rotating/dp/B0G1HKGBP7
-C-HUA-2058,Huawei,Tablet,Shared,Huawei MatePad 11.5 (2025); Huawei MatePad 11.5 (2026),2025-07,Rugged cases are sold for both years,,https://www.amazon.com/HUOLUNGJIN-Shockproof-Protective-Kickstand-Adjustable/dp/B0H1VXPKXQ
-C-HUA-2059,Huawei,Tablet,Single,Huawei MatePad 11.5 S (2025),2025-08,,,
-C-HUA-2060,Huawei,Tablet,Single,Huawei MatePad Air (2025),2025-08,One sleeve also names the 2025 models,,https://www.amazon.in/HITFIT-Shockproof-Leather-Compatible-MatePad/dp/B0GDVKL3WS
-C-HUA-2061,Huawei,Tablet,Single,Huawei MatePad 12 X (2025),2025-09,One sleeve also names the 2025 models,,https://www.amazon.in/HITFIT-Shockproof-Leather-Compatible-MatePad/dp/B0GDVKL3WS
-C-HUA-2062,Huawei,Tablet,Single,Huawei MatePad Mini,2025-09,,,
-C-HUA-2063,Huawei,Tablet,Single,Huawei MatePad Edge,2025-11,,,
-C-HUA-2064,Huawei,Tablet,Single,Huawei Pura X Max,2026-04,,,
-C-HUA-2065,Huawei,Tablet,Single,Huawei MatePad Pro Max,2026-05,,,
-C-HUA-2066,Huawei,Tablet,Single,Huawei MatePad Air (2026),2026-07,,,
-C-HUA-2067,Huawei,Tablet,Single,Huawei MatePad Pro 12,2026-08,,measure,
-C-HUA-2068,Huawei,Tablet,Single,Huawei MatePad Air Z,2026-09,,measure,
+C-HUA-2024,Huawei,Tablet,Single,Huawei MediaPad M3 8.4,2016-09,,,
+C-HUA-2025,Huawei,Tablet,Single,Huawei MediaPad T3 7.0,2017-04,,,
+C-HUA-2026,Huawei,Tablet,Single,Huawei MediaPad T3 8.0,2017-04,,,
+C-HUA-2027,Huawei,Tablet,Single,Huawei MediaPad M3 Lite 10,2017-05,,,
+C-HUA-2028,Huawei,Tablet,Single,Huawei MediaPad T3 10,2017-05,,,
+C-HUA-2029,Huawei,Tablet,Single,Huawei MediaPad M3 Lite 8,2017-06,,,
+C-HUA-2030,Huawei,Tablet,Shared,Huawei MediaPad M5 10; Huawei MediaPad M5 10 (Pro),2018-02,"Several makers sell one case for both, and the sizes are identical",,https://www.amazon.com/Huawei-MediaPad-Plastic-Silicone-Shoulder/dp/B0CM6FVXQZ https://www.amazon.co.uk/CASAFUNY-Huawei-MediaPad-Protective-Fontion/dp/B0C5CHKJKR https://www.amazon.com/Tablet-Compatible-MediaPad-Leather-Protective/dp/B0C6HWV3YM
+C-HUA-2031,Huawei,Tablet,Single,Huawei MediaPad M5 8,2018-02,,,
+C-HUA-2032,Huawei,Tablet,Single,Huawei MediaPad T5,2018-08,,,
+C-HUA-2033,Huawei,Tablet,Single,Huawei MediaPad M5 lite,2018-09,,,
+C-HUA-2034,Huawei,Tablet,Single,Huawei MediaPad M5 Lite 8,2019-03,,,
+C-HUA-2035,Huawei,Tablet,Shared,Huawei MediaPad M6 10.8; Huawei MatePad 10.8,2019-06,"Many makers sell one case for both, and the sizes are identical",,https://www.amazon.com/M6-10-8-Multi-Angle-Light-Blue/dp/B0H663C6N5 https://www.amazon.com/MediaPad-Military-Full-Body-Shockproof-Protective/dp/B096ZQ6XG1 https://www.amazon.com/Zrengp-Mediapad-SCM-W09-Lightweight-SCMR-W09/dp/B0CP72VGS5 https://www.amazon.com/Tablet-MatePad-10-8Inch-Tri-Fold-Lightweight/dp/B0CCHPYNSB
+C-HUA-2036,Huawei,Tablet,Single,Huawei MediaPad M6 8.4,2019-06,,,
+C-HUA-2037,Huawei,Tablet,Single,Huawei MediaPad M6 Turbo 8.4,2019-09,,,
+C-HUA-2038,Huawei,Tablet,Shared,Huawei MatePad Pro 10.8 (2019); Huawei MatePad Pro 10.8 (2021),2019-11,"Many makers sell one case for the 2019 and 2021 models, and the sizes are identical",,https://www.amazon.com/Huawei-MatePad-10-8-2019-2021/dp/B0CKTR9DMT https://www.amazon.com/QYiiD-Shockproof-Protective-Shoulder-LightBlue/dp/B0BX94B7HW https://www.amazon.com/Huawei-MatePad-Pro-10-8-inch/dp/B08C5JSXLD https://www.amazon.com/Compatible-Matepad-Lightweight-Protective-Shockproof/dp/B0DS77XW5F
+C-HUA-2039,Huawei,Tablet,Single,Huawei MatePad Pro 10.8 5G (2019),2020-02,,,
+C-HUA-2040,Huawei,Tablet,Shared,Huawei MatePad 10.4; Huawei MatePad 10.4 (2022),2020-04,Many makers sell one case for the 2020 and 2022 models,,https://www.amazon.com/Huawei-Matepad-Multiple-Viewing-Leather/dp/B0CPHT13C1 https://www.amazon.com/PMPLBEBAZ-Suitable-BAH3-W09-BAH4-AL10-Protective/dp/B0F229GGYD https://www.amazon.com/Kepuch-BAH3-AL00-BAH3-W09-Ultra-Thin-PU-Leather/dp/B08FYJKBG5 https://www.amazon.com/Lightweight-Shockproof-Foldable-BAH3-W09-BAH3-AL00/dp/B0B6YSNBC1
+C-HUA-2041,Huawei,Tablet,Single,Huawei MatePad T8,2020-05,,,
+C-HUA-2042,Huawei,Tablet,Shared,Huawei Enjoy Tablet 2; Huawei MatePad T 10s; Huawei MatePad SE,2020-07,"Several makers sell one case for these, and the sizes are identical. One listing names one case for the Honor Pad X8 models and these Huawei tablets",,https://www.amazon.com/clp/B0B1ZXS421 https://www.amazon.com/Anti-Scratch-MatePad-T10-T10S-10-1inch/dp/B0DX76VD5T https://www.amazon.com/FXYJBNJKLV-Premium-Leather-Magnetic-Protective/dp/B0G71J2SC9 https://www.amazon.com/MatePad-AGS3-L09-AGS3-W09-AGR-L09-Tri-Fold/dp/B09MK7VTBF
+C-HUA-2043,Huawei,Tablet,Single,Huawei MatePad 5G,2020-09,,,
+C-HUA-2044,Huawei,Tablet,Single,Huawei MatePad T 10,2021-04,One listing names one case for the Honor Pad X8 models and these Huawei tablets,,https://www.amazon.com/clp/B0B1ZXS421
+C-HUA-2045,Huawei,Tablet,Shared,Huawei MatePad 11 (2021); Huawei MatePad 11 (2023),2021-06,"Many makers sell one case for both, and the sizes match within 0.1 mm",,https://www.amazon.com/Tablet-Huawei-Matepad-Stand-Function/dp/B0CC674K3S https://www.amazon.com/Huawei-Matepad-Smart-Cover-Function/dp/B0CC69DVCC https://www.amazon.com/Tablet-Compatible-MatePad-Release-Shockproof/dp/B0CGWRVYND https://www.amazon.com/Compatible-Huawei-Matepad-Shockproof-Transparent/dp/B0GD88YCGS
+C-HUA-2046,Huawei,Tablet,Single,Huawei MatePad Pro 12.6 (2021),2021-06,,,
+C-HUA-2047,Huawei,Tablet,Shared,Huawei MatePad Pro 11 (2022); Huawei MatePad Pro 11 (2024),2022-07,Several makers sell one case for the 2022 and 2024 MatePad Pro 11,,https://www.amazon.com/Magnetic-Suitable-MatePad-XYAO-W00-Protective/dp/B0DC6RTJLH
+C-HUA-2048,Huawei,Tablet,Single,Huawei MatePad C5e,2022-10,,,
+C-HUA-2049,Huawei,Tablet,Shared,Huawei MatePad Air; Huawei MatePad 11.5 S,2023-05,Cases are sold for the MatePad Air and MatePad 11.5 S,,https://www.amazon.com/YOUULAR-Huawei-MatePad-Air-11-5/dp/B0DGF57X1B
+C-HUA-2050,Huawei,Tablet,Single,Huawei MatePad 11.5,2023-07,,,
+C-HUA-2051,Huawei,Tablet,Shared,Huawei MatePad Pro 13.2; Huawei MatePad Pro 13.2 (2025),2023-09,"Two makers sell one case for the 2023 and 2025 models, and the sizes are identical",,https://www.amazon.com/Compatible-MatePad-Protective-Transparent-Shockproof/dp/B0FJQD1B2P https://www.amazon.com/Anti-Bend-Wraparound-Suitable-13-2inch-Tri-fold/dp/B0F94BYNSW
+C-HUA-2052,Huawei,Tablet,Single,Huawei MatePad SE 11,2024-06,,,
+C-HUA-2053,Huawei,Tablet,Shared,Huawei MatePad Air (2024); Huawei MatePad 12 X,2024-08,"Many makers sell one fitted case for both, and the sizes are identical. One sleeve also names the 2025 models",,https://www.amazon.com/Huawei-Matepad-Shoulder-MatePad-BKY-W20/dp/B0DPVS5XH7 https://www.amazon.com/Compatible-MatePad-Matepad-Shoulder-Colourful/dp/B0DX5ZJPBM https://www.amazon.com/Transparent-Suitable-Matepad-BKY-W00-Slicone/dp/B0F2FF4R8M https://www.amazon.com/MatePad-Matepad-Magnetic-Trifold-Supports/dp/B0FWJMJNWT https://www.amazon.in/HITFIT-Shockproof-Leather-Compatible-MatePad/dp/B0GDVKL3WS
+C-HUA-2054,Huawei,Tablet,Single,Huawei MatePad Pro 12.2 (2024),2024-08,One listing names both model numbers,,https://www.amazon.com/Compatible-MatePad-MRO-W09-MRDI-W09-Rotating/dp/B0G1HKGBP7
+C-HUA-2055,Huawei,Tablet,Single,Huawei MatePad Pro 12.2 (2025),2025-05,One listing names both model numbers,,https://www.amazon.com/Compatible-MatePad-MRO-W09-MRDI-W09-Rotating/dp/B0G1HKGBP7
+C-HUA-2056,Huawei,Tablet,Shared,Huawei MatePad 11.5 (2025); Huawei MatePad 11.5 (2026),2025-07,Rugged cases are sold for both years,,https://www.amazon.com/HUOLUNGJIN-Shockproof-Protective-Kickstand-Adjustable/dp/B0H1VXPKXQ
+C-HUA-2057,Huawei,Tablet,Single,Huawei MatePad 11.5 S (2025),2025-08,,,
+C-HUA-2058,Huawei,Tablet,Single,Huawei MatePad Air (2025),2025-08,One sleeve also names the 2025 models,,https://www.amazon.in/HITFIT-Shockproof-Leather-Compatible-MatePad/dp/B0GDVKL3WS
+C-HUA-2059,Huawei,Tablet,Single,Huawei MatePad 12 X (2025),2025-09,One sleeve also names the 2025 models,,https://www.amazon.in/HITFIT-Shockproof-Leather-Compatible-MatePad/dp/B0GDVKL3WS
+C-HUA-2060,Huawei,Tablet,Single,Huawei MatePad Mini,2025-09,,,
+C-HUA-2061,Huawei,Tablet,Single,Huawei MatePad Edge,2025-11,,,
+C-HUA-2062,Huawei,Tablet,Single,Huawei Pura X Max,2026-04,,,
+C-HUA-2063,Huawei,Tablet,Single,Huawei MatePad Pro Max,2026-05,,,
+C-HUA-2064,Huawei,Tablet,Single,Huawei MatePad Air (2026),2026-07,,,
+C-HUA-2065,Huawei,Tablet,Single,Huawei MatePad Pro 12,2026-08,,measure,
+C-HUA-2066,Huawei,Tablet,Single,Huawei MatePad Air Z,2026-09,,measure,
 C-HUA-3001,Huawei,Wearable,Single,Huawei TalkBand B1,2014-02,,measure,
 C-HUA-3002,Huawei,Wearable,Single,Huawei TalkBand B2,2015-03,,measure,
 C-HUA-3003,Huawei,Wearable,Single,Huawei Watch,2015-03,,,

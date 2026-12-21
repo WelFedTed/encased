@@ -992,3 +992,7 @@ WEAK Honor Pad X8 | Honor Pad X8 Lite | Huawei Enjoy Tablet 2 | Huawei MatePad T
 Huawei MatePad 10.4 | Huawei MatePad 10.4 (2022)
 WEAK Lenovo Tab 2 A7-10 | Lenovo Tab 2 A7-20
 Lenovo IdeaTab S6000F | Lenovo IdeaTab S6000H | Lenovo IdeaTab S6000L
+Huawei MediaPad T1 7.0 | Huawei MediaPad T2 7.0
+Huawei MediaPad M2 7.0 | Huawei MediaPad T2 7.0 Pro
+Honor Pad V9 | Honor Pad GT
+Honor Pad 10 | Honor Pad 20

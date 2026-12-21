@@ -3353,20 +3353,20 @@ Honor Pad GT Pro,C-HON-2020,Honor,Tablet,2024-10,ROD2-W69,12.3in,274.5 x 180.5 x
 Honor Pad 9 Pro,C-HON-2021,Honor,Tablet,2024-07,,12.1in,277 x 179.9 x 6.6,P-HON-2017
 Honor Pad X8a,C-HON-2022,Honor,Tablet,2024-08,NDL-W09,11.0in,257 x 168.5 x 7.3,P-HON-2018
 Honor Pad V9,C-HON-2023,Honor,Tablet,2024-12,ROL-W00,11.5in,259.1 x 176.1 x 6.1,P-HON-2019
+Honor Pad GT,C-HON-2023,Honor,Tablet,2025-04,ROL-W60,11.5in,259.1 x 176.1 x 6.1,P-HON-2019
 Honor Pad X9a,C-HON-2024,Honor,Tablet,2025-03,‎ELN2-W29,11.5in,267.3 x 167.4 x 6.8,P-HON-2020
-Honor Pad GT,C-HON-2025,Honor,Tablet,2025-04,ROL-W60,11.5in,259.1 x 176.1 x 6.1,P-HON-2019
-Honor Pad 10,C-HON-2026,Honor,Tablet,2025-05,"HEY3-W00, HEY3-N09",12.1in,277.1 x 179.3 x 6.3,P-HON-2021
-Honor MagicPad 3,C-HON-2027,Honor,Tablet,2025-07,CGA-W00,13.3in,293.9 x 201.4 x 5.8,P-HON-2022
-Honor Pad GT2 Pro,C-HON-2028,Honor,Tablet,2025-07,CHG-W60,12.5in,277.8 x 190.9 x 6,P-HON-2023
-Honor Pad X7,C-HON-2029,Honor,Tablet,2025-07,,8.7in,211.8 x 124.8 x 8,P-HON-2024
-Honor MagicPad3 Pro 13.3,C-HON-2030,Honor,Tablet,2025-10,YLP-W00,13.3in,293.9 x 201.4 x 5.8,P-HON-2022
-Honor MagicPad4,C-HON-2031,Honor,Tablet,2026-02,,12.3in,273.4 x 178.8 x 4.8,P-HON-2025
-Honor Pad X8b,C-HON-2032,Honor,Tablet,2026-02,NDL2-W09,11.0in,256.9 x 168.5 x 7.3,P-HON-2018
-Honor MagicPad 3 Pro 12.3,C-HON-2033,Honor,Tablet,2026-04,YLE-W09,12.3in,273.4 x 178.8 x 4.8,P-HON-2025
-Honor Pad 10 Pro,C-HON-2034,Honor,Tablet,2026-04,ROL-W00,11.5in,259.1 x 179.1 x 6.1,P-HON-2026
-Honor Pad 20,C-HON-2035,Honor,Tablet,2026-05,HEY4-W09,12.1in,277.1 x 179.3 x 6.3,P-HON-2021
-Honor Tablet X10 Mini,C-HON-2036,Honor,Tablet,2026-10,,,,P-HON-2028
-Honor Win Tablet,C-HON-2037,Honor,Tablet,2026-10,,8.4in,189.34 x 121.48 x 6.1,P-HON-2027
+Honor Pad 10,C-HON-2025,Honor,Tablet,2025-05,"HEY3-W00, HEY3-N09",12.1in,277.1 x 179.3 x 6.3,P-HON-2021
+Honor Pad 20,C-HON-2025,Honor,Tablet,2026-05,HEY4-W09,12.1in,277.1 x 179.3 x 6.3,P-HON-2021
+Honor MagicPad 3,C-HON-2026,Honor,Tablet,2025-07,CGA-W00,13.3in,293.9 x 201.4 x 5.8,P-HON-2022
+Honor Pad GT2 Pro,C-HON-2027,Honor,Tablet,2025-07,CHG-W60,12.5in,277.8 x 190.9 x 6,P-HON-2023
+Honor Pad X7,C-HON-2028,Honor,Tablet,2025-07,,8.7in,211.8 x 124.8 x 8,P-HON-2024
+Honor MagicPad3 Pro 13.3,C-HON-2029,Honor,Tablet,2025-10,YLP-W00,13.3in,293.9 x 201.4 x 5.8,P-HON-2022
+Honor MagicPad4,C-HON-2030,Honor,Tablet,2026-02,,12.3in,273.4 x 178.8 x 4.8,P-HON-2025
+Honor Pad X8b,C-HON-2031,Honor,Tablet,2026-02,NDL2-W09,11.0in,256.9 x 168.5 x 7.3,P-HON-2018
+Honor MagicPad 3 Pro 12.3,C-HON-2032,Honor,Tablet,2026-04,YLE-W09,12.3in,273.4 x 178.8 x 4.8,P-HON-2025
+Honor Pad 10 Pro,C-HON-2033,Honor,Tablet,2026-04,ROL-W00,11.5in,259.1 x 179.1 x 6.1,P-HON-2026
+Honor Tablet X10 Mini,C-HON-2034,Honor,Tablet,2026-10,,,,P-HON-2028
+Honor Win Tablet,C-HON-2035,Honor,Tablet,2026-10,,8.4in,189.34 x 121.48 x 6.1,P-HON-2027
 Honor Band 4,C-HON-3001,Honor,Wearable,2018-09,,0.95in,43 x 17.2 x 11.5,P-HON-3001
 Honor Band 5,C-HON-3002,Honor,Wearable,2019-07,,0.95in,43 x 17.2 x 11.5,P-HON-3002
 Honor MagicWatch 2 42mm,C-HON-3003,Honor,Wearable,2019-11,,1.2in,,P-HON-3003
@@ -4125,69 +4125,69 @@ Huawei MediaPad X1,C-HUA-2014,Huawei,Tablet,2014-02,"7D-501u, MediaPad X1 7.0",7
 Huawei MediaPad T1 8.0,C-HUA-2015,Huawei,Tablet,2014-09,,8.0in,210.6 x 127.7 x 7.9,P-HUA-2011
 Huawei MediaPad T1 10,C-HUA-2016,Huawei,Tablet,2015-03,T1-A21L,9.6in,248.5 x 150 x 8.3,P-HUA-2012
 Huawei MediaPad T1 7.0,C-HUA-2017,Huawei,Tablet,2015-03,T1 7.0,7.0in,191.8 x 107 x 8.5,P-HUA-2013
+Huawei MediaPad T2 7.0,C-HUA-2017,Huawei,Tablet,2016-08,"BGO-DL09, BGO-L03",7.0in,191.8 x 107 x 8.5,P-HUA-2013
 Huawei MediaPad X2,C-HUA-2018,Huawei,Tablet,2015-03,"GEM-703L, GEM-702L, GEM-701L",7.0in,183.5 x 103.9 x 7.2,P-HUA-2014
 Huawei MediaPad M2 8.0,C-HUA-2019,Huawei,Tablet,2015-05,"M2-801L, M2-803L, M2-802L",8.0in,214.8 x 124 x 7.8,P-HUA-2015
 Huawei MediaPad M2 10.0,C-HUA-2020,Huawei,Tablet,2016-01,"M2-A01W, M2-A01L",10.1in,239.8 x 172.8 x 7.4,P-HUA-2016
 Huawei MediaPad T1 7.0 Plus,C-HUA-2021,Huawei,Tablet,2016-04,"T1-701ua, T1-701u",7.0in,191.8 x 107 x 8.5,P-HUA-2013
 Huawei MediaPad M2 7.0,C-HUA-2022,Huawei,Tablet,2016-05,,7.0in,187.4 x 105.8 x 8.2,P-HUA-2017
+Huawei MediaPad T2 7.0 Pro,C-HUA-2022,Huawei,Tablet,2016-08,"PLE-701L, PLE-703L",7.0in,187.4 x 105.8 x 8.2,P-HUA-2019
 Huawei MediaPad T2 10.0 Pro,C-HUA-2023,Huawei,Tablet,2016-08,"FDR-A01L, FDR-A03L, FDR-A04L",10.0in,259.1 x 156.4 x 8.5,P-HUA-2018
-Huawei MediaPad T2 7.0,C-HUA-2024,Huawei,Tablet,2016-08,"BGO-DL09, BGO-L03",7.0in,191.8 x 107 x 8.5,P-HUA-2013
-Huawei MediaPad T2 7.0 Pro,C-HUA-2025,Huawei,Tablet,2016-08,"PLE-701L, PLE-703L",7.0in,187.4 x 105.8 x 8.2,P-HUA-2019
-Huawei MediaPad M3 8.4,C-HUA-2026,Huawei,Tablet,2016-09,"BTV-DL09, BTV-W09",8.4in,215.5 x 124.2 x 7.3,P-HUA-2020
-Huawei MediaPad T3 7.0,C-HUA-2027,Huawei,Tablet,2017-04,"BG2-U01, BG2-W09, BG2-U03",7.0in,179 x 103.7 x 8.6,P-HUA-2021
-Huawei MediaPad T3 8.0,C-HUA-2028,Huawei,Tablet,2017-04,"KOB-L09, KOB-W09",8.0in,211.1 x 124.7 x 8,P-HUA-2022
-Huawei MediaPad M3 Lite 10,C-HUA-2029,Huawei,Tablet,2017-05,"Bach-L09, Bach-W09, BAH-L09, BAH-W09",10.1in,241.3 x 171.5 x 7.1,P-HUA-2023
-Huawei MediaPad T3 10,C-HUA-2030,Huawei,Tablet,2017-05,"AGS-W09, AGS-L09, AGS-L03",9.6in,229.8 x 159.8 x 8,P-HUA-2024
-Huawei MediaPad M3 Lite 8,C-HUA-2031,Huawei,Tablet,2017-06,"CPN-AL00, CPN-W09, CPN-L09",8.0in,213.3 x 123.3 x 7.5,P-HUA-2025
-Huawei MediaPad M5 10,C-HUA-2032,Huawei,Tablet,2018-02,"CMR-AL09, CMR-W09",10.8in,258.7 x 171.8 x 7.3,P-HUA-2026
-Huawei MediaPad M5 10 (Pro),C-HUA-2032,Huawei,Tablet,2018-02,"CMR-AL19, CMR-W19",10.8in,258.7 x 171.8 x 7.3,P-HUA-2026
-Huawei MediaPad M5 8,C-HUA-2033,Huawei,Tablet,2018-02,"SHT-AL09, SHT-W09",8.4in,212.6 x 124.8 x 7.3,P-HUA-2027
-Huawei MediaPad T5,C-HUA-2034,Huawei,Tablet,2018-08,"AGS2-W09, AGS2-W19, AGS2-L09",10.1in,243 x 164 x 7.8,P-HUA-2028
-Huawei MediaPad M5 lite,C-HUA-2035,Huawei,Tablet,2018-09,"BAH2-L09, BAH2-W09, BAH2-W19, BAH2-AL10",10.1in,243.4 x 162.2 x 7.7,P-HUA-2029
-Huawei MediaPad M5 Lite 8,C-HUA-2036,Huawei,Tablet,2019-03,JDN2-L09,8.0in,204.2 x 122.2 x 8.2,P-HON-2002
-Huawei MediaPad M6 10.8,C-HUA-2037,Huawei,Tablet,2019-06,"SCM-AL09, SCM-W09",10.8in,257 x 170 x 7.2,P-HUA-2030
-Huawei MatePad 10.8,C-HUA-2037,Huawei,Tablet,2020-07,"SCMR-W09, SCMR-AL00",10.8in,257 x 170 x 7.2,P-HUA-2037
-Huawei MediaPad M6 8.4,C-HUA-2038,Huawei,Tablet,2019-06,,8.4in,206.4 x 125.2 x 7.4,P-HUA-2031
-Huawei MediaPad M6 Turbo 8.4,C-HUA-2039,Huawei,Tablet,2019-09,"VRD-AL10, VRD-W10, VRD-W09, VRD-AL09",8.4in,206.4 x 125.2 x 8.2,P-HUA-2032
-Huawei MatePad Pro 10.8 (2019),C-HUA-2040,Huawei,Tablet,2019-11,"MRX-AL09, MRX-AL19, MRX-W09, MRX-W19",10.8in,246 x 159 x 7.2,P-HUA-2033
-Huawei MatePad Pro 10.8 (2021),C-HUA-2040,Huawei,Tablet,2021-06,MRR-W29,10.8in,246 x 159 x 7.2,P-HUA-2033
-Huawei MatePad Pro 10.8 5G (2019),C-HUA-2041,Huawei,Tablet,2020-02,MRX-AN19,10.8in,246 x 159 x 7.2,P-HUA-2033
-Huawei MatePad 10.4,C-HUA-2042,Huawei,Tablet,2020-04,"BAH3-W09, BAH3-AL00, BAH3-L09, BAH3-W59",10.4in,245.2 x 155 x 7.4,P-HUA-2034
-Huawei MatePad 10.4 (2022),C-HUA-2042,Huawei,Tablet,2022-05,BAH4-W09,10.4in,245.2 x 155 x 7.5,P-HUA-2038
-Huawei MatePad T8,C-HUA-2043,Huawei,Tablet,2020-05,"Kobe2-L09, Kobe2-L03, KOB2-L09, KOB2-W09",8.0in,199.7 x 121.1 x 8.6,P-HUA-2035
-Huawei Enjoy Tablet 2,C-HUA-2044,Huawei,Tablet,2020-07,AGS3-W00D,10.1in,240.2 x 159 x 7.9,P-HUA-2036
-Huawei MatePad T 10s,C-HUA-2044,Huawei,Tablet,2020-09,"AGS3-L09, AGS3-W09, AGS3K-W09",10.1in,240.2 x 159 x 7.9,P-HUA-2036
-Huawei MatePad SE,C-HUA-2044,Huawei,Tablet,2022-04,"Ags3K-W20, Ags3K-AL20, AGS5-W09",10.1in,240.2 x 159 x 7.9,P-HUA-2036
-Huawei MatePad 5G,C-HUA-2045,Huawei,Tablet,2020-09,BAH3-AN10,10.4in,245.2 x 155 x 7.5,P-HUA-2038
-Huawei MatePad T 10,C-HUA-2046,Huawei,Tablet,2021-04,"AGRK-L09, AGRK-W09, AGR-L09",9.7in,240.2 x 159 x 7.9,P-HUA-2039
-Huawei MatePad 11 (2021),C-HUA-2047,Huawei,Tablet,2021-06,DBY-W09,10.95in,253.8 x 165.3 x 7.3,P-HUA-2040
-Huawei MatePad 11 (2023),C-HUA-2047,Huawei,Tablet,2023-03,DBR-W10,11.0in,253.7 x 165.3 x 7.2,P-HUA-2043
-Huawei MatePad Pro 12.6 (2021),C-HUA-2048,Huawei,Tablet,2021-06,"WGR-W09, WGR-W19, WGR-AN19",12.6in,286.5 x 184.7 x 6.7,P-HUA-2041
-Huawei MatePad Pro 11 (2022),C-HUA-2049,Huawei,Tablet,2022-07,"GOT-W09, GOT-W29, GOT-AL09, GOT-AL19",11.0in,249.2 x 160.4 x 5.9,P-HUA-2042
-Huawei MatePad Pro 11 (2024),C-HUA-2049,Huawei,Tablet,2023-11,XYAO-W00,11.0in,249.2 x 160.4 x 5.9,P-HUA-2042
-Huawei MatePad C5e,C-HUA-2050,Huawei,Tablet,2022-10,BZI-W00,10.1in,240.2 x 159 x 7.9,P-HUA-2036
-Huawei MatePad Air,C-HUA-2051,Huawei,Tablet,2023-05,"DBY2-L09CK, DBY2-L09",11.5in,261.9 x 178.2 x 6.4,P-HUA-2044
-Huawei MatePad 11.5 S,C-HUA-2051,Huawei,Tablet,2024-05,TGR-W09,11.5in,261 x 177.2 x 6.2,P-HUA-2047
-Huawei MatePad 11.5,C-HUA-2052,Huawei,Tablet,2023-07,BTKR-W09,11.5in,260.9 x 176.8 x 6.9,P-HUA-2045
-Huawei MatePad Pro 13.2,C-HUA-2053,Huawei,Tablet,2023-09,"PCE-W30, PCE-AL30",13.2in,289.1 x 196.1 x 5.5,P-HUA-2046
-Huawei MatePad Pro 13.2 (2025),C-HUA-2053,Huawei,Tablet,2024-11,"WEB-W00, PCE-W29",13.2in,289.1 x 196.1 x 5.5,P-HUA-2046
-Huawei MatePad SE 11,C-HUA-2054,Huawei,Tablet,2024-06,,11.0in,252.3 x 163.8 x 6.9,P-HUA-2048
-Huawei MatePad Air (2024),C-HUA-2055,Huawei,Tablet,2024-08,,12.0in,270 x 183 x 5.9,P-HUA-2049
-Huawei MatePad 12 X,C-HUA-2055,Huawei,Tablet,2024-09,,12.0in,270 x 183 x 5.9,P-HUA-2049
-Huawei MatePad Pro 12.2 (2024),C-HUA-2056,Huawei,Tablet,2024-08,"MRO-W09, MRO-W00, MRO-W10, MRO-AL10",12.2in,271.3 x 182.5 x 5.5,P-HUA-2050
-Huawei MatePad Pro 12.2 (2025),C-HUA-2057,Huawei,Tablet,2025-05,"MRDI-W09, MRDI-W10",12.2in,271.3 x 182.5 x 5.5,P-HUA-2050
-Huawei MatePad 11.5 (2025),C-HUA-2058,Huawei,Tablet,2025-07,TXZ-W09,11.5in,262.6 x 177.5 x 6.1,P-HUA-2051
-Huawei MatePad 11.5 (2026),C-HUA-2058,Huawei,Tablet,2025-12,TXZ-W10,11.5in,262.6 x 177.5 x 6.1,P-HUA-2051
-Huawei MatePad 11.5 S (2025),C-HUA-2059,Huawei,Tablet,2025-08,"SLG-W50, SLG-W10",11.5in,261 x 177.3 x 6.1,P-HUA-2052
-Huawei MatePad Air (2025),C-HUA-2060,Huawei,Tablet,2025-08,"LRT-W20, LRT-W30",12.0in,270 x 183 x 5.9,P-HUA-2049
-Huawei MatePad 12 X (2025),C-HUA-2061,Huawei,Tablet,2025-09,LRT-W09,12.0in,270 x 183 x 5.9,P-HUA-2049
-Huawei MatePad Mini,C-HUA-2062,Huawei,Tablet,2025-09,"MLR-AL10, MLR-AL00",8.8in,198.6 x 127.3 x 5.2,P-HUA-2053
-Huawei MatePad Edge,C-HUA-2063,Huawei,Tablet,2025-11,"QXS-W00, QXS-W10, QXS-W20",14.2in,312.1 x 212 x 6.9,P-HUA-2054
-Huawei Pura X Max,C-HUA-2064,Huawei,Tablet,2026-04,HOP-AL00,7.7in,166.5 x 120 x 5.2,P-HUA-2055
-Huawei MatePad Pro Max,C-HUA-2065,Huawei,Tablet,2026-05,,13.2in,289.3 x 196.3 x 4.7,P-HUA-2056
-Huawei MatePad Air (2026),C-HUA-2066,Huawei,Tablet,2026-07,,12.0in,270 x 183 x 5.3,P-HUA-2057
-Huawei MatePad Pro 12,C-HUA-2067,Huawei,Tablet,2026-08,,,,P-HUA-2058
-Huawei MatePad Air Z,C-HUA-2068,Huawei,Tablet,2026-09,,,,P-HUA-2059
+Huawei MediaPad M3 8.4,C-HUA-2024,Huawei,Tablet,2016-09,"BTV-DL09, BTV-W09",8.4in,215.5 x 124.2 x 7.3,P-HUA-2020
+Huawei MediaPad T3 7.0,C-HUA-2025,Huawei,Tablet,2017-04,"BG2-U01, BG2-W09, BG2-U03",7.0in,179 x 103.7 x 8.6,P-HUA-2021
+Huawei MediaPad T3 8.0,C-HUA-2026,Huawei,Tablet,2017-04,"KOB-L09, KOB-W09",8.0in,211.1 x 124.7 x 8,P-HUA-2022
+Huawei MediaPad M3 Lite 10,C-HUA-2027,Huawei,Tablet,2017-05,"Bach-L09, Bach-W09, BAH-L09, BAH-W09",10.1in,241.3 x 171.5 x 7.1,P-HUA-2023
+Huawei MediaPad T3 10,C-HUA-2028,Huawei,Tablet,2017-05,"AGS-W09, AGS-L09, AGS-L03",9.6in,229.8 x 159.8 x 8,P-HUA-2024
+Huawei MediaPad M3 Lite 8,C-HUA-2029,Huawei,Tablet,2017-06,"CPN-AL00, CPN-W09, CPN-L09",8.0in,213.3 x 123.3 x 7.5,P-HUA-2025
+Huawei MediaPad M5 10,C-HUA-2030,Huawei,Tablet,2018-02,"CMR-AL09, CMR-W09",10.8in,258.7 x 171.8 x 7.3,P-HUA-2026
+Huawei MediaPad M5 10 (Pro),C-HUA-2030,Huawei,Tablet,2018-02,"CMR-AL19, CMR-W19",10.8in,258.7 x 171.8 x 7.3,P-HUA-2026
+Huawei MediaPad M5 8,C-HUA-2031,Huawei,Tablet,2018-02,"SHT-AL09, SHT-W09",8.4in,212.6 x 124.8 x 7.3,P-HUA-2027
+Huawei MediaPad T5,C-HUA-2032,Huawei,Tablet,2018-08,"AGS2-W09, AGS2-W19, AGS2-L09",10.1in,243 x 164 x 7.8,P-HUA-2028
+Huawei MediaPad M5 lite,C-HUA-2033,Huawei,Tablet,2018-09,"BAH2-L09, BAH2-W09, BAH2-W19, BAH2-AL10",10.1in,243.4 x 162.2 x 7.7,P-HUA-2029
+Huawei MediaPad M5 Lite 8,C-HUA-2034,Huawei,Tablet,2019-03,JDN2-L09,8.0in,204.2 x 122.2 x 8.2,P-HON-2002
+Huawei MediaPad M6 10.8,C-HUA-2035,Huawei,Tablet,2019-06,"SCM-AL09, SCM-W09",10.8in,257 x 170 x 7.2,P-HUA-2030
+Huawei MatePad 10.8,C-HUA-2035,Huawei,Tablet,2020-07,"SCMR-W09, SCMR-AL00",10.8in,257 x 170 x 7.2,P-HUA-2037
+Huawei MediaPad M6 8.4,C-HUA-2036,Huawei,Tablet,2019-06,,8.4in,206.4 x 125.2 x 7.4,P-HUA-2031
+Huawei MediaPad M6 Turbo 8.4,C-HUA-2037,Huawei,Tablet,2019-09,"VRD-AL10, VRD-W10, VRD-W09, VRD-AL09",8.4in,206.4 x 125.2 x 8.2,P-HUA-2032
+Huawei MatePad Pro 10.8 (2019),C-HUA-2038,Huawei,Tablet,2019-11,"MRX-AL09, MRX-AL19, MRX-W09, MRX-W19",10.8in,246 x 159 x 7.2,P-HUA-2033
+Huawei MatePad Pro 10.8 (2021),C-HUA-2038,Huawei,Tablet,2021-06,MRR-W29,10.8in,246 x 159 x 7.2,P-HUA-2033
+Huawei MatePad Pro 10.8 5G (2019),C-HUA-2039,Huawei,Tablet,2020-02,MRX-AN19,10.8in,246 x 159 x 7.2,P-HUA-2033
+Huawei MatePad 10.4,C-HUA-2040,Huawei,Tablet,2020-04,"BAH3-W09, BAH3-AL00, BAH3-L09, BAH3-W59",10.4in,245.2 x 155 x 7.4,P-HUA-2034
+Huawei MatePad 10.4 (2022),C-HUA-2040,Huawei,Tablet,2022-05,BAH4-W09,10.4in,245.2 x 155 x 7.5,P-HUA-2038
+Huawei MatePad T8,C-HUA-2041,Huawei,Tablet,2020-05,"Kobe2-L09, Kobe2-L03, KOB2-L09, KOB2-W09",8.0in,199.7 x 121.1 x 8.6,P-HUA-2035
+Huawei Enjoy Tablet 2,C-HUA-2042,Huawei,Tablet,2020-07,AGS3-W00D,10.1in,240.2 x 159 x 7.9,P-HUA-2036
+Huawei MatePad T 10s,C-HUA-2042,Huawei,Tablet,2020-09,"AGS3-L09, AGS3-W09, AGS3K-W09",10.1in,240.2 x 159 x 7.9,P-HUA-2036
+Huawei MatePad SE,C-HUA-2042,Huawei,Tablet,2022-04,"Ags3K-W20, Ags3K-AL20, AGS5-W09",10.1in,240.2 x 159 x 7.9,P-HUA-2036
+Huawei MatePad 5G,C-HUA-2043,Huawei,Tablet,2020-09,BAH3-AN10,10.4in,245.2 x 155 x 7.5,P-HUA-2038
+Huawei MatePad T 10,C-HUA-2044,Huawei,Tablet,2021-04,"AGRK-L09, AGRK-W09, AGR-L09",9.7in,240.2 x 159 x 7.9,P-HUA-2039
+Huawei MatePad 11 (2021),C-HUA-2045,Huawei,Tablet,2021-06,DBY-W09,10.95in,253.8 x 165.3 x 7.3,P-HUA-2040
+Huawei MatePad 11 (2023),C-HUA-2045,Huawei,Tablet,2023-03,DBR-W10,11.0in,253.7 x 165.3 x 7.2,P-HUA-2043
+Huawei MatePad Pro 12.6 (2021),C-HUA-2046,Huawei,Tablet,2021-06,"WGR-W09, WGR-W19, WGR-AN19",12.6in,286.5 x 184.7 x 6.7,P-HUA-2041
+Huawei MatePad Pro 11 (2022),C-HUA-2047,Huawei,Tablet,2022-07,"GOT-W09, GOT-W29, GOT-AL09, GOT-AL19",11.0in,249.2 x 160.4 x 5.9,P-HUA-2042
+Huawei MatePad Pro 11 (2024),C-HUA-2047,Huawei,Tablet,2023-11,XYAO-W00,11.0in,249.2 x 160.4 x 5.9,P-HUA-2042
+Huawei MatePad C5e,C-HUA-2048,Huawei,Tablet,2022-10,BZI-W00,10.1in,240.2 x 159 x 7.9,P-HUA-2036
+Huawei MatePad Air,C-HUA-2049,Huawei,Tablet,2023-05,"DBY2-L09CK, DBY2-L09",11.5in,261.9 x 178.2 x 6.4,P-HUA-2044
+Huawei MatePad 11.5 S,C-HUA-2049,Huawei,Tablet,2024-05,TGR-W09,11.5in,261 x 177.2 x 6.2,P-HUA-2047
+Huawei MatePad 11.5,C-HUA-2050,Huawei,Tablet,2023-07,BTKR-W09,11.5in,260.9 x 176.8 x 6.9,P-HUA-2045
+Huawei MatePad Pro 13.2,C-HUA-2051,Huawei,Tablet,2023-09,"PCE-W30, PCE-AL30",13.2in,289.1 x 196.1 x 5.5,P-HUA-2046
+Huawei MatePad Pro 13.2 (2025),C-HUA-2051,Huawei,Tablet,2024-11,"WEB-W00, PCE-W29",13.2in,289.1 x 196.1 x 5.5,P-HUA-2046
+Huawei MatePad SE 11,C-HUA-2052,Huawei,Tablet,2024-06,,11.0in,252.3 x 163.8 x 6.9,P-HUA-2048
+Huawei MatePad Air (2024),C-HUA-2053,Huawei,Tablet,2024-08,,12.0in,270 x 183 x 5.9,P-HUA-2049
+Huawei MatePad 12 X,C-HUA-2053,Huawei,Tablet,2024-09,,12.0in,270 x 183 x 5.9,P-HUA-2049
+Huawei MatePad Pro 12.2 (2024),C-HUA-2054,Huawei,Tablet,2024-08,"MRO-W09, MRO-W00, MRO-W10, MRO-AL10",12.2in,271.3 x 182.5 x 5.5,P-HUA-2050
+Huawei MatePad Pro 12.2 (2025),C-HUA-2055,Huawei,Tablet,2025-05,"MRDI-W09, MRDI-W10",12.2in,271.3 x 182.5 x 5.5,P-HUA-2050
+Huawei MatePad 11.5 (2025),C-HUA-2056,Huawei,Tablet,2025-07,TXZ-W09,11.5in,262.6 x 177.5 x 6.1,P-HUA-2051
+Huawei MatePad 11.5 (2026),C-HUA-2056,Huawei,Tablet,2025-12,TXZ-W10,11.5in,262.6 x 177.5 x 6.1,P-HUA-2051
+Huawei MatePad 11.5 S (2025),C-HUA-2057,Huawei,Tablet,2025-08,"SLG-W50, SLG-W10",11.5in,261 x 177.3 x 6.1,P-HUA-2052
+Huawei MatePad Air (2025),C-HUA-2058,Huawei,Tablet,2025-08,"LRT-W20, LRT-W30",12.0in,270 x 183 x 5.9,P-HUA-2049
+Huawei MatePad 12 X (2025),C-HUA-2059,Huawei,Tablet,2025-09,LRT-W09,12.0in,270 x 183 x 5.9,P-HUA-2049
+Huawei MatePad Mini,C-HUA-2060,Huawei,Tablet,2025-09,"MLR-AL10, MLR-AL00",8.8in,198.6 x 127.3 x 5.2,P-HUA-2053
+Huawei MatePad Edge,C-HUA-2061,Huawei,Tablet,2025-11,"QXS-W00, QXS-W10, QXS-W20",14.2in,312.1 x 212 x 6.9,P-HUA-2054
+Huawei Pura X Max,C-HUA-2062,Huawei,Tablet,2026-04,HOP-AL00,7.7in,166.5 x 120 x 5.2,P-HUA-2055
+Huawei MatePad Pro Max,C-HUA-2063,Huawei,Tablet,2026-05,,13.2in,289.3 x 196.3 x 4.7,P-HUA-2056
+Huawei MatePad Air (2026),C-HUA-2064,Huawei,Tablet,2026-07,,12.0in,270 x 183 x 5.3,P-HUA-2057
+Huawei MatePad Pro 12,C-HUA-2065,Huawei,Tablet,2026-08,,,,P-HUA-2058
+Huawei MatePad Air Z,C-HUA-2066,Huawei,Tablet,2026-09,,,,P-HUA-2059
 Huawei TalkBand B1,C-HUA-3001,Huawei,Wearable,2014-02,,,,P-HUA-3001
 Huawei TalkBand B2,C-HUA-3002,Huawei,Wearable,2015-03,,,,P-HUA-3002
 Huawei Watch,C-HUA-3003,Huawei,Wearable,2015-03,,1.4in,42 x 42 x 11.3,P-HUA-3003
