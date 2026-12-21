@@ -928,3 +928,5 @@ Garmin fenix 7S | Garmin fenix 7S Solar | Garmin fenix 7S Sapphire Solar
 Garmin vivomove Luxe | Garmin vivomove Style
 WEAK Xiaomi Watch Color 2 | Xiaomi Watch S1 Active
 WEAK Redmi Watch | Xiaomi Mi Watch Lite
+WEAK Polar Vantage M | Polar Vantage M2
+WEAK Huawei Watch GT Runner | Huawei Watch GT 3 SE
