@@ -900,3 +900,7 @@ OnePlus Nord N20 SE | Oppo A57 4G | Oppo A77 4G
 WEAK Honor 600 Lite | Honor 600e
 Kobo Libra 2 | Kobo Libra Colour
 Amazfit GTS 2 | Amazfit GTS 2e | Amazfit GTS 3
+Amazfit Bip U | Amazfit Bip U Pro
+Amazfit Bip 3 | Amazfit Bip 3 Pro
+Amazfit Bip S | Amazfit Bip S Lite
+Amazfit Bip | Amazfit Bip Lite

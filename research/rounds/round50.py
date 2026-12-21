@@ -1,0 +1,9 @@
+def S(n,u): return {"name":n,"url":u}
+# Amazon listings found through web search (Amazon's robots.txt blocks AI crawlers, so its pages were not read directly).
+A="https://www.amazon.com/"; U="https://www.amazon.co.uk/"; US="https://us.amazon.com/"; I="https://www.amazon.in/"
+R=[
+(["Amazfit Bip U","Amazfit Bip U Pro"],0,[S("Amazon (FitTurn 5 pack)",A+"Protective-Compatible-Tempered-Coverage-Protector/dp/B0BCKFGF3D"),S("Amazon (3 pack PC case)",A+"Tempered-Screen-Protector-Amazfit-Protection/dp/B0BB293C57"),S("Amazon UK (KUTEWEU)",U+"KUTEWEU-Cover-Amazfit-Bip-Accessories/dp/B0CBKH7CVD")],"Several makers sell one bumper for both, and the sizes are identical"),
+(["Amazfit Bip 3","Amazfit Bip 3 Pro"],0,[S("Amazon (BabyValley)",A+"Protective-Compatible-Protector-All-Around-Smartwatch/dp/B0B9XY9L71"),S("Amazon (Rc-Z)",A+"Rc-Z-Smartwatch-Protector-Protective-Accessories/dp/B0C345SKJ1"),S("Amazon (HXFRTYU)",A+"HXFRTYU-Pack-Amazfit-Bip-Pro/dp/B0DXZVNXR6"),S("Amazon (Msvueioe)",A+"Tempered-Protector-Compatible-Ultra-Thin-Protective/dp/B0BXJSKYPL")],"Many makers sell one bumper for both, and the sizes are identical"),
+(["Amazfit Bip S","Amazfit Bip S Lite"],0,[S("Amazon India (Oboe)",I+"Screen-Protector-Compatible-Amazfit-Shockproof/dp/B09924NGY7"),S("Amazon India (M.G.R.J)",I+"M-G-R-J%C2%AE-Amazfit-Lite-Cover-Protection/dp/B0831LCZ9D")],"Two makers sell one bumper for both, and the sizes are identical"),
+(["Amazfit Bip","Amazfit Bip Lite"],0,[S("Amazon (BabyValley)",A+"BabyValley-Compatible-All-Around-Protector-Protective/dp/B08RMXXM6T"),S("Amazon (TPU protector case)",A+"clp/B08L7MT868"),S("Amazon India (Oboe)",I+"Screen-Protector-Compatible-Amazfit-Shockproof/dp/B09924NGY7"),S("Amazon India (M.G.R.J)",I+"M-G-R-J%C2%AE-Amazfit-Lite-Cover-Protection/dp/B0831LCZ9D")],"Several makers sell one bumper for both, and the sizes are identical"),
+]
