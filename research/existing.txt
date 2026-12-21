@@ -389,7 +389,7 @@ WEAK Lenovo Tab 4 10 Plus | Lenovo moto tab
 OnePlus Pad | Oppo Pad 2
 Honor Pad X9 | Honor Pad X8 Pro
 Huawei MatePad Pro 10.8 (2019) | Huawei MatePad Pro 10.8 (2021)
-WEAK Lenovo Tab P11 Pro Gen 2 | Lenovo Pad Pro 2022
+Lenovo Tab P11 Pro Gen 2 | Lenovo Pad Pro 2022
 WEAK Galaxy Tab S6 | Galaxy Tab S6 5G
 Galaxy Tab 2 10.1 P5100 | Galaxy Tab 2 10.1 P5110
 Galaxy Tab 2 7.0 P3100 | Galaxy Tab 2 7.0 P3110
@@ -610,7 +610,7 @@ Poco C61 | Redmi A3
 WEAK OnePlus Ace 3V | OnePlus Nord CE4
 Huawei Mate X3 | Huawei Mate X5
 WEAK Xiaomi 14 Civi | Xiaomi Civi 4 Pro
-WEAK Honor Magic4 Lite | Honor X30 | Honor X9 5G
+Honor Magic4 Lite | Honor X30 | Honor X9 5G
 Honor Magic7 Lite | Honor X60 Pro | Honor X9c
 Moto G67 | Moto G77 | Moto G87
 WEAK Honor 600 Lite | Honor 600e | Honor X80i
@@ -624,9 +624,9 @@ vivo iQOO Neo9 | vivo iQOO Neo9 Pro
 nubia Z70 Ultra | nubia Z70S Ultra
 vivo X9 | vivo X9s
 WEAK vivo Z1 | vivo Z1i
-WEAK Meizu 18 | Meizu 18s
+Meizu 18 | Meizu 18s
 WEAK Meizu 18 Pro | Meizu 18s Pro
-WEAK vivo X Fold | vivo X Fold+
+vivo X Fold | vivo X Fold+
 Huawei nova 11 SE | Huawei nova 12 SE
 Huawei nova 11 | Huawei nova 12s
 Realme C61 | Realme C63
