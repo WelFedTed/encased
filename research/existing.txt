@@ -1040,3 +1040,72 @@ WEAK Redmi Note 14 Pro 4G | Redmi Note 14 Pro 5G | Redmi Note 14 Pro+ 5G
 Galaxy M13 (India) | Galaxy F13
 Redmi 3s | Redmi 3 Pro
 Boox Go 10.3 Gen II | Boox Go 10.3 Gen II Lumi
+Motorola Edge 70 Fusion+ | Motorola Edge 70 Fusion
+Blackview Wave 10C | Blackview Wave 10
+WEAK Oppo Reno15 Pro (India) | Oppo Reno15 Pro Max
+Tecno Spark Go 3 | Tecno Pop X 4G
+WEAK Honor MagicPad3 Pro 13.3 | Honor MagicPad 3
+nubia Z80 Ultra | nubia Z70 Ultra | nubia Z70S Ultra
+Galaxy Z Flip6 | Galaxy Z Flip7 FE | Galaxy Z Flip5
+Garmin Forerunner 170 Music | Garmin Forerunner 170 | Garmin Forerunner 70
+WEAK Poco M8s | Redmi 15
+Tecno Camon 50 Ultra | Tecno Camon 50 Pro
+WEAK nubia Flip3 | nubia Flip 2
+Realme P3 Lite 4G | Realme C71
+WEAK Pixel Watch 4 45mm | Pixel Watch 3 45mm
+WEAK Xperia 1 VII | Xperia 1 VI
+Tecno Spark Go 1S | Tecno Spark Go 1
+Huawei Pura 80 Ultra | Huawei Pura 80 Pro | Huawei Pura 80 Pro+
+Motorola Edge 60s | Motorola Edge 60 Fusion | Motorola Edge 60
+Infinix Note 60 Pro | Infinix Note 60
+Honor Win RT | Honor Win
+Honor 500 Pro (China) | Honor 500
+WEAK Huawei Watch GT 7 46mm | Huawei Watch GT 6 46mm
+WEAK Oukitel WP61 Plus | Oukitel WP61 Ultra
+Sharp Aquos sense10 | Sharp Aquos sense9
+Huawei Mate XTs Ultimate | Huawei Mate XT Ultimate
+vivo Y400 | vivo Y400 4G
+WEAK Ulefone Armor X16 Pro | Ulefone Armor X16
+Lava Shark 4G | Lava Bold N1 Pro
+Oukitel C58 Pro | Oukitel C58
+Oukitel C65 | Oukitel C65 Pro
+Realme Narzo 80 Pro | Realme 14 Pro
+Poco X8 | Redmi Note 17 Pro
+WEAK Huawei nova 14 | Huawei nova 15 | Huawei nova 16z
+WEAK Honor X7e | Honor Play 80 Plus
+Huawei Mate 80 RS Ultimate | Huawei Mate 80 Pro Max
+WEAK Redmi M100 | Redmi 17 5G
+WEAK Oppo Watch X3 Mini | Oppo Watch X2 Mini
+ZTE Blade V80 Pro | ZTE Blade V80 Design
+Umidigi Note 100A | Umidigi Note 100
+WEAK Oukitel P1 Pro | Oukitel P1
+Sharp Aquos R10 | Sharp Aquos R9
+Ulefone Armor X31 | Ulefone Armor X31 Pro
+WEAK Huawei nova 13i | Huawei nova 12i
+WEAK Oukitel C57s | Oukitel C57 Pro
+WEAK Ulefone Armor Pad 4 Ultra Thermal | Ulefone Armor Pad 4 Ultra
+TCL 50 XE | TCL 50 XE NxtPaper
+Realme 12 Lite | Realme C67 4G
+Huawei nova 12 Lite | Huawei nova 12s
+WEAK Huawei nova 12 Lite | Huawei nova 12s | Huawei nova 11
+WEAK vivo S17t | vivo S17 | vivo S17 Pro | vivo V29
+HTC U23 | HTC U23 Pro
+Umidigi C1 Max | Umidigi C1
+WEAK Honor X8 5G | Honor X6 | Honor 70 Lite | Honor Play6C
+Tecno Spark 9T | Tecno Spark 9 Pro
+Honor 80 Pro Flat | Honor 80 GT
+WEAK vivo T1 (Snapdragon 680) | vivo iQOO Z6 44W | vivo Y55
+WEAK Honor X9e Pro | Honor X80 Pro Max
+WEAK Xiaomi Pad 9 | Xiaomi Pad 8 | Xiaomi Pad 8 Pro
+Motorola Edge 60 Stylus | Moto G Stylus 5G (2025) | Moto G Stylus (2026)
+Moto G Power (2026) | Moto G Power (2025)
+vivo Y21d | vivo Y31
+Oppo F31 Pro+ | Oppo A6 GT
+WEAK Doogee Fire 3 Ultra | Doogee Fire 3 Pro
+WEAK Huawei Nova Y63 | Huawei Nova Y72S
+Ulefone Armor X32 Pro | Ulefone Armor X32
+WEAK HMD 150 Music | HMD 130 Music | Nokia 130 Music
+Asus ROG Phone 8 | Asus ROG Phone 8 Pro | Asus Zenfone 11 Ultra
+WEAK Asus ROG Phone 9 | Asus ROG Phone 9 Pro | Asus ROG Phone 8 | Asus Zenfone 11 Ultra
+Ulefone Note 18 Pro | Ulefone Note 18 Ultra
+Umidigi G9A | Umidigi G9 5G | Umidigi G9C | Umidigi G9T
