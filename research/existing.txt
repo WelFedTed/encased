@@ -101,7 +101,7 @@ iPod touch (2nd gen) | iPod touch (3rd gen)
 Galaxy S20 | Galaxy S20 5G
 Galaxy S20+ | Galaxy S20+ 5G
 Galaxy S20 Ultra | Galaxy S20 Ultra 5G
-Galaxy Note10 | Galaxy Note10 5G
+WEAK Galaxy Note10 | Galaxy Note10 5G
 Galaxy Note10+ | Galaxy Note10+ 5G
 Galaxy S5 | Galaxy S5 Neo
 LG V60 ThinQ 5G | LG V60 ThinQ 5G UW
@@ -467,7 +467,7 @@ BOTH iPad mini (1st gen) | iPad mini 2 | iPad mini 3 | iPad mini 4 | iPad mini (
 BOTH iPad Pro 11 (1st gen) | iPad Pro 11 (2nd gen) | iPad Pro 11 (3rd gen) | iPad Pro 11 (4th gen) | iPad Air (4th gen) | iPad Air (5th gen) | iPad Air 11 (M2) | iPad Air 11 (M3) | iPad Air 11 (M4)
 BOTH iPad Pro 12.9 (3rd gen) | iPad Pro 12.9 (4th gen) | iPad Pro 12.9 (5th gen) | iPad Pro 12.9 (6th gen) | iPad Air 13 (M2) | iPad Air 13 (M3) | iPad Air 13 (M4)
 Galaxy A60 | Galaxy M40
-Galaxy A11 | Galaxy M11
+WEAK Galaxy A11 | Galaxy M11
 Galaxy A01 Core | Galaxy M01 Core
 Galaxy A22 5G | Galaxy F42 5G
 WEAK Galaxy A17 | Galaxy A17 4G | Galaxy M17
@@ -599,7 +599,7 @@ WEAK Poco C81 | Poco C81 Pro | Poco C85x | Redmi A7 Pro
 WEAK Pixel 10 | Pixel 10 Pro | Pixel 11 | Pixel 11 Pro | Pixel 9 | Pixel 9 Pro
 WEAK Pixel 10 Pro XL | Pixel 11 Pro XL | Pixel 9 Pro XL
 WEAK Oppo A5 | Oppo A5 4G | Oppo A5 5G
-Galaxy Z Fold7 | Galaxy Z Fold8 Ultra
+WEAK Galaxy Z Fold7 | Galaxy Z Fold8 Ultra
 WEAK Galaxy S24+ | Galaxy S25+
 Galaxy A07 | Galaxy A08
 Honor 90 Lite | Honor X50i
@@ -1409,7 +1409,7 @@ Galaxy A10e | Galaxy A20e
 Huawei Mate 20 X (5G) | Huawei Mate 20 X
 ZTE Blade L8 | ZTE Blade A3 (2019)
 Honor Pad X6 | Honor Pad 6
-Galaxy F62 | Galaxy M62 | Galaxy M51
+WEAK Galaxy F62 | Galaxy M62 | Galaxy M51
 ZTE Axon 20 4G | ZTE Axon 20 5G
 Huawei Y9a | Huawei Enjoy 20 Plus 5G
 Asus ROG Phone 3 Strix | Asus ROG Phone 3
