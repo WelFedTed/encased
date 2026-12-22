@@ -580,7 +580,6 @@ Poco M8 | Poco M8 5G | Redmi Note 15 | Redmi Note 15 5G
 Poco C85 | Redmi 15C | Redmi 15C 5G
 Honor 600 Lite | Honor X80i
 Moto G13 | Moto G23 | Moto G53
-WEAK OnePlus Nord N200 5G | Oppo A93 5G
 Galaxy M13 | Galaxy M23
 WEAK vivo Y02 | vivo Y16
 vivo V20 SE | vivo Y70
@@ -1209,3 +1208,105 @@ Doogee N50S | Doogee N50
 WEAK Honor X40 GT Racing | Honor X40 GT
 itel A60s | itel A60
 Huawei nova 11i | Huawei Enjoy 60 Pro
+Tecno Phantom X2 Pro | Tecno Phantom X2
+Xiaomi 12 Pro (Dimensity) | Xiaomi 12 Pro | Xiaomi 12S Pro
+Umidigi A13 | Umidigi A13 Pro | Umidigi A13S
+Redmi Note 11 4G | Redmi 10 | Redmi 10 2022
+vivo V23 Pro | vivo S12 Pro
+TCL 20Y | Alcatel 1S (2021) | Alcatel 3L (2021) | TCL 20E
+WEAK Infinix Zero X Pro | Infinix Zero X
+Huawei nova 8 | Huawei nova 8 5G
+Galaxy M31 | Galaxy F41 | Galaxy M31 Prime | Galaxy M30s | Galaxy M21 | Galaxy M21s
+Umidigi Bison X10 Pro | Umidigi Bison X10
+Huawei P60 Art | Huawei P60 | Huawei P60 Pro
+Galaxy S23 Ultra | Galaxy S22 Ultra 5G
+Umidigi G100A | Umidigi G100
+ZTE Axon 40 Ultra Space Edition | ZTE Axon 40 Ultra
+vivo V25e | vivo V25 | vivo X80 Lite
+WEAK Oppo Reno8 | Oppo Reno8 (China)
+nubia Red Magic 7S Pro | nubia Red Magic 7 Pro
+Umidigi F3 5G | Umidigi F3 | Umidigi F3 SE | Umidigi F3S
+Realme Narzo 50 Pro | Realme 9 Pro+ | Realme 9
+Huawei P50E | Huawei P50
+Poco M4 Pro | Redmi Note 11 | Redmi Note 11S
+Redmi Note 11 Pro+ 5G | Xiaomi 11i | Xiaomi 11i HyperCharge 5G | Redmi Note 11 Pro (China)
+vivo Y71t | vivo V21e 5G
+Oppo Reno6 Pro 5G (Snapdragon) | Oppo Reno6 Pro+ 5G
+Tecno Spark Go 2021 | Tecno Spark Go 2020 | Tecno Spark 6 Go
+Infinix Hot 10s NFC | Infinix Hot 10s | Infinix Hot 10T
+WEAK Redmi Note 12 Pro | Poco X5 Pro | Redmi Note 12 Pro Speed
+Doogee X97 | Doogee X97 Pro
+Oppo Reno8 Pro | Oppo Reno8 Pro+
+Umidigi Power 7 | Umidigi Power 7S
+Ulefone Note 6 | Ulefone Note 6P | Ulefone Note 6T
+Realme 9 5G (India) | Realme 8 5G | Realme Narzo 30 5G | Realme 8s 5G
+WEAK Wiko Y62 | Wiko Y62 Plus
+WEAK Huawei Mate 40 Pro | Huawei Mate 40 Pro+
+Infinix Note 10 Pro | Infinix Note 10 Pro NFC
+Doogee X98 Pro | Doogee X98
+WEAK Infinix Hot 12 Play | Infinix Hot 20 Play
+Doogee S89 Pro | Doogee S89
+vivo S15e | vivo iQOO Z6 Pro | vivo T1 Pro
+OnePlus 10R 150W | OnePlus 10R | OnePlus Ace
+WEAK Realme 9 5G Speed | Realme Q3s
+Sharp Aquos V6 Plus | Sharp Aquos V6
+Tecno Camon 18 P | Tecno Camon 18 | Tecno Camon 18T
+Realme C20 | Realme C11 (2021) | Realme Narzo 50i
+Motorola One 5G Ace | Moto G 5G | Motorola one 5G UW ace
+Poco F3 GT | Redmi K40 Gaming
+WEAK Huawei Mate X2 4G | Huawei Mate X2
+WEAK vivo X60t Pro+ | vivo X60 Pro+
+Ulefone Armor 11T 5G | Ulefone Armor 11 5G
+Galaxy M14 | Galaxy F14
+Infinix Note 12 (2023) | Infinix Note 12 Pro
+WEAK ZTE Blade A52 | ZTE Blade V40 Vita | ZTE Blade A72
+vivo iQOO Neo 6 | vivo iQOO Neo6 SE
+Oppo A55 5G | Oppo A16 | Oppo A55s
+Realme GT Neo 3 150W | Realme GT Neo 3
+TCL 305 | TCL 30 SE | TCL 30E | Alcatel 1V (2021) | TCL 306
+Oppo A74 | Oppo F19 | Oppo F19s | Oppo Reno6 Lite | Oppo A95
+WEAK Ulefone Armor X9 | Ulefone Armor X9 Pro
+Nokia C1 2nd Edition | Nokia C01 Plus
+Poco X3 GT | Redmi Note 10 Pro (China)
+Huawei MatePad Pro 10.8 5G (2019) | Huawei MatePad Pro 10.8 (2019) | Huawei MatePad Pro 10.8 (2021)
+Wiko Power U20 | Wiko Power U10
+WEAK vivo X60 Pro | vivo X60s
+Tecno Spark Go 2023 | Tecno Pop 7 Pro | Tecno Pop 7
+Redmi Note 12 Pro+ | Redmi Note 12 Discovery
+Galaxy M13 5G | Galaxy A13 5G | Galaxy A04s
+Blackview BL8800 | Blackview BV8800 | Blackview BL8800 Pro
+Ulefone Power Armor 14 Pro | Ulefone Power Armor 14
+WEAK TCL Tab 10 HD 4G | TCL Tab 10L
+Infinix Hot 10 Play | Infinix Hot 11 Play | Infinix Hot 9 Play | Infinix Smart 5 (India)
+Oppo A55 | Oppo A54
+Blackview BV6600 Pro | Blackview BV6600 | Blackview BV6600E
+Oppo Reno5 5G | Oppo Find X3 Lite | Oppo Reno5 4G
+WEAK Nokia 110 4G | Nokia 105 4G
+Boox Nova3 | Boox Nova2 | Boox Nova3 Color
+Tecno Spark 10C | Tecno Spark 10
+Galaxy F23 | Galaxy M23 | Galaxy M13 | Galaxy A23 | Galaxy A23 5G
+Ulefone Note 12 | Ulefone Note 12P
+Galaxy A13 (SM-A137) | Galaxy A13
+Honor 70 Pro+ | Honor 70 Pro
+Honor X8 | Honor X30i | Honor Play6T Pro
+Xiaomi Civi 1S | Xiaomi Civi
+WEAK Ulefone Armor X10 Pro | Ulefone Armor X10
+Realme GT Neo | Realme GT 5G | Realme Q3 Pro 5G | Realme X7 Max 5G | Realme GT Neo2T | Realme GT Neo Flash
+WEAK Doogee X96 | Doogee X96 Pro
+Oppo A93s 5G | Oppo A93 5G | Oppo A54 5G | Oppo A74 5G | OnePlus Nord N200 5G
+Umidigi A9 Pro 2021 | Umidigi A9 Pro
+Asus Zenfone 8 Flip | Asus Zenfone 7 | Asus Zenfone 7 Pro
+Blackview A52 Pro | Blackview A52
+Huawei Enjoy 50z | Huawei nova Y61
+Infinix Hot 20i | Infinix Hot 12i
+vivo V25 Pro | vivo S15 Pro
+Xiaomi 12S | Xiaomi 12 | Xiaomi 12X
+Tecno Camon 19 Pro 5G | Tecno Camon 19
+WEAK Huawei MatePad 5G | Huawei MatePad 10.4
+Redmi 10 Power | Redmi 10 (India)
+Poco M4 Pro 5G | Redmi Note 11T 5G | Redmi Note 11S 5G | Redmi Note 11 (China)
+vivo T1 | vivo iQOO Z5 | vivo iQOO Neo5 SE
+Infinix Note 11s | Infinix Note 11 Pro
+Huawei nova Y60 | Huawei Enjoy 20 5G
+Oppo A95 5G | Oppo F19 Pro+ 5G | Oppo A94 5G | Oppo Reno5 Z | Oppo Reno6 Z
+Doogee S86 Pro | Doogee S86
