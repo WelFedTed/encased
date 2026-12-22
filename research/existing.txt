@@ -607,7 +607,7 @@ Honor 90 Lite | Honor X50i
 Huawei nova 11 Pro | Huawei nova 11 Ultra
 Poco M6 | Redmi 13C 5G
 Poco C61 | Redmi A3
-WEAK OnePlus Ace 3V | OnePlus Nord CE4
+OnePlus Ace 3V | OnePlus Nord CE4
 Huawei Mate X3 | Huawei Mate X5
 WEAK Xiaomi 14 Civi | Xiaomi Civi 4 Pro
 Honor Magic4 Lite | Honor X30 | Honor X9 5G
@@ -1109,3 +1109,103 @@ Asus ROG Phone 8 | Asus ROG Phone 8 Pro | Asus Zenfone 11 Ultra
 WEAK Asus ROG Phone 9 | Asus ROG Phone 9 Pro | Asus ROG Phone 8 | Asus Zenfone 11 Ultra
 Ulefone Note 18 Pro | Ulefone Note 18 Ultra
 Umidigi G9A | Umidigi G9 5G | Umidigi G9C | Umidigi G9T
+WEAK Ulefone Armor 33 | Ulefone Armor 33 Pro
+Garmin Forerunner 970 | Garmin Forerunner 570 47mm
+WEAK Doogee V Max Pro | Doogee V Max Plus
+Redmi A3 Pro | Redmi 14C | Redmi 14R | Poco C75 | Redmi A4 | Redmi 14C 5G
+Redmi Note 14 Pro 5G (India) | Poco X7
+Tecno Spark 30C 5G | Tecno Pop 9
+WEAK Moto G54 | Moto G55
+Honor Play 40 | Honor X5 Plus
+WEAK Infinix Zero 30 4G | Infinix Zero 30
+Realme GT5 240W | Realme GT5
+WEAK Ulefone Power Armor X11 | Ulefone Power Armor X11 Pro
+WEAK Nokia 106 (2023) | Nokia 105 (2023) | Nokia 110 (2023)
+WEAK Infinix Smart 7 HD | Infinix Smart 7
+WEAK Doogee V Max Play | Doogee V Max LR
+WEAK Doogee Blade GT Pro | Doogee Blade GT Play
+Doogee S200X | Doogee S200
+WEAK Oukitel OT9 | Oukitel OT12
+Tecno Spark 30 5G | Tecno Pova 6 Neo 5G
+WEAK Realme 12 4G | Realme 12+ | Realme 13 4G | Realme Narzo 70 | Realme Narzo 70 Pro
+vivo iQOO Watch GT | vivo Watch GT
+WEAK Ulefone Armor 26 Ultra Walkie-talkie | Ulefone Armor 26 Ultra
+Oukitel C36 | Oukitel C35
+WEAK Honor X40i | Honor Play7T Pro
+vivo X90s | vivo X90
+WEAK Lava Blaze 1X | Lava Blaze 5G
+WEAK Infinix Note 40 Pro 4G | Infinix Note 40 Pro
+WEAK HMD Key | HMD Arc | HMD Aura 2
+WEAK Ulefone Armor 27 | Ulefone Armor 27T | Ulefone Armor 27 Pro | Ulefone Armor 27T Pro
+WEAK Honor Play9C (China) | Honor X6b 4G
+Galaxy M14 4G | Galaxy A05s | Galaxy F14 4G
+WEAK ZTE Blade A54 | ZTE Blade A34
+WEAK TCL Flip | TCL Classic | TCL Flip 2
+WEAK Motorola Edge 40 | Motorola Edge (2023)
+WEAK Ulefone Armor X12 | Ulefone Armor X12 Pro
+WEAK Redmi Note 12 | Poco X5 | Redmi Note 12R Pro
+Realme GT Neo 5 240W | Realme GT Neo 5 | Realme GT3
+Tecno Spark Slim | Tecno Pova Slim
+WEAK Lava Blaze X | Lava Bold
+Infinix Note 50 Pro 4G | Infinix Note 50 4G
+Honor X9c Smart | Honor X60
+vivo Y18 (India) | vivo Y18i | vivo Y18t
+WEAK Honor Magic V2 | Honor Magic V2 RSR Porsche Design
+WEAK Blackview BL9000 | Blackview BL9000 Pro
+vivo V27e | vivo S16e
+WEAK TicWatch Pro 5 Enduro | TicWatch Pro 5
+WEAK vivo iQOO Z7i | vivo Y35 5G | vivo T2x (India)
+WEAK Amazfit Balance 2 XT | Amazfit Balance 2
+WEAK Moto Pad 60 Pro | Lenovo Idea Tab Pro
+WEAK Nothing Phone (3a) Pro | Nothing Phone (3a)
+WEAK Realme GT7 Pro Racing | Realme GT 7 Pro
+Blackview Wave 8C | Blackview Wave 8
+WEAK vivo iQOO Neo10 Pro (China) | vivo iQOO Neo10 (China)
+Galaxy C55 | Galaxy M55 | Galaxy F55 | Galaxy M55s
+WEAK HMD Crest Max | HMD Crest
+Honor Play 8T | Honor Play 50 Plus | Honor X7b | Honor 90 Smart
+Umidigi A15C | Umidigi A15 | Umidigi A15T
+Honor X50 GT | Honor X50 | Honor X9b | Honor Magic6 Lite
+WEAK Oscal Tiger 10 | Oscal C70
+WEAK Huawei Mate 50E | Huawei Mate 50
+WEAK Realme Narzo 60 | Realme 11 (China)
+WEAK vivo iQOO Z7 | vivo iQOO Z7s | vivo Y100
+Blackview A53 Pro | Blackview A53
+WEAK Ulefone Armor 29 Ultra | Ulefone Armor 29 Pro
+Ulefone Armor 28 Ultra | Ulefone Armor 28 Ultra Thermal
+Oppo A5 Energy | Oppo A5 Pro 4G
+Realme P3 Pro | Realme 14 Pro+
+Coolpad C16s | Coolpad C16
+Huawei nova 13 | Huawei nova 12
+WEAK OnePlus Watch 2R | OnePlus Watch 2
+ZTE Blade V60 Design | ZTE Axon 60 Lite
+Honor Magic6 RSR Porsche Design | Honor Magic6 Pro | Honor Magic6 Ultimate
+vivo Y36i | vivo Y17s | vivo G2 | vivo Y28
+WEAK Cubot KingKong 8 | Cubot KingKong Power
+ZTE Blade A73 | ZTE Blade V50 Design 4G
+WEAK Infinix Note 30 VIP | Infinix GT 10 Pro
+Realme 14 | Realme 14T | Realme Neo7x | Realme P3
+WEAK Oppo F29 | Oppo A5 (China)
+Oppo Reno13 F 4G | Oppo Reno13 F 5G | Oppo Reno13 F
+Honor X5b Plus | Honor X5b
+WEAK Ulefone Armor 25T | Ulefone Armor 25T Pro
+Motorola S50 Neo | Moto G85
+Moto G64 | Moto G54 Power
+Doogee S41 Max | Doogee S41 Pro | Doogee S41 Plus | Doogee S41T
+WEAK Blackview Tab 50 WiFi | Blackview Tab 5
+Huawei nova Y91 | Huawei Enjoy 60X
+Redmi K50i | Redmi Note 11T Pro | Redmi Note 11T Pro+ | Poco X4 GT | Redmi Note 12T Pro
+Sonim XP Pro E | Sonim XP Pro Thermal
+WEAK Blackview Mega 2 WiFi | Blackview Mega 2
+vivo Y300 Pro+ | vivo Y300 Pro | vivo T4 | vivo iQOO Z10
+Oscal Flat 2C | Oscal Flat 2
+WEAK Oukitel WP36 Pro | Oukitel WP36
+vivo Y02A | vivo Y02 | vivo Y02t | vivo Y11 (2023)
+Nokia 235 4G (2024) | Nokia 215 4G (2024) | Nokia 220 4G (2024)
+Doogee N55 Plus | Doogee N55 | Doogee N55 Pro
+Cubot Tab 60 | Cubot Tab 20
+Huawei nova 12 Ultra | Huawei nova 12 Pro
+Doogee N50S | Doogee N50
+WEAK Honor X40 GT Racing | Honor X40 GT
+itel A60s | itel A60
+Huawei nova 11i | Huawei Enjoy 60 Pro
