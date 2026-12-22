@@ -1424,3 +1424,93 @@ Wiko Y70 | Wiko Jerry4
 OnePlus 6T McLaren | OnePlus 6T | OnePlus 7
 Amazfit Verge Lite | Amazfit Verge
 WEAK Galaxy Fold 5G | Galaxy Fold
+Alcatel 3L | Alcatel 3 (2019)
+WEAK Lenovo S5 Pro GT | Lenovo S5 Pro
+WEAK Pixel 3 XL | Pixel 2 XL
+Sharp Aquos C10 | Sharp Aquos S2
+WEAK vivo NEX S | vivo NEX A
+Galaxy J7 Pro | Galaxy J7 (2017)
+WEAK BLU R2 LTE | BLU R2
+Oppo F3 | Oppo A77 (Mediatek)
+Oppo A39 | Oppo A57 (2016)
+Huawei Mate 9 Pro | Huawei Mate 9 Porsche Design
+BQ Aquaris U Lite | BQ Aquaris U
+BLU Studio C 8+8 | BLU Studio Selfie 2
+WEAK Allview P6 eMagic | Allview P6 Lite
+WEAK Lenovo Z5 Pro GT | Lenovo Z5 Pro
+HTC Exodus 1 | HTC U12+
+Xiaomi Mi 8 Explorer | Xiaomi Mi 8 Pro | Xiaomi Mi 8
+WEAK Redmi 6A | Redmi 6
+Oppo A1 (2018) | Oppo A83
+WEAK Nokia 3310 4G | Nokia 3310 3G
+WEAK Redmi Y1 Lite | Redmi Y1 (Note 5A)
+WEAK Galaxy C7 Pro | Galaxy C7
+Huawei Y6II Compact | Huawei Y5II
+Infinix Hot 4 Pro | Infinix Hot 4
+Xiaomi Mi 9 Explorer | Xiaomi Mi 9
+Meizu C9 Pro | Meizu C9
+Energizer Energy E500S | Energizer Energy E500
+Energizer Power Max P490S | Energizer Power Max P490
+BQ Aquaris X2 Pro | BQ Aquaris X2
+WEAK Redmi Note 5 Pro | Redmi Note 5 AI Dual Camera
+WEAK BLU Dash L4 LTE | BLU Dash L4
+WEAK Asus Zenfone 4 Selfie ZB553KL | Asus Zenfone 4 Selfie ZD553KL
+Asus Zenfone 4 Max Plus ZC554KL | Asus Zenfone 4 Max ZC554KL | Asus Zenfone 4 Max Pro ZC554KL
+BQ Aquaris X Pro | BQ Aquaris X
+LG K20 plus | LG K10 (2017)
+Huawei nova plus | Huawei G9 Plus
+Oppo F1s | Oppo A59 (2016)
+Infinix Note 3 Pro | Infinix Note 3
+Lenovo Lemon 3 | Lenovo Vibe K5 Plus
+WEAK BLU Vivo Go | BLU Studio Mega (2018) | BLU Vivo One Plus (2019)
+Micromax Infinity N12 | Micromax Infinity N11
+vivo Y81i | vivo Y81
+Huawei Y3 (2018) | Huawei Y3 (2017)
+BQ Aquaris U2 Lite | BQ Aquaris U2
+WEAK Huawei Mate 10 Pro | Huawei Mate 10 Porsche Design
+WEAK Lenovo A6600 Plus | Lenovo A6600
+WEAK ZTE Blade A2 | ZTE Blade V7 Lite
+Galaxy S7 (USA) | Galaxy S7
+WEAK LG Tribute Empire | LG Aristo 2 | LG K8 (2018) | LG Zone 4
+WEAK Ulefone Armor X2 | Ulefone Armor X
+Oppo A7x | Oppo F9 (F9 Pro)
+WEAK Sharp Aquos S3 High | Sharp Aquos S3
+Huawei Y7 Pro (2018) | Huawei Y7 (2018) | Huawei Y7 Prime (2018) | Honor 7C
+BQ Aquaris VS Plus | BQ Aquaris V Plus
+WEAK Tecno Spark Pro | Tecno Spark
+Panasonic Eluga A3 Pro | Panasonic Eluga A3
+Galaxy Note7 (USA) | Galaxy Note7 | Galaxy Note FE
+vivo Y67 | vivo V5 | vivo V5s | vivo V5 Lite (vivo 1609)
+WEAK Nokia 150 | Nokia 216
+Galaxy J2 Prime | Galaxy Grand Prime Plus
+Galaxy On8 | Galaxy J7 (2016)
+Alcatel Fierce 4 | Alcatel Pop 4+
+LG Stylus 2 Plus | LG Stylus 2 | LG Stylo 2
+Galaxy S7 edge (USA) | Galaxy S7 edge
+Oppo R15x | Oppo K1 | Oppo RX17 Neo
+Moto E5 Play Go | Moto E5 Play | Moto E5 Cruise
+Infinix Zero 5 Pro | Infinix Zero 5
+WEAK Allview X4 Soul Infinity N | Allview X4 Soul Infinity L | Allview X4 Soul Infinity S | Allview X4 Soul Infinity Z
+WEAK vivo V5 Plus | vivo X9s
+ZTE Axon 7s | ZTE Axon 7
+vivo Y55s (2017) | vivo Y55L (vivo 1603)
+Redmi 3x | Redmi 3s | Redmi 3 Pro
+Galaxy Express Prime | Galaxy J3 (2016)
+WEAK Asus Zenfone Max (M1) ZB556KL | Asus Zenfone Max (M1) ZB555KL
+Tecno Camon 11 Pro | Tecno Camon 11
+Oppo A5 (AX5) | Oppo A3s
+Alcatel Pulsemix | Alcatel A5 LED
+WEAK Blackview A7 Pro | Blackview A7
+Huawei Y6 (2017) | Huawei Y5 (2017)
+LeEco Le Pro3 Elite | LeEco Le Pro3
+WEAK Redmi Note 4X | Redmi Note 4 (MediaTek)
+Redmi 4 Prime | Redmi 4 (China)
+HTC 10 Lifestyle | HTC 10
+Galaxy On6 | Galaxy J6
+ZTE Tempo Go | ZTE Tempo X
+Oppo F5 Youth | Oppo F5
+Huawei Y7 Prime | Huawei Y7
+LG Stylo 3 Plus | LG Stylus 3
+Oppo F3 Plus | Oppo R9s Plus
+LeEco Le 2 | LeEco Le 2 Pro | LeEco Le S3
+WEAK Asus Zenfone 3 Max ZC520TL | Asus Zenfone Pegasus 3
